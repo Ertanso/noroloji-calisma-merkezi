@@ -1,0 +1,142 @@
+:root {
+  --navy: #10233d;
+  --navy-2: #173454;
+  --blue: #2f6fed;
+  --cyan: #66c7d5;
+  --ink: #192334;
+  --muted: #68758a;
+  --line: #dde5ef;
+  --panel: #f6f8fb;
+  --white: #fff;
+  --teal: #0e8f9c;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 320px;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #edf2f7;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 280px;
+  background: var(--navy);
+  color: white;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 14px 16px;
+}
+.brand { display:flex; align-items:center; gap:12px; padding: 0 8px 20px; }
+.brand-mark { width:42px; height:42px; border-radius:12px; display:grid; place-items:center; font-size:22px; font-weight:800; background:linear-gradient(135deg,#55c2d0,#2f6fed); }
+.brand strong { display:block; font-size:19px; }
+.brand span { display:block; color:#b9c8dc; font-size:12px; margin-top:2px; }
+.search { height:42px; display:flex; align-items:center; gap:8px; padding:0 12px; border:1px solid rgba(255,255,255,.12); border-radius:9px; background:rgba(255,255,255,.07); }
+.search span { color:#bdcad9; }
+.search input { width:100%; border:0; outline:0; background:transparent; color:white; }
+.search input::placeholder { color:#9fb0c5; }
+.topic-list { margin-top:12px; overflow:auto; padding-right:3px; }
+.topic-list button {
+  width:100%; border:0; background:transparent; color:#d4deea; border-radius:8px;
+  display:grid; grid-template-columns:32px 1fr; align-items:center; gap:8px;
+  min-height:48px; padding:7px 8px; text-align:left; cursor:pointer;
+}
+.topic-list button:hover { background:rgba(255,255,255,.07); }
+.topic-list button.active { background:var(--blue); color:white; }
+.topic-num { width:28px; height:28px; border-radius:7px; background:rgba(255,255,255,.1); display:grid; place-items:center; font-size:12px; font-weight:800; }
+.topic-list button.active .topic-num { background:white; color:var(--blue); }
+.topic-name { font-size:13px; line-height:1.25; }
+.mobile-close { display:none; }
+
+.main { margin-left:280px; height:100vh; display:flex; flex-direction:column; }
+.topbar { height:64px; flex:none; background:white; border-bottom:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; padding:0 24px; }
+.breadcrumbs { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); }
+.breadcrumbs strong { color:var(--ink); }
+.menu-button { display:none; border:0; background:transparent; font-size:21px; }
+.prompt-button { border:0; background:var(--navy); color:white; height:38px; border-radius:8px; padding:0 14px; cursor:pointer; font-weight:700; }
+.study-shell { min-height:0; flex:1; padding:20px 24px 24px; display:flex; flex-direction:column; }
+.topic-head { height:72px; display:flex; justify-content:space-between; align-items:flex-start; }
+.eyebrow { margin:0 0 5px; font-size:11px; letter-spacing:.12em; color:var(--teal); font-weight:800; }
+h1 { margin:0; font-size:24px; line-height:1.15; }
+.progress-card { width:210px; }
+.progress-label { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:7px; }
+.progress-label strong { color:var(--ink); }
+.progress-track { height:7px; border-radius:99px; background:#dfe6ef; overflow:hidden; }
+.progress-track div { height:100%; width:0; background:linear-gradient(90deg,var(--cyan),var(--blue)); transition:width .25s; }
+
+.workspace { flex:1; min-height:0; display:grid; grid-template-columns:minmax(380px,1.7fr) minmax(300px,.72fr); gap:16px; }
+.pdf-panel,.note-panel { min-height:0; background:white; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.pdf-panel { display:flex; flex-direction:column; }
+.pdf-toolbar { height:48px; flex:none; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; padding:7px 10px; }
+.pdf-toolbar button { height:32px; min-width:32px; border:1px solid var(--line); border-radius:7px; background:white; cursor:pointer; }
+.page-control { margin:0 auto; display:flex; align-items:center; gap:6px; font-size:13px; }
+.page-control span { display:flex; align-items:center; gap:5px; }
+.page-control input { width:50px; height:32px; text-align:center; border:1px solid var(--line); border-radius:7px; }
+.pdf-toolbar a { color:var(--blue); font-size:12px; text-decoration:none; font-weight:700; }
+#pdfFrame { width:100%; flex:1; border:0; background:#e8edf3; }
+
+.note-panel { display:flex; flex-direction:column; }
+.note-tabs { height:48px; flex:none; display:flex; border-bottom:1px solid var(--line); }
+.note-tabs button { flex:1; border:0; background:white; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+.note-tabs button.active { color:var(--blue); border-bottom-color:var(--blue); font-weight:800; }
+.tab-content { display:none; min-height:0; overflow:auto; padding:18px; }
+.tab-content.active { display:block; }
+.slide-heading { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
+.slide-heading span { background:#e8f3f5; color:var(--teal); border-radius:99px; padding:6px 9px; font-size:11px; font-weight:800; }
+.slide-heading button { border:1px solid var(--line); border-radius:7px; background:white; height:32px; padding:0 9px; cursor:pointer; font-size:12px; }
+.slide-heading button.done { background:#dff5ec; border-color:#aedcce; color:#147358; }
+.page-text { font-size:14px; line-height:1.75; color:#384457; white-space:pre-wrap; }
+.page-text strong { color:var(--ink); }
+.search-wide { border:1px solid var(--line); background:white; color:var(--ink); }
+.search-wide input { color:var(--ink); }
+.search-wide input::placeholder { color:#98a3b2; }
+.search-results { margin-top:12px; }
+.result { border:0; border-bottom:1px solid var(--line); background:white; width:100%; text-align:left; padding:12px 2px; cursor:pointer; }
+.result strong { display:block; color:var(--blue); font-size:12px; margin-bottom:5px; }
+.result span { font-size:12px; line-height:1.5; color:#4d5a6d; }
+.no-result { color:var(--muted); font-size:13px; padding:20px 2px; }
+
+.overlay { display:none; position:fixed; inset:0; background:rgba(10,23,42,.38); z-index:40; }
+dialog { width:min(760px,calc(100vw - 32px)); border:0; border-radius:14px; padding:22px; box-shadow:0 20px 70px rgba(7,23,48,.25); }
+dialog::backdrop { background:rgba(10,23,42,.38); }
+.dialog-head { display:flex; justify-content:space-between; align-items:flex-start; }
+.dialog-head h2 { margin:0; }
+.dialog-head button { border:0; background:#edf2f7; border-radius:50%; width:34px; height:34px; font-size:21px; cursor:pointer; }
+.dialog-copy { color:var(--muted); font-size:13px; }
+.prompt-choice { display:flex; gap:8px; margin:12px 0; }
+.prompt-choice button { height:36px; border:1px solid var(--line); border-radius:7px; background:white; cursor:pointer; font-size:12px; }
+.prompt-choice button.active { background:#eaf1ff; border-color:#aac2fa; color:#275ed1; font-weight:800; }
+#promptText { width:100%; height:min(360px,45vh); resize:none; border:1px solid var(--line); border-radius:8px; padding:14px; line-height:1.5; font-size:12px; }
+.copy-button { width:100%; height:42px; border:0; border-radius:8px; background:var(--blue); color:white; margin-top:10px; font-weight:800; cursor:pointer; }
+
+@media (max-width: 980px) {
+  .sidebar { transform:translateX(-100%); transition:transform .22s; }
+  .sidebar.open { transform:translateX(0); }
+  .mobile-close { display:block; position:absolute; right:10px; top:10px; border:0; background:rgba(255,255,255,.1); color:white; border-radius:50%; width:32px; height:32px; font-size:20px; }
+  .main { margin-left:0; }
+  .menu-button { display:block; }
+  .overlay.show { display:block; }
+  .workspace { grid-template-columns:1.35fr .65fr; }
+}
+@media (max-width: 760px) {
+  body { overflow:auto; height:auto; }
+  .main { height:auto; min-height:100vh; }
+  .topbar { padding:0 12px; }
+  .prompt-button { font-size:0; width:38px; padding:0; }
+  .prompt-button::after { content:"AI"; font-size:12px; }
+  .study-shell { padding:14px 12px 20px; }
+  .topic-head { height:auto; min-height:94px; gap:12px; }
+  .topic-head h1 { font-size:20px; }
+  .progress-card { width:120px; flex:none; }
+  .workspace { display:flex; flex-direction:column; }
+  .pdf-panel { height:58vh; min-height:420px; }
+  .note-panel { height:auto; min-height:300px; }
+  .tab-content { max-height:none; }
+  .pdf-toolbar a { display:none; }
+}

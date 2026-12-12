@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nöroloji Staj Çalışma Merkezi</title>
+  <meta name="description" content="Nöroloji ders slaytları, sayfa bazlı çalışma ve sınav hazırlığı">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <div>
+        <strong>Nöroloji</strong>
+        <span>Staj Çalışma Merkezi</span>
+      </div>
+    </div>
+    <button class="mobile-close" id="mobileClose" aria-label="Menüyü kapat">×</button>
+    <label class="search">
+      <span aria-hidden="true">⌕</span>
+      <input id="topicSearch" type="search" placeholder="Konularda ara..." autocomplete="off">
+    </label>
+    <nav class="topic-list" id="topicList" aria-label="Nöroloji konuları"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Menüyü aç">☰</button>
+      <div class="breadcrumbs">
+        <span>Nöroloji</span>
+        <b>/</b>
+        <strong id="breadcrumbTopic">Konuyu seçin</strong>
+      </div>
+      <button class="prompt-button" id="openPrompt">AI ders anlatımı promptu</button>
+    </header>
+
+    <section class="study-shell">
+      <div class="topic-head">
+        <div>
+          <p class="eyebrow" id="topicNumber">KONU</p>
+          <h1 id="topicTitle">Nöroloji Ders Slaytları</h1>
+        </div>
+        <div class="progress-card">
+          <div class="progress-label"><span>Çalışma ilerlemesi</span><strong id="progressText">0%</strong></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <section class="pdf-panel">
+          <div class="pdf-toolbar">
+            <button id="prevPage" title="Önceki sayfa">←</button>
+            <div class="page-control">
+              <button id="pageMinus" title="Sayfa sayısını azalt">−</button>
+              <span><input id="pageInput" type="number" min="1" value="1"> / <b id="pageCount">—</b></span>
+              <button id="pagePlus" title="Sayfa sayısını artır">+</button>
+            </div>
+            <button id="nextPage" title="Sonraki sayfa">→</button>
+            <a id="downloadPdf" href="#" download>PDF indir</a>
+          </div>
+          <iframe id="pdfFrame" title="PDF slayt görüntüleyici"></iframe>
+        </section>
+
+        <aside class="note-panel">
+          <div class="note-tabs">
+            <button class="active" data-tab="page">Sayfa notu</button>
+            <button data-tab="search">Arama</button>
+          </div>
+          <div class="tab-content active" id="pageTab">
+            <div class="slide-heading">
+              <span id="slideBadge">Sayfa 1</span>
+              <button id="markPage">Tamamlandı</button>
+            </div>
+            <h2 id="pageTitle">Konuyu seç</h2>
+            <div id="pageText" class="page-text">
+              Sol menüden bir ders konusu seçerek sayfa sayfa çalışmaya başlayabilirsin.
+            </div>
+          </div>
+          <div class="tab-content" id="searchTab">
+            <label class="search search-wide">
+              <span aria-hidden="true">⌕</span>
+              <input id="slideSearch" type="search" placeholder="Slaytta ara...">
+            </label>
+            <div id="searchResults" class="search-results"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <dialog id="promptDialog">
+    <div class="dialog-head">
+      <div>
+        <p class="eyebrow">YAPAY ZEKA PROMPTU</p>
+        <h2>Sayfa sayfa ders anlatımı</h2>
+      </div>
+      <button id="closePrompt" aria-label="Kapat">×</button>
+    </div>
+    <p class="dialog-copy">Bu promptu ChatGPT, Claude veya Copilot'a yapıştırıp ilgili PDF'yi yükleyebilirsin.</p>
+    <div class="prompt-choice">
+      <button class="active" data-prompt="slides">Slaytın sayfa sayfa anlatımı</button>
+      <button data-prompt="disease">Hastalık/konu anlatımı</button>
+    </div>
+    <textarea id="promptText" readonly></textarea>
+    <button class="copy-button" id="copyPrompt">Promptu kopyala</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
