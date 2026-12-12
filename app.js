@@ -191,6 +191,18 @@ function toList(value) {
 }
 
 function formatTeaching(text) {
+  if (text && typeof text === 'object') {
+    const labels = [
+      ['slayt', '📌 Slaytta'],
+      ['dersKitabi', '📚 Textbook'],
+      ['gorsel', '🖼️ Görsel/tablo'],
+      ['guncelUyari', '⚠️ Güncel yaklaşım']
+    ];
+    text = labels
+      .map(([key, label]) => text[key] ? `${label}: ${text[key].replace(/^(?:📌 Slaytta|📚 Textbook|⚠️ Güncel fark):?\s*/, '')}` : '')
+      .filter(Boolean)
+      .join('\n');
+  }
   const paragraphs = String(text)
     .replace(/\n+/g, ' ')
     .split(/(?<=\.)\s+(?=(?:📌|📚|⚠️|🧠|🎯|🚨)|[A-ZİĞÜŞÖÇ])/)
