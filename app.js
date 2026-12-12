@@ -2,6 +2,8 @@ const state = {
   topics: [],
   topicIndex: 0,
   page: 1,
+  summary: null,
+  summaryError: null,
   completed: JSON.parse(localStorage.getItem('noroloji-completed') || '{}')
 };
 
@@ -57,6 +59,13 @@ function renderTopics(filter = '') {
   });
 }
 
+function flattenText(value) {
+  if (value == null) return '';
+  if (Array.isArray(value)) return value.map(flattenText).join(' ');
+  if (typeof value === 'object') return Object.values(value).map(flattenText).join(' ');
+  return String(value);
+}
+
 function selectTopic(i) {
   state.topicIndex = i;
   const topic = state.topics[i];
@@ -70,16 +79,28 @@ function selectTopic(i) {
   el('pageCount').textContent = topic.pages;
   el('downloadPdf').href = topic.file;
   state.summary = null;
+  state.summaryError = null;
+  renderTopicOverview(null);
+  renderDiseaseSummaries(null);
   fetch(`summaries/topic-${String(i + 1).padStart(2, '0')}.json`)
-    .then(r => r.ok ? r.json() : null)
+    .then(r => {
+      if (!r.ok) throw new Error(`Özet dosyası yüklenemedi (HTTP ${r.status}).`);
+      return r.json();
+    })
     .then(summary => {
+      if (state.topicIndex !== i) return;
       state.summary = summary;
+      renderTopicOverview(summary);
       renderDiseaseSummaries(summary);
+      renderAllLessons(summary);
       updatePage();
     })
     .catch(() => {
+      if (state.topicIndex !== i) return;
       state.summary = null;
+      state.summaryError = 'Bu dersin hazırlanmış anlatımı yüklenemedi. İnternet bağlantısını kontrol edip sayfayı yenileyin.';
       renderDiseaseSummaries(null);
+      updatePage();
     });
   updatePage();
   updateProgress();
@@ -94,18 +115,14 @@ function updatePage() {
   el('slideBadge').textContent = `Sayfa ${state.page}`;
   el('pdfFrame').src = `${topic.file}#page=${state.page}&toolbar=1&navpanes=0&view=FitH`;
   const page = topic.content[state.page - 1];
-  el('pageTitle').textContent = topic.title;
   const summaryPage = state.summary?.pages?.[state.page - 1];
+  el('pageTitle').textContent = `Sayfa ${state.page} — ${summaryPage?.title || topic.title}`;
+  el('topicOverview').hidden = state.page !== 1 || !state.summary;
   if (summaryPage) {
-    const exam = toList(summaryPage.exam);
-    const keep = toList(summaryPage.keep);
-    const teaching = String(summaryPage.teaching || page?.text || 'Bu sayfa için geniş açıklama bulunamadı.');
-    el('pageText').innerHTML =
-      formatTeaching(teaching) +
-      (exam.length ? `<div class="lesson-block"><strong>🎯 Sınavda sorulabilir</strong>${exam.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '') +
-      (keep.length ? `<div class="lesson-block lesson-keep"><strong>📌 Bu sayfadan aklında kalması gerekenler</strong>${keep.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '');
+    const quiz = state.summary?.checkpointQuizzes?.find(item => Number(item.afterPage) === state.page);
+    el('pageText').innerHTML = renderPageLesson(summaryPage, state.page, quiz, state.topicIndex);
   } else {
-    el('pageText').textContent = page?.text || 'Bu sayfadan çıkarılabilir metin bulunamadı.';
+    el('pageText').textContent = state.summaryError || page?.text || 'Bu sayfadan çıkarılabilir metin bulunamadı.';
   }
   const key = `${state.topicIndex}:${state.page}`;
   el('markPage').textContent = state.completed[key] ? 'Tamamlandı ✓' : 'Tamamlandı';
@@ -145,6 +162,7 @@ document.querySelectorAll('.note-tabs button').forEach(button => {
     document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
     button.classList.add('active');
     const tabId = button.dataset.tab === 'page' ? 'pageTab'
+      : button.dataset.tab === 'all' ? 'allTab'
       : button.dataset.tab === 'summary' ? 'summaryTab'
       : 'searchTab';
     el(tabId).classList.add('active');
@@ -171,23 +189,181 @@ function renderDiseaseSummaries(summary) {
   };
   container.innerHTML = (summary.diseaseSummaries || []).map((item, i) => {
     const sections = Object.entries(item.sections || {}).map(([key, value]) =>
-      `<div class="disease-section"><strong>${names[key] || key}</strong><p>${escapeHtml(value)}</p></div>`
+      `<div class="disease-section"><strong>${names[key] || key}</strong>${renderMarkdown(typeof value === 'string' ? value : JSON.stringify(value))}</div>`
     ).join('');
     return `<article class="disease-card"><h3>${i + 1}. ${escapeHtml(item.title)}</h3><div class="sections">${sections}</div></article>`;
   }).join('') || '<div class="no-result">Bu konuda ayrı hastalık özeti bulunamadı.</div>';
+}
+
+function renderPageLesson(page, pageNumber, quiz, topicIndex = state.topicIndex) {
+  const exam = toList(page.exam);
+  const keep = toList(page.keep);
+  const teaching = page.teaching || 'Bu sayfa için geniş açıklama bulunamadı.';
+  const visual = renderSourceVisual(page, pageNumber, topicIndex);
+  return visual +
+    formatTeaching(teaching) +
+    (exam.length ? `<div class="lesson-block"><strong>🎯 Sınavda sorulabilir</strong>${exam.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '') +
+    (keep.length ? `<div class="lesson-block lesson-keep"><strong>📌 Bu sayfadan aklında kalması gerekenler</strong>${keep.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '') +
+    renderCheckpointQuiz(quiz);
+}
+
+function renderAllLessons(summary) {
+  const container = el('allLessons');
+  if (!summary?.pages) {
+    container.innerHTML = '<div class="no-result">Bu dersin anlatımları yükleniyor...</div>';
+    return;
+  }
+  const topicIndex = state.topicIndex;
+  container.innerHTML = summary.pages.map((page, i) => {
+    const pageNumber = Number(page.n) || i + 1;
+    const quiz = summary.checkpointQuizzes?.find(item => Number(item.afterPage) === pageNumber);
+    return `<details class="all-lesson" data-page="${pageNumber}"><summary><span>Sayfa ${pageNumber}</span><strong>${escapeHtml(page.title || summary.topic)}</strong></summary><div class="all-lesson-content">${renderPageLesson(page, pageNumber, quiz, topicIndex)}</div></details>`;
+  }).join('');
+  container.querySelectorAll('.all-lesson').forEach(item => {
+    item.addEventListener('toggle', () => {
+      if (!item.open || state.topicIndex !== topicIndex) return;
+      state.page = Number(item.dataset.page);
+      updatePage();
+    });
+  });
 }
 
 function escapeHtml(value) {
   return String(value || '')
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;');
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
 }
 
 function toList(value) {
   if (!value) return [];
   if (Array.isArray(value)) return value.filter(Boolean).map(String);
+  if (typeof value === 'object') return Object.values(value).flatMap(toList);
   return String(value).split(/\n|•/).map(s => s.trim()).filter(Boolean);
+}
+
+function renderTopicOverview(summary) {
+  const container = el('topicOverview');
+  if (!summary) {
+    container.innerHTML = '';
+    container.hidden = true;
+    return;
+  }
+  const overview = summary.overview || summary.introduction || summary.description || '';
+  const plan = summary.studyPlan || summary.plan || [];
+  const planRows = Array.isArray(plan)
+    ? plan.map(item => Array.isArray(item)
+      ? item
+      : typeof item === 'string'
+        ? ['', item]
+        : [item.pages || item.range || '', item.topic || item.title || item.description || ''])
+    : Object.entries(plan).map(([range, topic]) => [range, topic]);
+  const overviewHtml = overview
+    ? `<div>${renderMarkdown(typeof overview === 'string' ? overview : JSON.stringify(overview))}</div>`
+    : '';
+  const planHtml = planRows.length
+    ? `<h3>Bu dersin çalışma planı</h3><table><thead><tr><th>Sayfalar</th><th>Konu</th></tr></thead><tbody>${planRows.map(row => `<tr><td>${escapeHtml(row[0])}</td><td>${escapeHtml(row[1])}</td></tr>`).join('')}</tbody></table>`
+    : '';
+  container.innerHTML = (overviewHtml || planHtml)
+    ? `${overviewHtml}${planHtml}`
+    : `<h3>Dersin haritası</h3><p>${escapeHtml(summary.topic)} sunumu toplam ${summary.totalPages} sayfadır. Sayfaları sırayla inceleyin; slaytın metnini, mekanizmasını ve klinik bağlantısını birlikte çalışın.</p>`;
+  container.hidden = false;
+}
+
+function renderSourceVisual(page, pageNumber = state.page, topicIndex = state.topicIndex) {
+  const visual = page.visual;
+  if (!visual) return '';
+  if (visual.type === 'flow' && Array.isArray(visual.steps)) {
+    return `<figure class="source-visual flow-visual"><figcaption>${escapeHtml(visual.title || visual.description || 'Mekanizma akışı')}</figcaption><div>${visual.steps.map((step, i) => `${i ? '<span aria-hidden="true">↓</span>' : ''}<strong>${escapeHtml(step)}</strong>`).join('')}</div></figure>`;
+  }
+  if (visual.type === 'source' && !visual.image && !visual.src) {
+    const description = visual.description || 'Kaynak slayttaki görsel açıklaması.';
+    return `<figure class="source-visual"><figcaption>Kaynak görsel</figcaption><p>${escapeHtml(description)}</p></figure>`;
+  }
+  const topicNumber = String(topicIndex + 1).padStart(2, '0');
+  const pageNumberString = String(pageNumber).padStart(3, '0');
+  const src = visual.image || visual.src || `summaries/assets/topic-${topicNumber}/page-${pageNumberString}.jpg`;
+  const description = typeof visual === 'string'
+    ? visual
+    : visual.description || visual.caption || 'Slayttaki görsel.';
+  return `<figure class="source-visual"><img src="${escapeHtml(src)}" alt="${escapeHtml(description)}" loading="lazy" onerror="if(!this.dataset.fallback&&this.src.endsWith('.jpg')){this.dataset.fallback='1';this.src=this.src.slice(0,-4)+'.png'}else{this.hidden=true}"><figcaption>${escapeHtml(description)}</figcaption></figure>`;
+}
+
+function renderCheckpointQuiz(quiz) {
+  if (!quiz || !Array.isArray(quiz.questions) || !quiz.questions.length) return '';
+  const answers = Array.isArray(quiz.answers) ? quiz.answers : [];
+  return `<section class="checkpoint-quiz"><h3>🩺 Staj sınavı kontrolü</h3><p>Önce kendin cevapla; ardından örnek yanıtı açıp kontrol et.</p>${quiz.questions.map((question, i) => `<details><summary>${escapeHtml(question)}</summary><div>${renderMarkdown(answers[i] || 'Bu sorunun yanıtı için önce sayfa anlatımını tekrar gözden geçir.')}</div></details>`).join('')}</section>`;
+}
+
+function renderMarkdown(text) {
+  const lines = String(text || '').replace(/\r/g, '').split('\n');
+  const blocks = [];
+  let paragraph = [];
+  let list = [];
+  let listType = '';
+  let table = [];
+
+  const inline = value => escapeHtml(value)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
+  const flushParagraph = () => {
+    if (paragraph.length) blocks.push(`<p>${inline(paragraph.join(' '))}</p>`);
+    paragraph = [];
+  };
+  const flushList = () => {
+    if (!list.length) return;
+    const tag = listType === 'ol' ? 'ol' : 'ul';
+    blocks.push(`<${tag}>${list.map(item => `<li>${inline(item)}</li>`).join('')}</${tag}>`);
+    list = [];
+    listType = '';
+  };
+  const flushTable = () => {
+    if (table.length < 2) { table.forEach(row => paragraph.push(row)); table = []; return; }
+    const rows = table.filter(row => !/^\s*\|?[\s:|-]+\|?\s*$/.test(row));
+    const cells = row => row.trim().replace(/^\||\|$/g, '').split('|').map(cell => cell.trim());
+    const head = cells(rows[0] || '');
+    const body = rows.slice(1).map(cells);
+    blocks.push(`<table><thead><tr>${head.map(cell => `<th>${inline(cell)}</th>`).join('')}</tr></thead><tbody>${body.map(row => `<tr>${row.map(cell => `<td>${inline(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
+    table = [];
+  };
+  const flush = () => { flushParagraph(); flushList(); flushTable(); };
+
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line) { flush(); continue; }
+    if (line.startsWith('|') && line.includes('|', 1)) {
+      flushParagraph(); flushList(); table.push(line); continue;
+    }
+    flushTable();
+    const heading = line.match(/^(#{1,4})\s+(.+)$/);
+    if (heading) {
+      flushParagraph(); flushList();
+      const level = Math.min(4, Number(heading[1].length) + 1);
+      blocks.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+      continue;
+    }
+    if (/^---+$/.test(line)) { flush(); blocks.push('<hr>'); continue; }
+    const item = line.match(/^([-*]|\d+[.)])\s+(.+)$/);
+    if (item) {
+      flushParagraph();
+      const type = /^\d/.test(item[1]) ? 'ol' : 'ul';
+      if (listType && listType !== type) flushList();
+      listType = type;
+      list.push(item[2]);
+      continue;
+    }
+    if (line.startsWith('> ')) {
+      flushParagraph(); flushList();
+      blocks.push(`<blockquote>${inline(line.slice(2))}</blockquote>`);
+      continue;
+    }
+    paragraph.push(line);
+  }
+  flush();
+  return blocks.join('');
 }
 
 function formatTeaching(text) {
@@ -199,16 +375,11 @@ function formatTeaching(text) {
       ['guncelUyari', '⚠️ Güncel yaklaşım']
     ];
     text = labels
-      .map(([key, label]) => text[key] ? `${label}: ${text[key].replace(/^(?:📌 Slaytta|📚 Textbook|⚠️ Güncel fark):?\s*/, '')}` : '')
+      .map(([key, label]) => text[key] ? `${label}: ${String(text[key]).replace(/^(?:📌 Slaytta|📚 Textbook|⚠️ Güncel fark):?\s*/, '')}` : '')
       .filter(Boolean)
       .join('\n');
   }
-  const paragraphs = String(text)
-    .replace(/\n+/g, ' ')
-    .split(/(?<=\.)\s+(?=(?:📌|📚|⚠️|🧠|🎯|🚨)|[A-ZİĞÜŞÖÇ])/)
-    .map(part => part.trim())
-    .filter(Boolean);
-  return paragraphs.map(part => `<p>${escapeHtml(part)}</p>`).join('');
+  return renderMarkdown(text);
 }
 
 el('slideSearch').oninput = e => {
@@ -218,63 +389,19 @@ el('slideSearch').oninput = e => {
   const topic = state.topics[state.topicIndex];
   const matches = state.summary?.pages
     ? state.summary.pages.filter(p =>
-        `${p.title} ${p.slideText} ${p.teaching} ${(p.keep || []).join(' ')}`
+        `${p.title} ${p.slideText} ${flattenText(p.teaching)} ${flattenText(p.keep)}`
           .toLocaleLowerCase('tr')
           .includes(query))
     : topic.content.filter(p => p.text.toLocaleLowerCase('tr').includes(query));
   const limitedMatches = matches.slice(0, 40);
   if (!matches.length) { results.innerHTML = '<div class="no-result">Bu konuda eşleşme bulunamadı.</div>'; return; }
   results.innerHTML = limitedMatches.map(p => {
-    const text = (p.text || p.teaching || p.slideText || '').replace(/\s+/g, ' ');
+    const text = (p.text || flattenText(p.teaching) || p.slideText || '').replace(/\s+/g, ' ');
     const idx = text.toLocaleLowerCase('tr').indexOf(query);
     const snippet = text.slice(Math.max(0, idx - 55), Math.min(text.length, idx + 150));
     return `<button class="result" data-page="${p.n}"><strong>Sayfa ${p.n}</strong><span>…${snippet}…</span></button>`;
   }).join('');
   results.querySelectorAll('.result').forEach(b => b.onclick = () => { state.page = Number(b.dataset.page); updatePage(); document.querySelector('[data-tab="page"]').click(); });
-};
-
-const slidePrompt = `Ben tıp fakültesi öğrencisiyim ve staj sınavlarıma hazırlanıyorum. Sana hocamın ders slaytını/PDF'sini yüklediğimde bu materyali yalnızca özetlemeni istemiyorum. Slaytın her sayfasını sırasıyla, hiçbir sayfayı atlamadan bana ders anlatır gibi öğretmeni istiyorum.
-
-Slaytta bulunan bilgileri öncelikli kabul et; kısa veya açıklamasız noktaları güvenilir temel nöroloji textbookları ve güncel kılavuzlarla tamamla.
-Her sayfa için: "📄 Sayfa X — [konu]" başlığı aç. Başlıklar, maddeler, tablolar, şemalar, grafikler, tanı kriterleri, tedavi algoritmaları, laboratuvar değerleri ve görselleri tek tek ele al.
-Kısa klinik bilgileri normal fizyoloji → patofizyolojik bozukluk → organ değişikliği → semptom/bulgu → tanı → tedavi zinciriyle açıkla.
-Her sayfanın sonunda "📌 Bu sayfadan aklında kalması gerekenler" altında 2-5 kritik mesaj ver.
-Yaklaşık 5-10 sayfada bir "🩺 Staj sınavı kontrolü" yap, 3-5 soru sor ve cevapları hemen verme.
-Slayt ile ek bilgiyi ayır; tarihsel veya güncel yaklaşım farkını "⚠️ Slaytta böyle verilmiş; ancak güncel yaklaşımda..." şeklinde belirt.
-İlk PDF genel yapısını değerlendir ve toplam sayfa sayısını söyle, ardından Sayfa 1'den anlatmaya başla. Tek seferde bütün PDF'yi yüzeysel biçimde bitirme; bölümler halinde ilerle ve "devam" dediğimde kaldığım sayfanın hemen sonrasından devam et.`;
-
-const diseasePrompt = `Ben tıp fakültesi öğrencisiyim ve staj/sözlü/yazılı sınavlarıma hazırlanıyorum. Bana belirtilen nöroloji hastalığını veya konusunu tıp öğrencisinin bilmesi gereken düzeyde, ezberletmek yerine neden-sonuç ilişkisi kurarak öğret.
-
-Öncelikle ilgili nöroloji textbook bilgilerine ve güncel güvenilir kılavuzlara dayandır. Aşağıdaki sırayı uygula:
-1. Tanım
-2. Etiyoloji ve risk faktörleri
-3. Patofizyoloji (normal fizyolojiden başlayarak basamak basamak)
-4. Hasta profili, tipik başvuru ve 2-3 cümlelik senaryo
-5. Klinik bulgular ve nedenleri
-6. Tanı sırası: öykü → muayene → laboratuvar → görüntüleme → spesifik testler
-7. Ayırıcı tanılar ve sınav ayrım noktaları
-8. Acil yaklaşım → destek tedavisi → birinci basamak tedavi → alternatif/girişim/cerrahi
-9. Komplikasyonlar ve prognoz
-10. ⭐ Mutlaka bil, ⚠️ Sık karıştırılır, 🎯 Sözlüde sorulabilir, 🧠 Akılda tut
-11. 5 adet kolaydan zora sözlü sınav sorusu sor; cevapları benim cevaplamamı bekle.
-
-Türkçe anlat, önemli terimleri İngilizcesiyle verebilirsin. Güncel olmayan tedavi vermez, kaynaklar arasında fark varsa belirt.`;
-
-el('promptText').value = slidePrompt;
-document.querySelectorAll('.prompt-choice button').forEach(button => {
-  button.onclick = () => {
-    document.querySelectorAll('.prompt-choice button').forEach(b => b.classList.remove('active'));
-    button.classList.add('active');
-    el('promptText').value = button.dataset.prompt === 'slides' ? slidePrompt : diseasePrompt;
-  };
-});
-
-el('openPrompt').onclick = () => el('promptDialog').showModal();
-el('closePrompt').onclick = () => el('promptDialog').close();
-el('copyPrompt').onclick = async () => {
-  await navigator.clipboard.writeText(el('promptText').value);
-  el('copyPrompt').textContent = 'Kopyalandı ✓';
-  setTimeout(() => el('copyPrompt').textContent = 'Promptu kopyala', 1600);
 };
 
 el('menuButton').onclick = () => { el('sidebar').classList.add('open'); el('overlay').classList.add('show'); };

@@ -32,7 +32,6 @@
         <b>/</b>
         <strong id="breadcrumbTopic">Konuyu seçin</strong>
       </div>
-      <button class="prompt-button" id="openPrompt">AI ders anlatımı promptu</button>
     </header>
 
     <section class="study-shell">
@@ -65,6 +64,7 @@
         <aside class="note-panel">
           <div class="note-tabs">
             <button class="active" data-tab="page">Sayfa anlatımı</button>
+            <button data-tab="all">Tüm sayfalar</button>
             <button data-tab="summary">Konuların özeti</button>
             <button data-tab="search">Arama</button>
           </div>
@@ -74,9 +74,17 @@
               <button id="markPage">Tamamlandı</button>
             </div>
             <h2 id="pageTitle">Konuyu seç</h2>
+            <section id="topicOverview" class="topic-overview" hidden></section>
             <div id="pageText" class="page-text">
               Sol menüden bir ders konusu seçerek sayfa sayfa çalışmaya başlayabilirsin.
             </div>
+          </div>
+          <div class="tab-content" id="allTab">
+            <div class="all-lessons-heading">
+              <h2>Tüm sayfa anlatımları</h2>
+              <p>Bir sayfayı açarak anlatımını okuyabilir, başlığına tıklayarak slaytı o sayfaya alabilirsin.</p>
+            </div>
+            <div id="allLessons" class="all-lessons"></div>
           </div>
           <div class="tab-content" id="summaryTab">
             <div id="diseaseSummaries" class="disease-summaries">
@@ -96,23 +104,6 @@
   </main>
 
   <div class="overlay" id="overlay"></div>
-  <dialog id="promptDialog">
-    <div class="dialog-head">
-      <div>
-        <p class="eyebrow">YAPAY ZEKA PROMPTU</p>
-        <h2>Sayfa sayfa ders anlatımı</h2>
-      </div>
-      <button id="closePrompt" aria-label="Kapat">×</button>
-    </div>
-    <p class="dialog-copy">Bu promptu ChatGPT, Claude veya Copilot'a yapıştırıp ilgili PDF'yi yükleyebilirsin.</p>
-    <div class="prompt-choice">
-      <button class="active" data-prompt="slides">Slaytın sayfa sayfa anlatımı</button>
-      <button data-prompt="disease">Hastalık/konu anlatımı</button>
-    </div>
-    <textarea id="promptText" readonly></textarea>
-    <button class="copy-button" id="copyPrompt">Promptu kopyala</button>
-  </dialog>
-
   <script src="app.js"></script>
 </body>
 </html>

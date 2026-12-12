@@ -6,433 +6,695 @@
       "n": 1,
       "title": "U Z . D R . F Ü G E N S Ö N M E Z Ç E T İ N K AYA",
       "slideText": "U Z . D R . F Ü G E N S Ö N M E Z Ç E T İ N K AYA\nDEMANS",
-      "teaching": "📌 Slaytta: DEMANS. 📚 Textbook: Demans, bilişsel kaybın günlük bağımsızlığı bozduğu klinik sendromdur; Alzheimer bunun sık nedenlerinden biridir. Kapak slaydı hastaya yönelik tanı ya da tedavi içermez.",
+      "teaching": "Slayt bilgisi: DEMANS. Arka plan bilgisi: Demans, bilişsel kaybın günlük bağımsızlığı bozduğu klinik sendromdur; Alzheimer bunun sık nedenlerinden biridir. Kapak slaydı hastaya yönelik tanı ya da tedavi içermez.",
       "keep": false,
-      "exam": "Kapak slaydı; konu ve kapsamı tanı."
+      "exam": []
     },
     {
       "n": 2,
-      "title": "DEMANS",
+      "title": "Demans: Sendromun Tanımı",
       "slideText": "DEMANS\n \n \n \n \n \nZaman içinde gelişen , ilerleyerek devam eden, \nyüksek serebral fonksiyon ve davranışların çok yönlü \nbozukluklarının  oluşturduğu bir tablodur.",
-      "teaching": "📌 Slaytta: Zaman içinde gelişen , ilerleyerek devam eden; yüksek serebral fonksiyon ve davranışların çok yönlü; bozukluklarının oluşturduğu bir tablodur. Klinik yorum: Demans zaman içinde gelişen çok alanlı bilişsel ve davranışsal gerilemedir; Alzheimer bu çatı altındaki özgül nörodejeneratif nedenlerden biridir. 📚 Textbook: Demans tanısı bellek yakınmasından ibaret değildir: bilişsel gerileme önceki düzeye göre belirgin olmalı ve günlük işlevi etkilemelidir. Alzheimer hastalığında tipik olarak sinsi, ilerleyici yakın bellek kaybı öne çıkar. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MCI'da bilişsel düşüş vardır fakat bağımsızlık korunur; her Alzheimer patolojisi klinik demans anlamına gelmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Demansı zaman içinde gelişen ve ilerleyen, yüksek serebral işlevler ile davranışın çok yönlü bozulduğu klinik tablo olarak tanımlar.\nKlinik açıklama: Demans tek bir hastalık veya yalnızca unutkanlık değildir; kişinin önceki bilişsel düzeyinde düşme ve bu düşmenin bağımsız yaşamı bozmasıyla tanınan sendromdur. Bellek yanında dil, dikkat, yürütücü işlev, görsel-uzamsal beceri ve sosyal biliş de etkilenebilir.\nArka plan bilgisi: Tanının odağı önce “bilişte ne değişti ve bu günlük yaşama nasıl yansıdı?” sorusudur. Yakınından alınan örnekler ilaç yönetimi, para işleri, yol bulma ve öz bakımda önceki düzeye göre kaybı gösterir. Akut saatler-günler içinde başlayan dikkat bozukluğu demanstan önce deliryum açısından değerlendirilir.\nGüncel fark: Bu sayfa sendromu tanımlar; etiyoloji veya Alzheimer patolojisini söylemez. Neden sınıflaması, sendrom doğrulandıktan sonra yapılır.",
+      "keep": [
+        "Önce sendrom ve işlev kaybını tanımla; ardından nedenini araştır."
+      ],
+      "exam": [
+        "Demans, bilişsel gerilemenin günlük bağımsızlığı bozduğu klinik sendromdur; tek başına Alzheimer hastalığı değildir."
+      ]
     },
     {
       "n": 3,
-      "title": "DEMANS",
+      "title": "Demans Tanısında Bilişsel Alan ve İşlev",
       "slideText": "DEMANS \n• Bellek, düşünme, dil, dikkat, karar verme ve \nmekansal algı gibi bilişsel işlevlerin günlük yaşam \naktivitelerini engelleyecek derecede ilerleyici kaybı \nile karakterize kronik bir sendromdur.",
-      "teaching": "📌 Slaytta: Bellek, düşünme, dil, dikkat, karar verme ve; mekansal algı gibi bilişsel işlevlerin günlük yaşam; aktivitelerini engelleyecek derecede ilerleyici kaybı; ile karakterize kronik bir sendromdur. Klinik yorum: Demans zaman içinde gelişen çok alanlı bilişsel ve davranışsal gerilemedir; Alzheimer bu çatı altındaki özgül nörodejeneratif nedenlerden biridir. 📚 Textbook: Demans tanısı bellek yakınmasından ibaret değildir: bilişsel gerileme önceki düzeye göre belirgin olmalı ve günlük işlevi etkilemelidir. Alzheimer hastalığında tipik olarak sinsi, ilerleyici yakın bellek kaybı öne çıkar. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MCI'da bilişsel düşüş vardır fakat bağımsızlık korunur; her Alzheimer patolojisi klinik demans anlamına gelmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Bellek, düşünme, dil, dikkat, karar verme ve mekânsal algıdaki ilerleyici kaybın günlük yaşam etkinliklerini engelleyecek düzeye ulaşmasını vurgular.\nKlinik açıklama: Bu slayt tanımın iki klinik eşiğini açar: birden fazla bilişsel işlevde önceki düzeye göre gerileme ve bu gerilemenin günlük işlevde somut karşılığı. Hasta yakın zamanda öğrenilen bilgiyi unutabilir, hesap yaparken zorlanabilir, konuşmada kelime bulamayabilir veya tanıdık yerde yönünü kaybedebilir; hangi alanın ilk etkilendiği neden hakkında ipucu verir.\nArka plan bilgisi: Temel öz bakım korunurken alışveriş, finans, yolculuk ve ilaç düzenleme gibi araçsal etkinlikler önce bozulabilir. MCI'da test/öyküyle gerileme olsa da bağımsızlık genel olarak korunur; demans tanısında işlev kaybı belirleyicidir.\nGüncel fark: Düşük tarama puanı tek başına demans değildir; eğitim, dil, işitme/görme, depresyon ve motor engeller ölçümü etkileyebilir. İşlev değerlendirmesi hasta ve yakınından örneklerle doğrulanır.",
+      "keep": [
+        "Bilişsel alanları ve günlük işlev üzerindeki etkilerini ayrı ayrı sorgula."
+      ],
+      "exam": [
+        "Demans için bilişsel gerilemeye ek olarak bağımsız günlük yaşamda anlamlı etkilenme aranır; bu eşik MCI'dan ayırır."
+      ]
     },
     {
       "n": 4,
-      "title": "• Demans bir çatı terim , Alzheimer ise bu çatının",
+      "title": "Demans Sendromu ile Alzheimer Hastalığı Arasındaki Hiyerarşi",
       "slideText": "• Demans bir çatı terim , Alzheimer ise bu çatının \naltındaki en yaygın hastalıktır. \n• Her Alzheimer hastası aynı zamanda bir demans \nhastasıdır, ancak her demans hastası Alzheimer \ndeğildir.",
-      "teaching": "📌 Slaytta: altındaki en yaygın hastalıktır.; Her Alzheimer hastası aynı zamanda bir demans; hastasıdır, ancak her demans hastası Alzheimer; değildir. Klinik yorum: Demans zaman içinde gelişen çok alanlı bilişsel ve davranışsal gerilemedir; Alzheimer bu çatı altındaki özgül nörodejeneratif nedenlerden biridir. 📚 Textbook: Demans tanısı bellek yakınmasından ibaret değildir: bilişsel gerileme önceki düzeye göre belirgin olmalı ve günlük işlevi etkilemelidir. Alzheimer hastalığında tipik olarak sinsi, ilerleyici yakın bellek kaybı öne çıkar. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MCI'da bilişsel düşüş vardır fakat bağımsızlık korunur; her Alzheimer patolojisi klinik demans anlamına gelmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: “Demans”ın bir çatı/sendrom terimi; Alzheimer hastalığının bu sendromun en sık nedenlerinden biri olduğunu vurgular. Alzheimer'lı kişinin demans sendromu olabilir, fakat her demans Alzheimer değildir.\nKlinik açıklama: Klinik sırayı tersine çevirmeyin: önce kişinin bilişsel bağımsızlığı etkileyen bir demans sendromu olup olmadığını belirleyin, sonra etiyolojiyi sınıflandırın. Olası nedenler arasında Alzheimer, vasküler hastalık, Lewy cisimcikli demans, frontotemporal dejenerasyon ve düzeltilebilir ikincil nedenler bulunur.\nArka plan bilgisi: “Alzheimer hastalığı” biyolojik/klinik bir etiyolojiyi belirtir; “demans” işlev düzeyini tarif eden klinik sendromdur. Alzheimer patolojisi bulunan biri henüz bağımsızlığını koruyorsa bu tek başına demans evresinde olduğu anlamına gelmez.\nGüncel fark: Bu hiyerarşi MCI ayrımını da açıklığa kavuşturur: bilişsel düşüş olabilir ama demans için bağımsızlıktaki kayıp aranır. Bir hastaya yalnızca unutkanlığa bakarak Alzheimer etiketi koymayın.",
+      "keep": [
+        "Sendromu, etiyolojiyi ve hastalık evresini birbirinden ayrı adlandır."
+      ],
+      "exam": [
+        "Demans sendromdur; Alzheimer olası nedenlerden biridir. Her demans Alzheimer değildir ve biyolojik Alzheimer demans evresiyle aynı şey değildir."
+      ]
     },
     {
       "n": 5,
       "title": "Demans ve Alzheimer karşılaştırma tablosu",
       "slideText": "",
-      "teaching": "📌 Slaytta: Tabloda demans sendromu ile Alzheimer; kapsam, neden ve geri döndürülebilirlik satırları üzerinden karşılaştırılır.. Klinik yorum: Karşılaştırma tablosu demansı geniş sendrom, Alzheimer'ı ise bu sendromun en sık nedenlerinden biri olarak; kapsam, neden ve geri döndürülebilirlik boyutlarıyla ayırır. 📚 Textbook: Tabloya göre bazı demans nedenleri tedavi edilebilir veya düzeltilebilirken Alzheimer ilerleyici nörodejenerasyondur; geri dönüşebilir nedenleri taramak tanısal değerlendirmenin parçasıdır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tedavi edilebilir neden saptamak her bilişsel kaybın tamamen düzeleceğini garanti etmez; yaşlılarda karma patoloji sık görülür.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Klinik açıklama: Karşılaştırma tablosu demansı geniş sendrom, Alzheimer'ı ise bu sendromun en sık nedenlerinden biri olarak; kapsam, neden ve geri döndürülebilirlik boyutlarıyla ayırır. Arka plan bilgisi: Tabloya göre bazı demans nedenleri tedavi edilebilir veya düzeltilebilirken Alzheimer ilerleyici nörodejenerasyondur; geri dönüşebilir nedenleri taramak tanısal değerlendirmenin parçasıdır. Güncel fark: Tedavi edilebilir neden saptamak her bilişsel kaybın tamamen düzeleceğini garanti etmez; yaşlılarda karma patoloji sık görülür. Klinik bağlantı: Demans etiyolojisi tek nedenli olmak zorunda değildir; Alzheimer, damar yükü, ilaç etkisi, uyku ve duyu kaybı aynı kişide bilişi birlikte etkileyebilir.",
+      "keep": [
+        "Karşılaştırma tablosu demansı geniş sendrom, Alzheimer'ı ise bu sendromun en sık nedenlerinden biri olarak; kapsam, neden ve geri döndürülebilirlik boyutlarıyla ayırır."
+      ],
+      "exam": [
+        "Tedavi edilebilir neden saptamak her bilişsel kaybın tamamen düzeleceğini garanti etmez; yaşlılarda karma patoloji sık görülür."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak tablo demans sendromunu Alzheimer hastalığıyla tanım, kapsam, neden ve geri dönüşebilirlik satırlarında karşılaştırır; bazı demans nedenlerinin tedavi edilebilir olabileceğini, Alzheimer'ın özgül bir nörodejeneratif neden olduğunu ayırır."
+      }
     },
     {
       "n": 6,
       "title": "DİĞER SIK GÖRÜLEN DEMANS TİPLERİ VE AYIRICI TANI",
       "slideText": "DİĞER SIK GÖRÜLEN DEMANS TİPLERİ VE AYIRICI TANI \n• Alzheimer dışı  Demanslar \n• Vasküler Demans: Basamaklı kötüleşme, fokal nörolojik \ndefisitler, \n• Lewy Cisimcikli Demans: Dalgalı  kognisyon, görsel \nhalüsinasyonlar, REM uykusu davranış bozukluğu ve belirgin \nparkinsonizm \n• Frontotemporal Demans (FTD): Erken yaşta başlangıç, erken \ndönemde kişilik/davranış değişiklikleri veya primer ilerleyici \nafazi (Pick cisimcikleri).",
-      "teaching": "📌 Slaytta: Alzheimer dışı Demanslar; Vasküler Demans: Basamaklı kötüleşme, fokal nörolojik; defisitler; Lewy Cisimcikli Demans: Dalgalı kognisyon, görsel; halüsinasyonlar, REM uykusu davranış bozukluğu ve belirgin; parkinsonizm. Klinik yorum: Vasküler demans, Lewy cisimcikli demans ve frontotemporal demans; basamaklı seyir, dalgalanan dikkat/halüsinasyon veya erken davranış-dil değişikliğiyle karşılaştırılır. 📚 Textbook: Bilişsel profil, başlangıç yaşı, nörolojik muayene ve MR örüntüsü tanıyı yönlendirir; Alzheimer ile damar veya Lewy patolojisi birlikte bulunabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klinik özellikler örtüşür; yalnızca bir belirtiyle demans alt tipi atanamaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Alzheimer dışı Demanslar; Vasküler Demans: Basamaklı kötüleşme, fokal nörolojik; defisitler; Lewy Cisimcikli Demans: Dalgalı kognisyon, görsel; halüsinasyonlar, REM uykusu davranış bozukluğu ve belirgin; parkinsonizm. Klinik açıklama: Vasküler demans, Lewy cisimcikli demans ve frontotemporal demans; basamaklı seyir, dalgalanan dikkat/halüsinasyon veya erken davranış-dil değişikliğiyle karşılaştırılır. Arka plan bilgisi: Bilişsel profil, başlangıç yaşı, nörolojik muayene ve MR örüntüsü tanıyı yönlendirir; Alzheimer ile damar veya Lewy patolojisi birlikte bulunabilir. Güncel fark: Klinik özellikler örtüşür; yalnızca bir belirtiyle demans alt tipi atanamaz. Klinik bağlantı: Yakınmadan çok önceki düzeye göre değişimi ve bağımsızlığa etkisini sorun; hasta günlük güçlüğü fark etmeyebilir veya telafi edebilir. Yakınından alınan somut örnek tanının klinik anlamını belirler.",
+      "keep": [
+        "Vasküler demans, Lewy cisimcikli demans ve frontotemporal demans; basamaklı seyir, dalgalanan dikkat/halüsinasyon veya erken davranış-dil değişikliğiyle karşılaştırılır."
+      ],
+      "exam": [
+        "Klinik özellikler örtüşür; yalnızca bir belirtiyle demans alt tipi atanamaz."
+      ]
     },
     {
       "n": 7,
       "title": "GERİ DÖNDÜRÜLEBİLİR (REVERSİBL) DEMANS NEDENLERİ",
       "slideText": "GERİ DÖNDÜRÜLEBİLİR (REVERSİBL) DEMANS NEDENLERİ \n• Gözden Kaçırılmaması Gereken \"Taklitçiler\" \n• Metabolik/Nutrisyonel: B12 vitamini eksikliği, Hipotiroidi. \n• Yapısal/Nöroşirürjik: Normal Basınçlı Hidrosefali (NPH) (Triad: \nDemans + Ataksi + Üriner inkontinans), Kronik Subdural \nHematom. \n• Enfeksiyöz: Nörosifiliz (VDRL/RPR), HIV ilişkili demans.",
-      "teaching": "📌 Slaytta: Gözden Kaçırılmaması Gereken \"Taklitçiler\"; Metabolik/Nutrisyonel: B12 vitamini eksikliği, Hipotiroidi.; Yapısal/Nöroşirürjik: Normal Basınçlı Hidrosefali (NPH) (Triad; Demans + Ataksi + Üriner inkontinans), Kronik Subdural. Klinik yorum: B12/tiroid sorunları, normal basınçlı hidrosefali, kronik subdural hematom ve nöroenfeksiyonlar geri dönüşebilir/taklitçi nedenler olarak sıralanır. 📚 Textbook: İlk değerlendirmede ilaç yükü, depresyon, uyku, laboratuvar ve yapısal beyin görüntülemesi klinik tabloya göre incelenir; hızlı başlangıç veya fokal bulgu acil alternatifleri düşündürür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Geri dönüşebilir demans nedenleri genel demansın küçük bir bölümüdür; bu terim tedavi sonrası tam iyileşme garantisi değildir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Gözden Kaçırılmaması Gereken \"Taklitçiler\"; Metabolik/Nutrisyonel: B12 vitamini eksikliği, Hipotiroidi.; Yapısal/Nöroşirürjik: Normal Basınçlı Hidrosefali (NPH) (Triad; Demans + Ataksi + Üriner inkontinans), Kronik Subdural. Klinik açıklama: B12/tiroid sorunları, normal basınçlı hidrosefali, kronik subdural hematom ve nöroenfeksiyonlar geri dönüşebilir/taklitçi nedenler olarak sıralanır. Arka plan bilgisi: İlk değerlendirmede ilaç yükü, depresyon, uyku, laboratuvar ve yapısal beyin görüntülemesi klinik tabloya göre incelenir; hızlı başlangıç veya fokal bulgu acil alternatifleri düşündürür. Güncel fark: Geri dönüşebilir demans nedenleri genel demansın küçük bir bölümüdür; bu terim tedavi sonrası tam iyileşme garantisi değildir. Klinik bağlantı: Özellikle ani ya da hızlı kötüleşmede kronik nörodejenerasyonu varsaymadan önce deliryum, ilaç değişikliği ve akut sistemik nedenleri araştırın.",
+      "keep": [
+        "B12/tiroid sorunları, normal basınçlı hidrosefali, kronik subdural hematom ve nöroenfeksiyonlar geri dönüşebilir/taklitçi nedenler olarak sıralanır."
+      ],
+      "exam": [
+        "Geri dönüşebilir demans nedenleri genel demansın küçük bir bölümüdür; bu terim tedavi sonrası tam iyileşme garantisi değildir."
+      ]
     },
     {
       "n": 8,
       "title": "• ALZHEİMER HASTALIĞI",
       "slideText": "• ALZHEİMER HASTALIĞI",
-      "teaching": "📌 Slaytta: Başlık: • ALZHEİMER HASTALIĞI. Klinik yorum: Bu ara başlık demans sendromundan Alzheimer hastalığının özgül biyolojisine geçişi işaretler. 📚 Textbook: Alzheimer patolojisi amiloid-beta ve tau değişiklikleriyle ilişkilidir; klinik fenotip ve biyobelirteçler birlikte değerlendirilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bu sayfada özgül belirti veya tedavi önerisi bulunmaz. Klinik uygulamada hasta ve yakınının öncelikleri, güvenlik gereksinimleri ve zaman içindeki değişim de bakım planına katılmalıdır.",
+      "teaching": "Slayt bilgisi: Başlık: • ALZHEİMER HASTALIĞI. Klinik açıklama: Bu ara başlık demans sendromundan Alzheimer hastalığının özgül biyolojisine geçişi işaretler. Arka plan bilgisi: Alzheimer patolojisi amiloid-beta ve tau değişiklikleriyle ilişkilidir; klinik fenotip ve biyobelirteçler birlikte değerlendirilir. Güncel fark: Bu sayfada özgül belirti veya tedavi önerisi bulunmaz. Klinik uygulamada hasta ve yakınının öncelikleri, güvenlik gereksinimleri ve zaman içindeki değişim de bakım planına katılmalıdır.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     },
     {
       "n": 9,
       "title": "ALZHEİMER HASTALIĞI",
       "slideText": "ALZHEİMER HASTALIĞI\n• 45 yaşından önce nadir görülür. \n• 65-70 yaş aralığında sık görülür.  \n• Preklinik dönemi yıllarca devam edebilir.",
-      "teaching": "📌 Slaytta: 45 yaşından önce nadir görülür.; 65-70 yaş aralığında sık görülür.; Preklinik dönemi yıllarca devam edebilir. Klinik yorum: Alzheimer çoğunlukla ileri yaşta görülür, 45 yaş öncesi seyrektir ve klinik öncesi biyolojik dönem yıllarca sürebilir. 📚 Textbook: Yaş en güçlü risk etmenidir, fakat yaşlanma tek başına hastalık tanısı değildir; erken başlangıçlı olguda aile öyküsü, genetik ve alternatif nedenler ayrıca ele alınır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Yaş aralıkları yaklaşık epidemiyolojik ifadelerdir; tanı yaşı bireyler arasında değişir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 45 yaşından önce nadir görülür.; 65-70 yaş aralığında sık görülür.; Preklinik dönemi yıllarca devam edebilir. Klinik açıklama: Alzheimer çoğunlukla ileri yaşta görülür, 45 yaş öncesi seyrektir ve klinik öncesi biyolojik dönem yıllarca sürebilir. Arka plan bilgisi: Yaş en güçlü risk etmenidir, fakat yaşlanma tek başına hastalık tanısı değildir; erken başlangıçlı olguda aile öyküsü, genetik ve alternatif nedenler ayrıca ele alınır. Güncel fark: Yaş aralıkları yaklaşık epidemiyolojik ifadelerdir; tanı yaşı bireyler arasında değişir. Klinik bağlantı: Amiloid veya tau biyobelirteci patolojiyi destekler; hastanın yakınmasını ve işlev kaybını klinik olarak açıklayıp açıklamadığı ayrıca değerlendirilir. Sınavda ayırıcı nokta: Tipik Alzheimer'da yeni bilgiyi kaydetme ve yakın epizodik bellek erken etkilenir; dil, yönelim ve yürütücü işlev kaybı ilerleyen kortikal yayılımla belirginleşebilir.",
+      "keep": [
+        "Alzheimer çoğunlukla ileri yaşta görülür, 45 yaş öncesi seyrektir ve klinik öncesi biyolojik dönem yıllarca sürebilir."
+      ],
+      "exam": [
+        "Yaş aralıkları yaklaşık epidemiyolojik ifadelerdir; tanı yaşı bireyler arasında değişir."
+      ]
     },
     {
       "n": 10,
       "title": "KALITSAL AH",
       "slideText": "KALITSAL AH \n• Tüm AH larının %1inden azı   \n• Tipik olarak amiloid öncü protein( APP), Presenelin \n1(Psen 1),ve presenilin 2(Psen 2) dahil olmak üzere \nbeta amiloid protein üretimi veya metabolizmasını \ndeğiştiren genlerdeki mutasyona bağlı otozomal \ndominant kalıtım. \n• Down sendrom ilişkili AH, kromozom  21 trizomisine \nbağlı ek APP gen mutasyon artışı AH sıklığını artırır.",
-      "teaching": "📌 Slaytta: Tüm AH larının %1inden azı; Tipik olarak amiloid öncü protein( APP), Presenelin; 1(Psen 1),ve presenilin 2(Psen 2) dahil olmak üzere; beta amiloid protein üretimi veya metabolizmasını. Klinik yorum: Ailesel Alzheimer olgularının küçük bir kısmı APP, PSEN1 veya PSEN2 mutasyonlarıyla otozomal dominant geçer; trizomi 21'de APP gen dozunun artması riski yükseltir. 📚 Textbook: Bu mutasyonlar amiloid üretim/işlenmesini etkileyerek çoğunlukla erken başlangıçlı hastalık yapar; ailede çoklu erken olgu varsa genetik danışmanlık düşünülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: ApoE ε4 yaygın bir risk alelidir, deterministik mutasyon değildir; APOE testi hastalık tanısı yerine geçmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Tüm AH larının %1inden azı; Tipik olarak amiloid öncü protein( APP), Presenelin; 1(Psen 1),ve presenilin 2(Psen 2) dahil olmak üzere; beta amiloid protein üretimi veya metabolizmasını. Klinik açıklama: Ailesel Alzheimer olgularının küçük bir kısmı APP, PSEN1 veya PSEN2 mutasyonlarıyla otozomal dominant geçer; trizomi 21'de APP gen dozunun artması riski yükseltir. Arka plan bilgisi: Bu mutasyonlar amiloid üretim/işlenmesini etkileyerek çoğunlukla erken başlangıçlı hastalık yapar; ailede çoklu erken olgu varsa genetik danışmanlık düşünülür. Güncel fark: ApoE ε4 yaygın bir risk alelidir, deterministik mutasyon değildir; APOE testi hastalık tanısı yerine geçmez. Klinik bağlantı: Tipik Alzheimer'da yeni bilgiyi kaydetme ve yakın epizodik bellek erken etkilenir; dil, yönelim ve yürütücü işlev kaybı ilerleyen kortikal yayılımla belirginleşebilir.",
+      "keep": [
+        "Ailesel Alzheimer olgularının küçük bir kısmı APP, PSEN1 veya PSEN2 mutasyonlarıyla otozomal dominant geçer; trizomi 21'de APP gen dozunun artması riski yükseltir."
+      ],
+      "exam": [
+        "ApoE ε4 yaygın bir risk alelidir, deterministik mutasyon değildir; APOE testi hastalık tanısı yerine geçmez."
+      ]
     },
     {
       "n": 11,
       "title": "ALZHEİMER HASTALIĞI",
       "slideText": "ALZHEİMER HASTALIĞI\n• Alzheimer Hastalığı  Patofizyolojisi \n• Ekstrasellüler Plaklar: Amiloid-beta (Aβ₄₂) birikimi ve \noligomerizasyon. \n• İntrasellüler Yumaklar: Hiperfosforile Tau proteinleri ve \nmikrotübül disfonksiyonu. \n• Kolinerjik Hipotez: Nucleus basalis of Meynert'teki kolinerjik \nnöron kaybı ve asetilkolin (ACh) eksikliği.",
-      "teaching": "📌 Slaytta: Alzheimer Hastalığı Patofizyolojisi; Ekstrasellüler Plaklar: Amiloid-beta (Aβ₄₂) birikimi ve; oligomerizasyon.; İntrasellüler Yumaklar: Hiperfosforile Tau proteinleri ve; mikrotübül disfonksiyonu. Klinik yorum: Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır. 📚 Textbook: Amiloid-beta 42 agregasyonu sinaps ve glia işlevini bozabilir; tau yayılımı nöronal taşıma sistemine zarar verir. Patoloji yükü ile klinik şiddet bire bir örtüşmez; eşlik eden vasküler ve Lewy patolojisi fenotipi etkiler. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Alzheimer Hastalığı Patofizyolojisi; Ekstrasellüler Plaklar: Amiloid-beta (Aβ₄₂) birikimi ve; oligomerizasyon.; İntrasellüler Yumaklar: Hiperfosforile Tau proteinleri ve; mikrotübül disfonksiyonu. Klinik açıklama: Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır. Arka plan bilgisi: Amiloid-beta 42 agregasyonu sinaps ve glia işlevini bozabilir; tau yayılımı nöronal taşıma sistemine zarar verir. Patoloji yükü ile klinik şiddet bire bir örtüşmez; eşlik eden vasküler ve Lewy patolojisi fenotipi etkiler. Güncel fark: Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz. Klinik bağlantı: Amiloid veya tau biyobelirteci patolojiyi destekler; hastanın yakınmasını ve işlev kaybını klinik olarak açıklayıp açıklamadığı ayrıca değerlendirilir.",
+      "keep": [
+        "Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır."
+      ],
+      "exam": [
+        "Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Alzheimer biyolojisi: iki patolojik protein",
+        "steps": [
+          "APP işlenmesinden amiloid-beta peptitleri oluşur",
+          "A-beta oligomer/plak birikimi sinaptik işlevi bozar",
+          "Tau hiperfosforilasyonu mikrotübül işlevini bozup hücre içi yumaklara yol açar",
+          "Medial temporal ve ardından kortikal ağ kaybı bilişsel belirtileri oluşturur"
+        ]
+      }
     },
     {
       "n": 12,
       "title": "AH GELİŞİMİNDE",
       "slideText": "AH GELİŞİMİNDE\n• Senil (Nöritik) Plaklar (Hücre Dışı Birikim): Beta-Amiloid (Aβ) adı \nverilen protein parçacıklarının hücre dışında birikerek \nkümelenmesiyle oluşur. Amiloid Öncül Proteini'nin (APP) \nanormal kesilmesi sonucu oluşan hidrofobik Aβ42 peptidleri, \nnöronların birbiriyle olan iletişimini (sinaptik iletimi) bloke eder ve \nçevresinde inflamasyonu tetikler.  \n• Nörofibriler Yumaklar (Hücre İçi Birikim): Normal şartlarda \nnöron içi taşıma sistemi olan mikrotübülleri stabilize eden Tau \nproteininin hasar görmesiyle oluşur. Kimyasal değişime \nuğrayarak hiperfosforile olan Tau proteinleri, mikrotübüllerden \nayrışır ve hücre gövdesinde çözünmeyen \"çift sarmal iplikçikler\" \nhalinde birbirine dolanır. Bu durum hücre içi taşıma sistemini \nçökerterek nöronun beslenmesini engeller ve hücre ölümüne \n(apoptoza) neden olur.",
-      "teaching": "📌 Slaytta: Senil (Nöritik) Plaklar (Hücre Dışı Birikim): Beta-Amiloid (Aβ) adı; verilen protein parçacıklarının hücre dışında birikerek; kümelenmesiyle oluşur. Amiloid Öncül Proteini'nin (APP). Klinik yorum: Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır. 📚 Textbook: Amiloid-beta 42 agregasyonu sinaps ve glia işlevini bozabilir; tau yayılımı nöronal taşıma sistemine zarar verir. Patoloji yükü ile klinik şiddet bire bir örtüşmez; eşlik eden vasküler ve Lewy patolojisi fenotipi etkiler. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Senil (Nöritik) Plaklar (Hücre Dışı Birikim): Beta-Amiloid (Aβ) adı; verilen protein parçacıklarının hücre dışında birikerek; kümelenmesiyle oluşur. Amiloid Öncül Proteini'nin (APP). Klinik açıklama: Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır. Arka plan bilgisi: Amiloid-beta 42 agregasyonu sinaps ve glia işlevini bozabilir; tau yayılımı nöronal taşıma sistemine zarar verir. Patoloji yükü ile klinik şiddet bire bir örtüşmez; eşlik eden vasküler ve Lewy patolojisi fenotipi etkiler. Güncel fark: Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz. Klinik bağlantı: Tipik Alzheimer'da yeni bilgiyi kaydetme ve yakın epizodik bellek erken etkilenir; dil, yönelim ve yürütücü işlev kaybı ilerleyen kortikal yayılımla belirginleşebilir.",
+      "keep": [
+        "Hücre dışı Aβ plakları ve hücre içi hiperfosforile tau yumakları; sinaptik bozulma, mikrotübül kaybı ve Meynert çekirdeğinde kolinerjik nöron kaybıyla açıklanır."
+      ],
+      "exam": [
+        "Amiloid ve tau biyobelirteçleri hastalık biyolojisini destekler; tek başına plak varlığı semptomların nedenini ya da şiddetini açıklamaz."
+      ]
     },
     {
       "n": 13,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n•  Unutkanlık,  \n• Konuşma bozukluğu,  \n• Yön bulma güçlüğü,  \n• Yargılama-problem çözme güçlükleri,  \n• Tanıma bozukluğu,  \n• El becerilerinde bozukluk,  \n• Kişilik değişiklikleri,  \n• Anksiyete, disfori,  \n• Hezeyan ve halüsinasyonlar gibi belirtiler olacaktır.",
-      "teaching": "📌 Slaytta: Unutkanlık; Konuşma bozukluğu; Yön bulma güçlüğü; Yargılama-problem çözme güçlükleri; Tanıma bozukluğu; El becerilerinde bozukluk; Kişilik değişiklikleri; Anksiyete, disfori; Hezeyan ve halüsinasyonlar gibi belirtiler olacaktır. Klinik yorum: Unutkanlık, dil ve yön bulma güçlüğü, yargılama kaybı, tanıma/el becerisi bozulması, kişilik değişimi ve psikiyatrik belirtiler demansın geniş klinik yelpazesini oluşturur. 📚 Textbook: Belirti profili etkilenen bilişsel ağlara işaret eder: afazi dil, agnozi tanıma, apraksi öğrenilmiş eylem, yürütücü bozukluk planlama alanını gösterir. Başlangıç ve günlük işlev etkisini yakından öğrenin. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Halüsinasyon ve hezeyan için deliryum, ilaç etkisi ve duyusal kayıp da araştırılmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Unutkanlık; Konuşma bozukluğu; Yön bulma güçlüğü; Yargılama-problem çözme güçlükleri; Tanıma bozukluğu; El becerilerinde bozukluk; Kişilik değişiklikleri; Anksiyete, disfori; Hezeyan ve halüsinasyonlar gibi belirtiler olacaktır. Klinik açıklama: Unutkanlık, dil ve yön bulma güçlüğü, yargılama kaybı, tanıma/el becerisi bozulması, kişilik değişimi ve psikiyatrik belirtiler demansın geniş klinik yelpazesini oluşturur. Arka plan bilgisi: Belirti profili etkilenen bilişsel ağlara işaret eder: afazi dil, agnozi tanıma, apraksi öğrenilmiş eylem, yürütücü bozukluk planlama alanını gösterir. Başlangıç ve günlük işlev etkisini yakından öğrenin. Güncel fark: Halüsinasyon ve hezeyan için deliryum, ilaç etkisi ve duyusal kayıp da araştırılmalıdır. Klinik bağlantı: Davranış değişikliğinde başlangıç yaşı ve önceki kişilik, apati/disinhibisyonun anlamını değiştirir; depresyon, deliryum, ilaç ve FTD ayırıcılarını kontrol edin.",
+      "keep": [
+        "Unutkanlık, dil ve yön bulma güçlüğü, yargılama kaybı, tanıma/el becerisi bozulması, kişilik değişimi ve psikiyatrik belirtiler demansın geniş klinik yelpazesini oluşturur."
+      ],
+      "exam": [
+        "Halüsinasyon ve hezeyan için deliryum, ilaç etkisi ve duyusal kayıp da araştırılmalıdır."
+      ]
     },
     {
       "n": 14,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\nDemans sendromunun semptomatolojisi, üç ana \n(kardinal) kategoride sınıflanabilir: \n• 1. Kognitif, \n• 2. Davranışsal, \n• 3. İşlevsel (GYA’lar) kayıplar.",
-      "teaching": "📌 Slaytta: Demans sendromunun semptomatolojisi, üç ana; (kardinal) kategoride sınıflanabilir; 1. Kognitif; 2. Davranışsal; 3. İşlevsel (GYA’lar) kayıplar. Klinik yorum: Demans belirtileri bilişsel, davranışsal ve günlük yaşam işlevi alanlarında düzenlenir; tanı için bu alanların tümü aynı şiddette etkilenmek zorunda değildir. 📚 Textbook: Bellek, dil, dikkat, yürütücü ve görsel-uzamsal işlev ayrı değerlendirilir; davranış değişikliği ve öz bakım/araçsal günlük yaşam bağımsızlığı yakından sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bu üçlü klinik değerlendirme çerçevesidir; tanı tek bir alanın tarama puanına indirgenemez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Demans sendromunun semptomatolojisi, üç ana; (kardinal) kategoride sınıflanabilir; 1. Kognitif; 2. Davranışsal; 3. İşlevsel (GYA’lar) kayıplar. Klinik açıklama: Demans belirtileri bilişsel, davranışsal ve günlük yaşam işlevi alanlarında düzenlenir; tanı için bu alanların tümü aynı şiddette etkilenmek zorunda değildir. Arka plan bilgisi: Bellek, dil, dikkat, yürütücü ve görsel-uzamsal işlev ayrı değerlendirilir; davranış değişikliği ve öz bakım/araçsal günlük yaşam bağımsızlığı yakından sorgulanır. Güncel fark: Bu üçlü klinik değerlendirme çerçevesidir; tanı tek bir alanın tarama puanına indirgenemez. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir. Sınavda ayırıcı nokta: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Demans belirtileri bilişsel, davranışsal ve günlük yaşam işlevi alanlarında düzenlenir; tanı için bu alanların tümü aynı şiddette etkilenmek zorunda değildir."
+      ],
+      "exam": [
+        "Bu üçlü klinik değerlendirme çerçevesidir; tanı tek bir alanın tarama puanına indirgenemez."
+      ]
     },
     {
       "n": 15,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• 1.Kognitif belirtiler En sık rastlanılan belirti bellek alanına \naittir.   \n• Hasta ya da yakını aynı soruların, aynı konuların \ntekrarlanması, özel eşyanın kaybedilmesi, randevuların \nunutulması, yemeğin ocakta, ocağın açık \nunutulmasından yakınmaktadır.  \n• Görsel-mekansal işlevlere ait bozulma kendini önce \nyabancı mekanlarda, giderek bildik mekanlarda yön \nbulma güçlüğü ve bazen kaybolma şeklinde gösterir.   \nDil bozukluğu erken dönemde adlandırma güçlüğü, kelime \nhazinesinde daralmayla başlayıp, giderek AH’de olduğu \ngibi ,anlamanın da bozulduğu bir akıcı afaziye, ya da ilerleyici tutuk \nafaziye dönüşür",
-      "teaching": "📌 Slaytta: 1.Kognitif belirtiler En sık rastlanılan belirti bellek alanına; aittir.; Hasta ya da yakını aynı soruların, aynı konuların; tekrarlanması, özel eşyanın kaybedilmesi, randevuların; unutulması, yemeğin ocakta, ocağın açık. Klinik yorum: Yakın bellek tekrarlayan sorular, eşya kaybı ve randevu/ocak unutmayla; uzamsal bozukluk kaybolmayla, dil sorunu adlandırma güçlüğüyle görünür olabilir. 📚 Textbook: Hastanın verdiği örnekleri önceki yaşam becerisiyle karşılaştırın; ilerleyici adlandırma ve anlama bozukluğu Alzheimer fenotipini destekleyebilir, ancak primer progresif afazi ve diğer nedenler de düşünülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bellek yakınması depresyon, uyku bozukluğu, ilaç ve işitme sorunlarıyla da gelişebilir; işlev kaybı ve seyir ayırt ettiricidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 1.Kognitif belirtiler En sık rastlanılan belirti bellek alanına; aittir.; Hasta ya da yakını aynı soruların, aynı konuların; tekrarlanması, özel eşyanın kaybedilmesi, randevuların; unutulması, yemeğin ocakta, ocağın açık. Klinik açıklama: Yakın bellek tekrarlayan sorular, eşya kaybı ve randevu/ocak unutmayla; uzamsal bozukluk kaybolmayla, dil sorunu adlandırma güçlüğüyle görünür olabilir. Arka plan bilgisi: Hastanın verdiği örnekleri önceki yaşam becerisiyle karşılaştırın; ilerleyici adlandırma ve anlama bozukluğu Alzheimer fenotipini destekleyebilir, ancak primer progresif afazi ve diğer nedenler de düşünülür. Güncel fark: Bellek yakınması depresyon, uyku bozukluğu, ilaç ve işitme sorunlarıyla da gelişebilir; işlev kaybı ve seyir ayırt ettiricidir. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Yakın bellek tekrarlayan sorular, eşya kaybı ve randevu/ocak unutmayla; uzamsal bozukluk kaybolmayla, dil sorunu adlandırma güçlüğüyle görünür olabilir."
+      ],
+      "exam": [
+        "Bellek yakınması depresyon, uyku bozukluğu, ilaç ve işitme sorunlarıyla da gelişebilir; işlev kaybı ve seyir ayırt ettiricidir."
+      ]
     },
     {
       "n": 16,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• 2.Davranışsal belirtiler Apati,dinhibisyona varacak şekilde \ndürtü kontrolünde bozukluklar (hiperseksüalite, hiperfaji) \nsayılabilir.   \n• Apati spektrumundaki hasta giderek daha az spontanite örnekleri \nsergiler.  İnisiyatif göstermez, kendiliğinden bir şey talep etmez, \nkendisine yönelinmediğinde konuşmaz.   \n• Çevresinde olup biten hiçbir şey ilgisini çekmez gibidir.   \n• Disinhibisyon kendini öncelikle sosyal uygunsuz davranış \nolarak adlandırılan sosyal konumla bağdaşmayan rahat \ndavranışlar, alışılmadık girişkenlik, şakacılık, çocuksulukla \ngösterir; hasta yakınları bu değişiklikleri sıklıkla aile için bir \nutanç vesilesi olarak aktarırlar.",
-      "teaching": "📌 Slaytta: 2.Davranışsal belirtiler Apati,dinhibisyona varacak şekilde; dürtü kontrolünde bozukluklar (hiperseksüalite, hiperfaji); sayılabilir.; Apati spektrumundaki hasta giderek daha az spontanite örnekleri. Klinik yorum: Apati, inisiyatif azalması, disinhibisyon, dürtü kontrol kaybı ve sosyal açıdan uygunsuz davranışlar davranışsal belirtiler olarak anlatılır. 📚 Textbook: Değişimin kişilikten sapması ve zaman içindeki seyri yakınından öğrenilir; apati ile depresyonu ayırırken üzüntü, umutsuzluk, haz kaybı ve enerji değerlendirilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Davranış değişikliğini yalnızca psikiyatrik hastalık saymayın; özellikle orta yaş başlangıcında FTD ve ilaç etkisini değerlendirin.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 2.Davranışsal belirtiler Apati,dinhibisyona varacak şekilde; dürtü kontrolünde bozukluklar (hiperseksüalite, hiperfaji); sayılabilir.; Apati spektrumundaki hasta giderek daha az spontanite örnekleri. Klinik açıklama: Apati, inisiyatif azalması, disinhibisyon, dürtü kontrol kaybı ve sosyal açıdan uygunsuz davranışlar davranışsal belirtiler olarak anlatılır. Arka plan bilgisi: Değişimin kişilikten sapması ve zaman içindeki seyri yakınından öğrenilir; apati ile depresyonu ayırırken üzüntü, umutsuzluk, haz kaybı ve enerji değerlendirilir. Güncel fark: Davranış değişikliğini yalnızca psikiyatrik hastalık saymayın; özellikle orta yaş başlangıcında FTD ve ilaç etkisini değerlendirin. Klinik bağlantı: Davranış değişikliğinde başlangıç yaşı ve önceki kişilik, apati/disinhibisyonun anlamını değiştirir; depresyon, deliryum, ilaç ve FTD ayırıcılarını kontrol edin.",
+      "keep": [
+        "Apati, inisiyatif azalması, disinhibisyon, dürtü kontrol kaybı ve sosyal açıdan uygunsuz davranışlar davranışsal belirtiler olarak anlatılır."
+      ],
+      "exam": [
+        "Davranış değişikliğini yalnızca psikiyatrik hastalık saymayın; özellikle orta yaş başlangıcında FTD ve ilaç etkisini değerlendirin."
+      ]
     },
     {
       "n": 17,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• 3.İşlevsel alana ait belirtiler, İşini sürdürmek, ev \ndışında yolculuk, alışveriş, mali işleri  (fatura \nödemeleri, banka işleri, vb.) çekip çevirmek, günlük \naygıtları kullanmak, hobilerini sürdürmek, ev işlerini \nyürütmek, kendine bakım veya hijyene (giyinmek, \nyıkanmak, beslenmek, tuvalet, vb.) işlevlerinde \nbozukluklar olabilir.",
-      "teaching": "📌 Slaytta: 3.İşlevsel alana ait belirtiler, İşini sürdürmek, ev; dışında yolculuk, alışveriş, mali işleri (fatura; ödemeleri, banka işleri, vb.) çekip çevirmek, günlük; aygıtları kullanmak, hobilerini sürdürmek, ev işlerini. Klinik yorum: İş, alışveriş, mali karar, seyahat, ev işleri, alet kullanımı ve öz bakımda bozulma demansın işlevsel boyutunu gösterir. 📚 Textbook: Araçsal günlük yaşam aktiviteleri çoğunlukla temel öz bakımdan önce etkilenir; hasta ve yakından örnek olaylar alıp karar verme kapasitesi ve güvenliği değerlendirin. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bağımsızlıkta kayıp, MCI ile demansı ayıran önemli eşiktir; işlev kaybının fiziksel veya çevresel nedenlerini de dışlayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 3.İşlevsel alana ait belirtiler, İşini sürdürmek, ev; dışında yolculuk, alışveriş, mali işleri (fatura; ödemeleri, banka işleri, vb.) çekip çevirmek, günlük; aygıtları kullanmak, hobilerini sürdürmek, ev işlerini. Klinik açıklama: İş, alışveriş, mali karar, seyahat, ev işleri, alet kullanımı ve öz bakımda bozulma demansın işlevsel boyutunu gösterir. Arka plan bilgisi: Araçsal günlük yaşam aktiviteleri çoğunlukla temel öz bakımdan önce etkilenir; hasta ve yakından örnek olaylar alıp karar verme kapasitesi ve güvenliği değerlendirin. Güncel fark: Bağımsızlıkta kayıp, MCI ile demansı ayıran önemli eşiktir; işlev kaybının fiziksel veya çevresel nedenlerini de dışlayın. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir.",
+      "keep": [
+        "İş, alışveriş, mali karar, seyahat, ev işleri, alet kullanımı ve öz bakımda bozulma demansın işlevsel boyutunu gösterir."
+      ],
+      "exam": [
+        "Bağımsızlıkta kayıp, MCI ile demansı ayıran önemli eşiktir; işlev kaybının fiziksel veya çevresel nedenlerini de dışlayın."
+      ]
     },
     {
       "n": 18,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• Motor bozukluklar arasında başta yürüyüş bozukluğu olmak \nüzere ekstrapiramidal bulgulara atfedilecek yakınmaların \nsorgulanması ; \n• Küçük adımlarla yürüme, donma, istemeden hızlanma, \ndüşme, dengesizlik, hareketlerde yavaşlama, tremor, \nkonuşma ve yutma bozukluğu görülebilir.",
-      "teaching": "📌 Slaytta: Motor bozukluklar arasında başta yürüyüş bozukluğu olmak; üzere ekstrapiramidal bulgulara atfedilecek yakınmaların; sorgulanması; Küçük adımlarla yürüme, donma, istemeden hızlanma. Klinik yorum: Küçük adım, donma, düşme, dengesizlik, tremor, bradikinezi, dizartri ve disfaji demans sendromuna eşlik edebilen motor belirtilerdir. 📚 Textbook: Erken yürüyüş bozukluğu vasküler hastalık, Lewy cisimcikli demans veya normal basınçlı hidrosefaliyi düşündürebilir; ilaç kaynaklı parkinsonizm de sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Motor belirti Alzheimer için özgül değildir; nörolojik muayene ve görüntüleme ile alternatifler araştırılmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Motor bozukluklar arasında başta yürüyüş bozukluğu olmak; üzere ekstrapiramidal bulgulara atfedilecek yakınmaların; sorgulanması; Küçük adımlarla yürüme, donma, istemeden hızlanma. Klinik açıklama: Küçük adım, donma, düşme, dengesizlik, tremor, bradikinezi, dizartri ve disfaji demans sendromuna eşlik edebilen motor belirtilerdir. Arka plan bilgisi: Erken yürüyüş bozukluğu vasküler hastalık, Lewy cisimcikli demans veya normal basınçlı hidrosefaliyi düşündürebilir; ilaç kaynaklı parkinsonizm de sorgulanır. Güncel fark: Motor belirti Alzheimer için özgül değildir; nörolojik muayene ve görüntüleme ile alternatifler araştırılmalıdır. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Küçük adım, donma, düşme, dengesizlik, tremor, bradikinezi, dizartri ve disfaji demans sendromuna eşlik edebilen motor belirtilerdir."
+      ],
+      "exam": [
+        "Motor belirti Alzheimer için özgül değildir; nörolojik muayene ve görüntüleme ile alternatifler araştırılmalıdır."
+      ]
     },
     {
       "n": 19,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• Otonom bozukluklar arasında ise üriner inkontinansın \nbulunup bulunmaması önem taşır.  \n• İdrara yetişme güçlüğü (urgency) düzeyinde hafif \nbir inkontinansın dahi kaydedilmesi gerekir.   \n• Ortostatizm yakınmaları, senkopal eğilim, kronik \nkonstipasyon, impotans demans sendromlarının ayırt \nedilmesinde önem taşıyan diğer otonomik \nyakınmalar arasındadır.",
-      "teaching": "📌 Slaytta: Otonom bozukluklar arasında ise üriner inkontinansın; bulunup bulunmaması önem taşır.; İdrara yetişme güçlüğü (urgency) düzeyinde hafif; bir inkontinansın dahi kaydedilmesi gerekir. Klinik yorum: Üriner sıkışma/kaçırma, ortostaz, senkop eğilimi, kabızlık ve cinsel işlev değişikliği otonom belirtiler arasında sayılır. 📚 Textbook: Otonom bulgular DLB/MSA, NPH ve ilaç yan etkileri açısından ipucu verir; başlangıç zamanı ve motor/bilişsel belirtilerle ilişkisi kaydedilmelidir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: İnkontinans tek başına demans alt tipini belirlemez; enfeksiyon, prostat/mesane ve hareket kısıtlılığı gibi nedenleri değerlendirin.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Otonom bozukluklar arasında ise üriner inkontinansın; bulunup bulunmaması önem taşır.; İdrara yetişme güçlüğü (urgency) düzeyinde hafif; bir inkontinansın dahi kaydedilmesi gerekir. Klinik açıklama: Üriner sıkışma/kaçırma, ortostaz, senkop eğilimi, kabızlık ve cinsel işlev değişikliği otonom belirtiler arasında sayılır. Arka plan bilgisi: Otonom bulgular DLB/MSA, NPH ve ilaç yan etkileri açısından ipucu verir; başlangıç zamanı ve motor/bilişsel belirtilerle ilişkisi kaydedilmelidir. Güncel fark: İnkontinans tek başına demans alt tipini belirlemez; enfeksiyon, prostat/mesane ve hareket kısıtlılığı gibi nedenleri değerlendirin. Klinik bağlantı: Davranış değişikliğinde başlangıç yaşı ve önceki kişilik, apati/disinhibisyonun anlamını değiştirir; depresyon, deliryum, ilaç ve FTD ayırıcılarını kontrol edin.",
+      "keep": [
+        "Üriner sıkışma/kaçırma, ortostaz, senkop eğilimi, kabızlık ve cinsel işlev değişikliği otonom belirtiler arasında sayılır."
+      ],
+      "exam": [
+        "İnkontinans tek başına demans alt tipini belirlemez; enfeksiyon, prostat/mesane ve hareket kısıtlılığı gibi nedenleri değerlendirin."
+      ]
     },
     {
       "n": 20,
       "title": "DEMANS KLİNİK",
       "slideText": "DEMANS KLİNİK\n• Parasomniler arasında özellikle REM uykusu sırasında \ntonik inhibitör aktivitenin çözülmesi sonucu ortaya \nçıkan rüyaların yatakta sıçrama, dövünme, düşme, \nkonuşma, haykırma şeklinde dışavurumu olan REM \nuykusu davranış bozukluğu (RUDB) belirtileri önem \ntaşır.   \n• Uykuya dalma güçlüğü, kesintili uyuma, sabah çok \nerken uyanma gibi insomnia belirtileri ve insomnianın \nveya uyku apnesinin sonucu olarak veya bağımsız \nbir fenomen olarak “aşırı gündüz uyuklaması”",
-      "teaching": "📌 Slaytta: Parasomniler arasında özellikle REM uykusu sırasında; tonik inhibitör aktivitenin çözülmesi sonucu ortaya; çıkan rüyaların yatakta sıçrama, dövünme, düşme; konuşma, haykırma şeklinde dışavurumu olan REM. Klinik yorum: REM uykusu davranış bozukluğunda rüya davranışları hareketle dışa vurulur; insomnia ve aşırı gündüz uykululuğu da sorgulanır. 📚 Textbook: RBD, Lewy cisimcikli hastalıklar için önemli bir klinik ipucudur; eş/oda arkadaşı öyküsü, uyku apnesi ve ilaçlar değerlendirilir. Yatak çevresinde yaralanma önlemi alınır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: RBD tanısını yalnızca tek bir gece davranışına dayandırmayın; klinik öykü ve gerektiğinde polisomnografi gerekir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Parasomniler arasında özellikle REM uykusu sırasında; tonik inhibitör aktivitenin çözülmesi sonucu ortaya; çıkan rüyaların yatakta sıçrama, dövünme, düşme; konuşma, haykırma şeklinde dışavurumu olan REM. Klinik açıklama: REM uykusu davranış bozukluğunda rüya davranışları hareketle dışa vurulur; insomnia ve aşırı gündüz uykululuğu da sorgulanır. Arka plan bilgisi: RBD, Lewy cisimcikli hastalıklar için önemli bir klinik ipucudur; eş/oda arkadaşı öyküsü, uyku apnesi ve ilaçlar değerlendirilir. Yatak çevresinde yaralanma önlemi alınır. Güncel fark: RBD tanısını yalnızca tek bir gece davranışına dayandırmayın; klinik öykü ve gerektiğinde polisomnografi gerekir. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir.",
+      "keep": [
+        "REM uykusu davranış bozukluğunda rüya davranışları hareketle dışa vurulur; insomnia ve aşırı gündüz uykululuğu da sorgulanır."
+      ],
+      "exam": [
+        "RBD tanısını yalnızca tek bir gece davranışına dayandırmayın; klinik öykü ve gerektiğinde polisomnografi gerekir."
+      ]
     },
     {
       "n": 21,
       "title": "• İlerleyen dönemlerde,başta ilgisizlik,sosyal kopukluk",
       "slideText": "• İlerleyen dönemlerde,başta ilgisizlik,sosyal kopukluk \nsinirlilik gibi başlayan \nbelirtiler,ajitasyon,saldırganlık,psikoz şeklinde devam \nedebilir.Bu belirtiler hasta yönetimini zorlaştırabilir. \n• Apraksi,dispraksi gibi öğrenilmiş davranışları \nyapmada güçlükler eklenebilir. Önce karmaşık \ndavranışları, daha sonra basit giyinip, çıkarma gibi \ndavranışlarda sorunlar olabilir. Bu durum orta ve geç \nevrede bağımlılığı artırır. \n• %10-20 ilerleyen evrelerde nöbet görülebilir.",
-      "teaching": "📌 Slaytta: sinirlilik gibi başlayan; belirtiler,ajitasyon,saldırganlık,psikoz şeklinde devam; edebilir.Bu belirtiler hasta yönetimini zorlaştırabilir.; Apraksi,dispraksi gibi öğrenilmiş davranışları (slayttaki sayısal değerler: %10). Klinik yorum: İlerleyen evrede apati, sosyal çekilme, irritabilite, ajitasyon/psikoz, apraksi ve bazen nöbetler görülebilir; öz bakım bağımlılığı artar. 📚 Textbook: Önce davranışın ağrı, enfeksiyon, ilaç, kabızlık, uyku veya çevre değişikliğiyle tetiklenip tetiklenmediğini araştırın. Apraksi giyinme ve alet kullanımını giderek bozabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Geç evre nöbet riski artabilir ancak nöbet benzeri olaylarda senkop ve miyoklonus ayırıcı tanıda tutulmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: sinirlilik gibi başlayan; belirtiler,ajitasyon,saldırganlık,psikoz şeklinde devam; edebilir.Bu belirtiler hasta yönetimini zorlaştırabilir.; Apraksi,dispraksi gibi öğrenilmiş davranışları (slayttaki sayısal değerler: %10). Klinik açıklama: İlerleyen evrede apati, sosyal çekilme, irritabilite, ajitasyon/psikoz, apraksi ve bazen nöbetler görülebilir; öz bakım bağımlılığı artar. Arka plan bilgisi: Önce davranışın ağrı, enfeksiyon, ilaç, kabızlık, uyku veya çevre değişikliğiyle tetiklenip tetiklenmediğini araştırın. Apraksi giyinme ve alet kullanımını giderek bozabilir. Güncel fark: Geç evre nöbet riski artabilir ancak nöbet benzeri olaylarda senkop ve miyoklonus ayırıcı tanıda tutulmalıdır. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "İlerleyen evrede apati, sosyal çekilme, irritabilite, ajitasyon/psikoz, apraksi ve bazen nöbetler görülebilir; öz bakım bağımlılığı artar."
+      ],
+      "exam": [
+        "Geç evre nöbet riski artabilir ancak nöbet benzeri olaylarda senkop ve miyoklonus ayırıcı tanıda tutulmalıdır."
+      ]
     },
     {
       "n": 22,
       "title": "DEMANS TANISI",
       "slideText": "DEMANS TANISI\n• Ayrıntılı kognitif ve nörolojik muayene \n• Mini mental durum testi(MMT),Montreal Bilişsel \ndeğerlendirme testi(MOCA) veya klinik \nderecelendirme testi (CDR)",
-      "teaching": "📌 Slaytta: Ayrıntılı kognitif ve nörolojik muayene; Mini mental durum testi(MMT),Montreal Bilişsel; değerlendirme testi(MOCA) veya klinik; derecelendirme testi (CDR). Klinik yorum: MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder. 📚 Textbook: Test sonucu eğitim, dil, işitme/görme, kültür, depresyon, yorgunluk ve akut hastalıktan etkilenir; günlük işlev ve yakın öyküsüyle birlikte yorumlanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Ayrıntılı kognitif ve nörolojik muayene; Mini mental durum testi(MMT),Montreal Bilişsel; değerlendirme testi(MOCA) veya klinik; derecelendirme testi (CDR). Klinik açıklama: MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder. Arka plan bilgisi: Test sonucu eğitim, dil, işitme/görme, kültür, depresyon, yorgunluk ve akut hastalıktan etkilenir; günlük işlev ve yakın öyküsüyle birlikte yorumlanır. Güncel fark: Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır. Klinik bağlantı: Tarama testi bir başlangıç ölçüsüdür; eğitim, dil, işitme/görme ve motor sınırlılık puanı etkiler. Tanı için işlev öyküsü, muayene ve zaman içindeki değişim gerekir.",
+      "keep": [
+        "MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder."
+      ],
+      "exam": [
+        "Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır."
+      ]
     },
     {
       "n": 23,
       "title": "NÖROPSİKOLOJİK TESTLER",
       "slideText": "NÖROPSİKOLOJİK TESTLER\n• Hastanın zaman içinde takibi için zemin oluşturmak. \n• Farklı nörodejeneratif demans türleri arasında ayırımı \nsağlamak. \n• Araç kullanma,mali kararlar ve denetim ihtiyacına \nyönelik yeterlilikleri değerlendirmek. \n• Tedavi stratejilerini belirlemek.",
-      "teaching": "📌 Slaytta: Hastanın zaman içinde takibi için zemin oluşturmak.; Farklı nörodejeneratif demans türleri arasında ayırımı; sağlamak.; Araç kullanma,mali kararlar ve denetim ihtiyacına; yönelik yeterlilikleri değerlendirmek. Klinik yorum: MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder. 📚 Textbook: Test sonucu eğitim, dil, işitme/görme, kültür, depresyon, yorgunluk ve akut hastalıktan etkilenir; günlük işlev ve yakın öyküsüyle birlikte yorumlanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Hastanın zaman içinde takibi için zemin oluşturmak.; Farklı nörodejeneratif demans türleri arasında ayırımı; sağlamak.; Araç kullanma,mali kararlar ve denetim ihtiyacına; yönelik yeterlilikleri değerlendirmek. Klinik açıklama: MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder. Arka plan bilgisi: Test sonucu eğitim, dil, işitme/görme, kültür, depresyon, yorgunluk ve akut hastalıktan etkilenir; günlük işlev ve yakın öyküsüyle birlikte yorumlanır. Güncel fark: Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır. Klinik bağlantı: MRI yapısal lezyon, damar yükü ve atrofi dağılımını değerlendirir; Alzheimer biyobelirteci veya ileri görüntüleme her unutkanlıkta ilk basamak değildir.",
+      "keep": [
+        "MMSE, MoCA ve CDR gibi araçlar bilişsel profili ve evreyi değerlendirmeye; nöropsikolojik testler zaman içindeki değişimi, ayırıcı tanıyı ve işlev yeterliliğini izlemeye yardım eder."
+      ],
+      "exam": [
+        "Tarama testi tek başına demans tanısı koymaz; tekrarlanan ölçümler aynı veya uygun biçimde eşdeğer testlerle yapılmalıdır."
+      ]
     },
     {
       "n": 24,
       "title": "Mini Mental Durum Testi örnek formu",
       "slideText": "",
-      "teaching": "📌 Slaytta: Örnek formda MMSE/MoCA görevleri çizim, yönelim, bellek, dikkat ve dil alanlarını tarar.. Klinik yorum: Görsel MMSE/MoCA örnek formlarında yönelim, kayıt/hatırlama, dikkat-hesaplama, dil, görsel-uzamsal çizim ve komutları izleme görevleri yer alır. 📚 Textbook: Puanı değerlendirirken yaş, eğitim, ana dil, görme/işitme ve motor kısıtlılığı hesaba katın; alt testlerdeki hata örüntüsü toplam puandan daha çok bilgi verebilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MMSE ve MoCA'nın kesme puanı nüfus ve eğitim düzeyine göre değişir; tek bir puanı tanı veya ehliyet kararı olarak kullanmayın.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Klinik açıklama: Görsel MMSE/MoCA örnek formlarında yönelim, kayıt/hatırlama, dikkat-hesaplama, dil, görsel-uzamsal çizim ve komutları izleme görevleri yer alır. Arka plan bilgisi: Puanı değerlendirirken yaş, eğitim, ana dil, görme/işitme ve motor kısıtlılığı hesaba katın; alt testlerdeki hata örüntüsü toplam puandan daha çok bilgi verebilir. Güncel fark: MMSE ve MoCA'nın kesme puanı nüfus ve eğitim düzeyine göre değişir; tek bir puanı tanı veya ehliyet kararı olarak kullanmayın. Klinik bağlantı: Tarama testi bir başlangıç ölçüsüdür; eğitim, dil, işitme/görme ve motor sınırlılık puanı etkiler. Tanı için işlev öyküsü, muayene ve zaman içindeki değişim gerekir.",
+      "keep": [
+        "Bilişsel tarama puanını eğitim, dil ve duyu/motor koşullarıyla yorumla; günlük bağımsızlığı ayrıca sorgula."
+      ],
+      "exam": [
+        "MMSE ve MoCA'nın kesme puanı nüfus ve eğitim düzeyine göre değişir; tek bir puanı tanı veya ehliyet kararı olarak kullanmayın."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynakta iki bilişsel tarama formu görülür; çizim/kopyalama, yönelim, bellek, dikkat ve dil görevleri yer alır. Form görseli test puanını ya da tek başına tanıyı göstermez."
+      }
     },
     {
       "n": 25,
       "title": "NÖROGÖRÜNTÜLEME",
       "slideText": "NÖROGÖRÜNTÜLEME\n• MRI,yaygın -fokal atrofi \n• Hipokampal veya medial temporal atrofi \n• AHda hipokampal hacim ölçümü,MCI demansa ilerleme oranlarını \ntahmin etme. \n• FDG-PET ve SPECT \n• Hipokampüs,mesial parietal,lateral parietal,posterior temporal \nkortekste hipometabolizma ve hipoperfüzyon \n• Uygulamada FDG-PET,atipik seyri olan AH yi FTD \nayırmada,depresyon gibi durumları ayırmada faydalı. \n• Tau-PET, \n• AH açısından nörofibriler yumak yükünün belirlenmesi içi FDA \nonaylamış, FTD gibi taupatilerde faydalı değil., \n• Amiloid PET, \n• Beyindeki amiloid yükü ölçer,ayırıcı tanıda faydalı",
-      "teaching": "📌 Slaytta: MRI,yaygın -fokal atrofi; Hipokampal veya medial temporal atrofi; AHda hipokampal hacim ölçümü,MCI demansa ilerleme oranlarını; tahmin etme.; FDG-PET ve SPECT; Hipokampüs,mesial parietal,lateral parietal,posterior temporal. Klinik yorum: MR'de medial temporal/hipokampal atrofi; FDG-PET/SPECT'te temporoparyetal hipometabolizma; amiloid ve tau PET'te ilgili patoloji yükü araştırılır. 📚 Textbook: Yapısal görüntüleme tüm hastalarda alternatif nedenleri ve atrofi örüntüsünü inceler; FDG-PET seçilmiş atipik olguda ayırıcı tanıyı destekler. Amiloid/tau PET ve BOS belirteçleri biyolojik tanı ve tedavi uygunluğu için kullanılabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Hipokampal atrofi Alzheimer'a özgü değildir; biyobelirteç testi özellikle tanı belirsizliği veya hastalık biyolojisini hedefleyen tedaviye uygunluk sonucu değiştirecekse seçilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: MRI,yaygın -fokal atrofi; Hipokampal veya medial temporal atrofi; AHda hipokampal hacim ölçümü,MCI demansa ilerleme oranlarını; tahmin etme.; FDG-PET ve SPECT; Hipokampüs,mesial parietal,lateral parietal,posterior temporal. Klinik açıklama: MR'de medial temporal/hipokampal atrofi; FDG-PET/SPECT'te temporoparyetal hipometabolizma; amiloid ve tau PET'te ilgili patoloji yükü araştırılır. Arka plan bilgisi: Yapısal görüntüleme tüm hastalarda alternatif nedenleri ve atrofi örüntüsünü inceler; FDG-PET seçilmiş atipik olguda ayırıcı tanıyı destekler. Amiloid/tau PET ve BOS belirteçleri biyolojik tanı ve tedavi uygunluğu için kullanılabilir. Güncel fark: Hipokampal atrofi Alzheimer'a özgü değildir; biyobelirteç testi özellikle tanı belirsizliği veya hastalık biyolojisini hedefleyen tedaviye uygunluk sonucu değiştirecekse seçilir.",
+      "keep": [
+        "MR'de medial temporal/hipokampal atrofi; FDG-PET/SPECT'te temporoparyetal hipometabolizma; amiloid ve tau PET'te ilgili patoloji yükü araştırılır."
+      ],
+      "exam": [
+        "Hipokampal atrofi Alzheimer'a özgü değildir; biyobelirteç testi özellikle tanı belirsizliği veya hastalık biyolojisini hedefleyen tedaviye uygunluk sonucu değiştirecekse seçilir."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Bilişsel yakınmadan klinik değerlendirmeye",
+        "steps": [
+          "Hasta ve yakından zaman içindeki değişim ve bağımsızlık düzeyi alınır",
+          "Bilişsel tarama ile etkilenen alanlar belirlenir",
+          "Laboratuvar ve yapısal görüntüleme ile taklitçiler/ikincil nedenler araştırılır",
+          "Öykü, işlev, muayene ve test uyumuyla tanı ve ileri inceleme planlanır"
+        ]
+      }
     },
     {
       "n": 26,
       "title": "HASTALIĞIN KLİNİK EVRELEMESİ",
       "slideText": "HASTALIĞIN KLİNİK EVRELEMESİ\n• 1.Erken dönem \n• 2.Orta dönem \n• 3.İleri dönem",
-      "teaching": "📌 Slaytta: 1.Erken dönem; 2.Orta dönem; 3.İleri dönem. Klinik yorum: Klinik seyir erken, orta ve ileri evre olarak şematik biçimde bölünür. 📚 Textbook: Evreleme bilişsel puandan çok günlük işlev, güvenlik, öz bakım ve iletişimi yansıtmalıdır; aynı evrede hastalar arasında belirgin değişkenlik bulunur. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Üç evreli sınıflama öğretim kolaylığıdır; hastalık doğrusal ilerlemez ve destek gereksinimleri düzenli yeniden değerlendirilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 1.Erken dönem; 2.Orta dönem; 3.İleri dönem. Klinik açıklama: Klinik seyir erken, orta ve ileri evre olarak şematik biçimde bölünür. Arka plan bilgisi: Evreleme bilişsel puandan çok günlük işlev, güvenlik, öz bakım ve iletişimi yansıtmalıdır; aynı evrede hastalar arasında belirgin değişkenlik bulunur. Güncel fark: Üç evreli sınıflama öğretim kolaylığıdır; hastalık doğrusal ilerlemez ve destek gereksinimleri düzenli yeniden değerlendirilir. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir. Sınavda ayırıcı nokta: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir. Muayenede uygulama: Davranış değişikliğinde başlangıç yaşı ve önceki kişilik, apati/disinhibisyonun anlamını değiştirir; depresyon, deliryum, ilaç ve FTD ayırıcılarını kontrol edin.",
+      "keep": [
+        "Klinik seyir erken, orta ve ileri evre olarak şematik biçimde bölünür."
+      ],
+      "exam": [
+        "Üç evreli sınıflama öğretim kolaylığıdır; hastalık doğrusal ilerlemez ve destek gereksinimleri düzenli yeniden değerlendirilir."
+      ]
     },
     {
       "n": 27,
       "title": "AH-ERKEN DÖNEM",
       "slideText": "AH-ERKEN DÖNEM\n• MMT normal sınırlarda olmasına rağmen hafif \nderecede unutkanlık, yeni bilgileri öğrenememe, \neşyaların yerlerini karıştırma, konuşma tekrarı, ocağı \naçık unutma, \n• Davranışsal sorunla pek görülmez. \n• Yakınmalar günlük yaşamı etkilese de bağımsızlık \n korunmuştur. \n• NM normal, kişilikte hafif değişiklikler",
-      "teaching": "📌 Slaytta: MMT normal sınırlarda olmasına rağmen hafif; derecede unutkanlık, yeni bilgileri öğrenememe; eşyaların yerlerini karıştırma, konuşma tekrarı, ocağı; açık unutma; Davranışsal sorunla pek görülmez. Klinik yorum: Erken Alzheimer'da yeni bilgiyi öğrenme ve yakın bellek etkilenebilir; kişi bazı işlerde bağımsızlığını korurken test puanı normal sınırlarda kalabilir. 📚 Textbook: İşlevde hata ve telafi stratejileri sorgulanır; MCI'dan demansa geçişi belirleyen önemli eşik bağımsız günlük yaşam aktivitelerinin etkilenmesidir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Normal MMSE Alzheimer'ı dışlamaz; yakınmadan bağımsız biçimde biyobelirteç taraması herkes için önerilmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: MMT normal sınırlarda olmasına rağmen hafif; derecede unutkanlık, yeni bilgileri öğrenememe; eşyaların yerlerini karıştırma, konuşma tekrarı, ocağı; açık unutma; Davranışsal sorunla pek görülmez. Klinik açıklama: Erken Alzheimer'da yeni bilgiyi öğrenme ve yakın bellek etkilenebilir; kişi bazı işlerde bağımsızlığını korurken test puanı normal sınırlarda kalabilir. Arka plan bilgisi: İşlevde hata ve telafi stratejileri sorgulanır; MCI'dan demansa geçişi belirleyen önemli eşik bağımsız günlük yaşam aktivitelerinin etkilenmesidir. Güncel fark: Normal MMSE Alzheimer'ı dışlamaz; yakınmadan bağımsız biçimde biyobelirteç taraması herkes için önerilmez. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Erken Alzheimer'da yeni bilgiyi öğrenme ve yakın bellek etkilenebilir; kişi bazı işlerde bağımsızlığını korurken test puanı normal sınırlarda kalabilir."
+      ],
+      "exam": [
+        "Normal MMSE Alzheimer'ı dışlamaz; yakınmadan bağımsız biçimde biyobelirteç taraması herkes için önerilmez."
+      ]
     },
     {
       "n": 28,
       "title": "2.ORTA EVRE DEMANS",
       "slideText": "2.ORTA EVRE DEMANS\n.Günlük işlerini yapmak için yardıma ihtiyaç duyarlar \n.Önemli derecede hafıza sorunu gözlenir. Geriye dönük \nhafızadada kayıp söz konusudur. \n.Ev dışına tek başına çıkamazlar. \n.Kaybolmalar görülür,zaman oryantasyonu bozulmuştur.",
-      "teaching": "📌 Slaytta: .Günlük işlerini yapmak için yardıma ihtiyaç duyarlar; .Önemli derecede hafıza sorunu gözlenir. Geriye dönük; hafızadada kayıp söz konusudur.; .Ev dışına tek başına çıkamazlar.; .Kaybolmalar görülür,zaman oryantasyonu bozulmuştur. Klinik yorum: Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır. 📚 Textbook: Bakım planı hasta tercihleri, karar verme kapasitesi, beslenme, düşme, bası yarası, enfeksiyon, ajitasyon ve bakım veren desteğini içerir; ileri evrede palyatif hedefler konuşulabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: .Günlük işlerini yapmak için yardıma ihtiyaç duyarlar; .Önemli derecede hafıza sorunu gözlenir. Geriye dönük; hafızadada kayıp söz konusudur.; .Ev dışına tek başına çıkamazlar.; .Kaybolmalar görülür,zaman oryantasyonu bozulmuştur. Klinik açıklama: Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır. Arka plan bilgisi: Bakım planı hasta tercihleri, karar verme kapasitesi, beslenme, düşme, bası yarası, enfeksiyon, ajitasyon ve bakım veren desteğini içerir; ileri evrede palyatif hedefler konuşulabilir. Güncel fark: Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir. Klinik bağlantı: Davranış değişikliğinde başlangıç yaşı ve önceki kişilik, apati/disinhibisyonun anlamını değiştirir; depresyon, deliryum, ilaç ve FTD ayırıcılarını kontrol edin.",
+      "keep": [
+        "Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır."
+      ],
+      "exam": [
+        "Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir."
+      ]
     },
     {
       "n": 29,
       "title": "3.İLERİ EVRE DEMANS",
       "slideText": "3.İLERİ EVRE DEMANS\n• Hasta yardımsız banyo ve temizliğini yapamaz \n• Önce üriner,sonra fekal inkontinans gelişir. \n• Uzak hafızada çok bozulmuştur. \n• Kişi bazen kendi ismini dahi hatırlayamaz.  \n• Defist çok belirgin arttığından bakıcı yükü artmaktadır \n• Ajitasyon ve agresyon \n• Kuruma yerleşme oranları, palyatif bakım etik sorunlar \nolabilmekte.",
-      "teaching": "📌 Slaytta: Hasta yardımsız banyo ve temizliğini yapamaz; Önce üriner,sonra fekal inkontinans gelişir.; Uzak hafızada çok bozulmuştur.; Kişi bazen kendi ismini dahi hatırlayamaz.; Defist çok belirgin arttığından bakıcı yükü artmaktadır. Klinik yorum: Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır. 📚 Textbook: Bakım planı hasta tercihleri, karar verme kapasitesi, beslenme, düşme, bası yarası, enfeksiyon, ajitasyon ve bakım veren desteğini içerir; ileri evrede palyatif hedefler konuşulabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Hasta yardımsız banyo ve temizliğini yapamaz; Önce üriner,sonra fekal inkontinans gelişir.; Uzak hafızada çok bozulmuştur.; Kişi bazen kendi ismini dahi hatırlayamaz.; Defist çok belirgin arttığından bakıcı yükü artmaktadır. Klinik açıklama: Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır. Arka plan bilgisi: Bakım planı hasta tercihleri, karar verme kapasitesi, beslenme, düşme, bası yarası, enfeksiyon, ajitasyon ve bakım veren desteğini içerir; ileri evrede palyatif hedefler konuşulabilir. Güncel fark: Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir.",
+      "keep": [
+        "Orta evrede günlük işlerde yardım ve yönelim kaybı artar; ileri evrede öz bakım, kontinans, iletişim ve güvenlik sorunları ile bakım yükü ağırlaşır."
+      ],
+      "exam": [
+        "Evreler kesin zaman çizelgesi değildir; inkontinans ve davranış değişikliği farklı nedenlerle de gelişebilir."
+      ]
     },
     {
       "n": 30,
       "title": "AH TEDAVİ",
       "slideText": "AH TEDAVİ\n• Kolinesteraz İnhibitörleri: Hafıza ve karar vermede rol \noynayan kimyasalları artırarak belirtileri geçici olarak \nhafifletir (Donepezil, Rivastigmin, Galantamin gibi).  \n• Memantin: Beyin fonksiyonlarında etkili olan \nglutamat aktivitesini düzenler ve genellikle orta-ileri \nevrede tedaviye eklenir. \n• Destekleyici İlaçlar: Uyku bozukluğu, ajitasyon veya \ndepresyon gibi ek belirtileri yönetmek için uzman \nkontrolünde farklı ilaçlar kullanılabilir",
-      "teaching": "📌 Slaytta: Kolinesteraz İnhibitörleri: Hafıza ve karar vermede rol; oynayan kimyasalları artırarak belirtileri geçici olarak; hafifletir (Donepezil, Rivastigmin, Galantamin gibi).; Memantin: Beyin fonksiyonlarında etkili olan. Klinik yorum: Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe eder; memantin NMDA/glutamaterjik sistemi düzenlemek üzere orta-ileri evrede kullanılabilir. 📚 Textbook: Semptomatik ilaçlar bazı hastalarda biliş, işlev veya davranışta mütevazı yarar sağlayabilir; nabız, kilo, gastrointestinal yan etki, böbrek işlevi ve eş ilaçlar izlenir. Ayrıca uygun erken evre hastada biyobelirteçle doğrulanmış amiloid hedefli tedavi seçeneği uzmanla görüşülebilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Lecanemab/donanemab gibi anti-amiloid antikorlar seçilmiş MCI/hafif demans evresinde hastalık ilerleyişini ılımlı yavaşlatabilir, ancak iyileştirmez; ARIA riski, seri MR izlemi ve ülkeye göre ruhsat/erişim koşulları değerlendirilmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Kolinesteraz İnhibitörleri: Hafıza ve karar vermede rol; oynayan kimyasalları artırarak belirtileri geçici olarak; hafifletir (Donepezil, Rivastigmin, Galantamin gibi).; Memantin: Beyin fonksiyonlarında etkili olan. Klinik açıklama: Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe eder; memantin NMDA/glutamaterjik sistemi düzenlemek üzere orta-ileri evrede kullanılabilir. Arka plan bilgisi: Semptomatik ilaçlar bazı hastalarda biliş, işlev veya davranışta mütevazı yarar sağlayabilir; nabız, kilo, gastrointestinal yan etki, böbrek işlevi ve eş ilaçlar izlenir. Ayrıca uygun erken evre hastada biyobelirteçle doğrulanmış amiloid hedefli tedavi seçeneği uzmanla görüşülebilir. Güncel fark: Lecanemab/donanemab gibi anti-amiloid antikorlar seçilmiş MCI/hafif demans evresinde hastalık ilerleyişini ılımlı yavaşlatabilir, ancak iyileştirmez; ARIA riski, seri MR izlemi ve ülkeye göre ruhsat/erişim koşulları değerlendirilmelidir.",
+      "keep": [
+        "Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe eder; memantin NMDA/glutamaterjik sistemi düzenlemek üzere orta-ileri evrede kullanılabilir."
+      ],
+      "exam": [
+        "Lecanemab/donanemab gibi anti-amiloid antikorlar seçilmiş MCI/hafif demans evresinde hastalık ilerleyişini ılımlı yavaşlatabilir, ancak iyileştirmez; ARIA riski, seri MR izlemi ve ülkeye göre ruhsat/erişim koşulları değerlendirilmelidir."
+      ]
     },
     {
       "n": 31,
       "title": "AH-PROGNOZ",
       "slideText": "AH-PROGNOZ\n• Tanı sonrası yaşam süresi 8-10 YIL. \n• (3-20yıl arasında değişebilir.)",
-      "teaching": "📌 Slaytta: Tanı sonrası yaşam süresi 8-10 YIL.; (3-20yıl arasında değişebilir.). Klinik yorum: Tanı sonrası yaşam süresi için 8–10 yıl ve 3–20 yıl aralığı yaklaşık değer olarak sunulur. 📚 Textbook: Sağkalım tanı yaşı, eş hastalık, düşme/aspirasyon ve bakım koşullarına bağlıdır; ilerleme hızı ve yaşam beklentisi bireysel olarak değişir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bu sayı bir kişiye kalan süreyi tahmin etmez; prognoz iletişimi belirsizliği açıkça içermelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Tanı sonrası yaşam süresi 8-10 YIL.; (3-20yıl arasında değişebilir.). Klinik açıklama: Tanı sonrası yaşam süresi için 8–10 yıl ve 3–20 yıl aralığı yaklaşık değer olarak sunulur. Arka plan bilgisi: Sağkalım tanı yaşı, eş hastalık, düşme/aspirasyon ve bakım koşullarına bağlıdır; ilerleme hızı ve yaşam beklentisi bireysel olarak değişir. Güncel fark: Bu sayı bir kişiye kalan süreyi tahmin etmez; prognoz iletişimi belirsizliği açıkça içermelidir. Klinik bağlantı: Anti-amiloid tedavi seçilmiş erken evre hastalar içindir; biyobelirteç doğrulama, kanama riski, MRI izlemi ve ARIA konusunda ortak karar gerektirir, herkese uygun değildir. Sınavda ayırıcı nokta: Kolinesteraz inhibitörleri kolinerjik iletimi geçici olarak artıran semptomatik ilaçlardır; kilo kaybı, gastrointestinal yan etki, nabız yavaşlaması ve senkop izlenir.",
+      "keep": [
+        "Tanı sonrası yaşam süresi için 8–10 yıl ve 3–20 yıl aralığı yaklaşık değer olarak sunulur."
+      ],
+      "exam": [
+        "Bu sayı bir kişiye kalan süreyi tahmin etmez; prognoz iletişimi belirsizliği açıkça içermelidir."
+      ]
     },
     {
       "n": 32,
       "title": "HAFİF BİLİŞSEL BOZUKLUK(MCI)",
       "slideText": "HAFİF BİLİŞSEL BOZUKLUK(MCI)\n• Bilişsel ve sosyal işlevselliğin korunduğu ileriye dönük \nhafıza kaybı. \n• Amnestik MCI,AH ın erken bir aşamasını temsil \neder.10-15 yıl içinde demansa dönüşür. \n• Hasta veya yakını tarafından bilişsel bir endişe, \n• Bir veya daha fazla alanda yaş ve eğitimle \naçıklanmayan bozulma. \n• Fonksiyonel açıdan bağımsız. \n• Bozukluklar demans kriterlerini karşılamıyor.",
-      "teaching": "📌 Slaytta: Bilişsel ve sosyal işlevselliğin korunduğu ileriye dönük; hafıza kaybı.; Amnestik MCI,AH ın erken bir aşamasını temsil; eder.10-15 yıl içinde demansa dönüşür.; Hasta veya yakını tarafından bilişsel bir endişe. Klinik yorum: MCI'da yaş ve eğitime göre beklenenden fazla bir veya birkaç bilişsel alanda düşüş vardır, ancak günlük bağımsızlık korunur; amnestik MCI Alzheimer riski taşır. 📚 Textbook: MCI heterojen bir sendromdur; uyku, depresyon, ilaç ve damar riskleri değerlendirilir, bilişsel ve işlevsel takip yapılır. Her MCI demansa ilerlemez. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Slayttaki 10–15 yıl içinde dönüşüm ifadesi bireysel öngörü değildir; dönüşüm oranı biyobelirteç ve kohorta göre değişir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Bilişsel ve sosyal işlevselliğin korunduğu ileriye dönük; hafıza kaybı.; Amnestik MCI,AH ın erken bir aşamasını temsil; eder.10-15 yıl içinde demansa dönüşür.; Hasta veya yakını tarafından bilişsel bir endişe. Klinik açıklama: MCI'da yaş ve eğitime göre beklenenden fazla bir veya birkaç bilişsel alanda düşüş vardır, ancak günlük bağımsızlık korunur; amnestik MCI Alzheimer riski taşır. Arka plan bilgisi: MCI heterojen bir sendromdur; uyku, depresyon, ilaç ve damar riskleri değerlendirilir, bilişsel ve işlevsel takip yapılır. Her MCI demansa ilerlemez. Güncel fark: Slayttaki 10–15 yıl içinde dönüşüm ifadesi bireysel öngörü değildir; dönüşüm oranı biyobelirteç ve kohorta göre değişir. Klinik bağlantı: MCI'da test/öyküyle bilişsel düşüş saptanır fakat kişi bağımsızlığını sürdürür; yıllık izlem, işitme/uyku/duygudurum ve vasküler risklerin ele alınması önemlidir.",
+      "keep": [
+        "MCI'da yaş ve eğitime göre beklenenden fazla bir veya birkaç bilişsel alanda düşüş vardır, ancak günlük bağımsızlık korunur; amnestik MCI Alzheimer riski taşır."
+      ],
+      "exam": [
+        "Slayttaki 10–15 yıl içinde dönüşüm ifadesi bireysel öngörü değildir; dönüşüm oranı biyobelirteç ve kohorta göre değişir."
+      ]
     },
     {
       "n": 33,
       "title": "GERİ DÖNÜŞSÜZ-NÖRODEJENERATİF",
       "slideText": "GERİ DÖNÜŞSÜZ-NÖRODEJENERATİF \nDEMANSLAR\n• 1.Alzheimer Hastalığı: Demans vakalarının yaklaşık %60-80'ini oluşturur. Beyinde \nanormal proteinlerin (amiloid ve tau) birikmesi sonucu hücre iletişimi kopar. \nGenellikle ilk belirtisi yakın geçmişi unutmaktır. \n• 2.Vasküler (Damarsal) Demans: En sık görülen ikinci türdür. Beyne kan sağlayan \ndamarların tıkanması veya hasar görmesi (inme/felç) sonucu gelişir. Belirtiler \ngenellikle basamaklı bir şekilde, aniden kötüleşir. \n• 3.Lewy Cisimcikli Demans: Beyinde \"Lewy cisimcikleri\" adı verilen alfa-sinüklein \nprotein birikmesiyle oluşur.  \n• Canlı görsel halüsinasyonlar, uyku bozuklukları ve Parkinson benzeri hareket \nyavaşlığı/titreme ile kendini gösterir. \n• 4.Frontotemporal Demans: Beynin frontal  ve temporal loblarının küçülmesiyle \nkarakterizedir.  \n• Bellekten ziyade kişilik değişiklikleri, sosyal davranış bozuklukları ve dil \nyeteneğinin kaybı ön plandadır. Genellikle daha genç yaşlarda (45-65 yaş) \nbaşlar. \n• 5.Karma (Miks) Demans: Özellikle 80 yaş üzerindeki bireylerde görülür. Aynı \nanda hem Alzheimer hem de vasküler demans gibi birden fazla nedenin bir \narada bulunması durumudur.",
-      "teaching": "📌 Slaytta: DEMANSLAR; 1.Alzheimer Hastalığı: Demans vakalarının yaklaşık %60-80'ini oluşturur. Beyinde; anormal proteinlerin (amiloid ve tau) birikmesi sonucu hücre iletişimi kopar.; Genellikle ilk belirtisi yakın geçmişi unutmaktır. (slayttaki sayısal değerler: 45-65, 80 yaş). Klinik yorum: Tablo Alzheimer, vasküler, Lewy cisimcikli, frontotemporal ve karma demansı etiyoloji ile başlıca klinik özellikleri üzerinden sınıflandırır. 📚 Textbook: Bir kişide birden fazla patoloji olabilir; yürütücü yavaşlama damar hastalığını, erken davranış/dil değişimi FTD'yi, dalgalanma-halüsinasyon-RBD DLB'yi düşündürür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Sınıflandırma tablosu basitleştirilmiştir; klinik alt tipler örtüşür ve tanı bütüncül değerlendirme ister.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: DEMANSLAR; 1.Alzheimer Hastalığı: Demans vakalarının yaklaşık %60-80'ini oluşturur. Beyinde; anormal proteinlerin (amiloid ve tau) birikmesi sonucu hücre iletişimi kopar.; Genellikle ilk belirtisi yakın geçmişi unutmaktır. (slayttaki sayısal değerler: 45-65, 80 yaş). Klinik açıklama: Tablo Alzheimer, vasküler, Lewy cisimcikli, frontotemporal ve karma demansı etiyoloji ile başlıca klinik özellikleri üzerinden sınıflandırır. Arka plan bilgisi: Bir kişide birden fazla patoloji olabilir; yürütücü yavaşlama damar hastalığını, erken davranış/dil değişimi FTD'yi, dalgalanma-halüsinasyon-RBD DLB'yi düşündürür. Güncel fark: Sınıflandırma tablosu basitleştirilmiştir; klinik alt tipler örtüşür ve tanı bütüncül değerlendirme ister. Klinik bağlantı: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Tablo Alzheimer, vasküler, Lewy cisimcikli, frontotemporal ve karma demansı etiyoloji ile başlıca klinik özellikleri üzerinden sınıflandırır."
+      ],
+      "exam": [
+        "Sınıflandırma tablosu basitleştirilmiştir; klinik alt tipler örtüşür ve tanı bütüncül değerlendirme ister."
+      ]
     },
     {
       "n": 34,
       "title": "2.GERİ DÖNÜLEBİLİR(TEDAVİ",
       "slideText": "2.GERİ DÖNÜLEBİLİR(TEDAVİ \nEDİLİR)DEMANSLAR\n• 1.Vitamin Eksiklikleri: Özellikle B12 vitamini ve B1 (Tiyamin) eksikliği ciddi hafıza \nsorunlarına ve kafa karışıklığına yol açar. \n• 2.Hormonal ve Metabolik Bozukluklar: Tiroid bezinin az çalışması (Hipotiroidi), \nkronik karaciğer veya böbrek yetmezliği, kan şekerinin uzun süre çok düşük \nseyretmesi. \n• 3.Normal Basınçlı Hidrosefali: Beyin omurilik sıvısının beyin boşluklarında birikmesi \ndurumudur. Unutkanlık, yürüme bozukluğu ve idrar kaçırma üçlüsü ile kendini \ngösterir; cerrahi şant ile düzeltilebilir. \n• 4.Enfeksiyonlar: Menenjit, ensefalit, frengi (nörosifiliz) veya HIV gibi sinir sistemini \netkileyen kronik enfeksiyonlar. \n• 5.Yalancı Demans (Pseudodementia): Yaşlılarda görülen şiddetli depresyon, \nodaklanma ve hafıza sorunlarına yol açarak demansı birebir taklit edebilir. \nDepresyon tedavi edildiğinde tablo düzelir. \n• 6.İlaç Yan Etkileri ve Toksinler: Bazı sakinleştiriciler, uyku ilaçları, uzun süreli ağır \nalkol kullanımı ve kurşun gibi ağır metallere maruz kalma. \n• 7.Beyin Tümörleri ve Yaralanmaları: Beyindeki tümörler veya tekrarlayan kafa \ntravmaları (boksörlerde görülen boksör demansı gibi).",
-      "teaching": "📌 Slaytta: EDİLİR)DEMANSLAR; 1.Vitamin Eksiklikleri: Özellikle B12 vitamini ve B1 (Tiyamin) eksikliği ciddi hafıza; sorunlarına ve kafa karışıklığına yol açar.; 2.Hormonal ve Metabolik Bozukluklar: Tiroid bezinin az çalışması (Hipotiroidi). Klinik yorum: B12/B1 ve tiroid bozukluğu, metabolik yetmezlik, ilaç/toksin, depresyon, enfeksiyon, hidrosefali, tümör ve subdural hematom tedavi edilebilir nedenler arasında sayılır. 📚 Textbook: Akut/subakut başlangıç, bilinç dalgalanması, fokal bulgu, yürüme bozukluğu veya yeni ilaç kullanımı hedefli laboratuvar ve görüntüleme gerektirir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Geri döndürülebilir demans ifadesi dikkatle kullanılmalı; neden tedavisi bilişi düzeltse bile eşlik eden nörodejenerasyon sürebilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: EDİLİR)DEMANSLAR; 1.Vitamin Eksiklikleri: Özellikle B12 vitamini ve B1 (Tiyamin) eksikliği ciddi hafıza; sorunlarına ve kafa karışıklığına yol açar.; 2.Hormonal ve Metabolik Bozukluklar: Tiroid bezinin az çalışması (Hipotiroidi). Klinik açıklama: B12/B1 ve tiroid bozukluğu, metabolik yetmezlik, ilaç/toksin, depresyon, enfeksiyon, hidrosefali, tümör ve subdural hematom tedavi edilebilir nedenler arasında sayılır. Arka plan bilgisi: Akut/subakut başlangıç, bilinç dalgalanması, fokal bulgu, yürüme bozukluğu veya yeni ilaç kullanımı hedefli laboratuvar ve görüntüleme gerektirir. Güncel fark: Geri döndürülebilir demans ifadesi dikkatle kullanılmalı; neden tedavisi bilişi düzeltse bile eşlik eden nörodejenerasyon sürebilir. Klinik bağlantı: B12/tiroid ve metabolik nedenler, ilaç yükü, depresyon, uyku apnesi, enfeksiyon ve yapısal lezyonlar klinik duruma göre taranır; düzeltilebilir nedenin bulunması her zaman tam bilişsel iyileşme demek değildir.",
+      "keep": [
+        "B12/B1 ve tiroid bozukluğu, metabolik yetmezlik, ilaç/toksin, depresyon, enfeksiyon, hidrosefali, tümör ve subdural hematom tedavi edilebilir nedenler arasında sayılır."
+      ],
+      "exam": [
+        "Geri döndürülebilir demans ifadesi dikkatle kullanılmalı; neden tedavisi bilişi düzeltse bile eşlik eden nörodejenerasyon sürebilir."
+      ]
     },
     {
       "n": 35,
       "title": "NORMAL BASINÇLI HİDROSEFALİ",
       "slideText": "NORMAL BASINÇLI HİDROSEFALİ\n• Normal Basınçlı Hidrosefali (NPH), beyindeki ventrikül \nadı verilen boşluklarda beyin omurilik sıvısının (BOS) \nbirikerek genişlemesi, ancak yapılan ölçümlerde sıvı \nbasıncının normal sınırlarda kalması durumudur. \n• Genellikle 60-65 yaş üzerindeki bireyleri etkileyen bu \nhastalık, klinikte \"geri döndürülebilir demans\" \nnedenlerinden biri olması sebebiyle hayati bir \nöneme sahiptir. Erken teşhis edildiğinde cerrahi \nyöntemlerle tedavi edilebilir.",
-      "teaching": "📌 Slaytta: Normal Basınçlı Hidrosefali (NPH), beyindeki ventrikül; adı verilen boşluklarda beyin omurilik sıvısının (BOS); birikerek genişlemesi, ancak yapılan ölçümlerde sıvı; basıncının normal sınırlarda kalması durumudur. (slayttaki sayısal değerler: 60-65). Klinik yorum: Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir. 📚 Textbook: Yürüyüş bozukluğu çoğu kez önce belirir; görüntüleme örüntüsü, BOS boşaltma testi sonrası yürüyüş değişimi ve klinik tablo birlikte şant yanıtını öngörmeye yardım eder. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Normal Basınçlı Hidrosefali (NPH), beyindeki ventrikül; adı verilen boşluklarda beyin omurilik sıvısının (BOS); birikerek genişlemesi, ancak yapılan ölçümlerde sıvı; basıncının normal sınırlarda kalması durumudur. (slayttaki sayısal değerler: 60-65). Klinik açıklama: Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir. Arka plan bilgisi: Yürüyüş bozukluğu çoğu kez önce belirir; görüntüleme örüntüsü, BOS boşaltma testi sonrası yürüyüş değişimi ve klinik tablo birlikte şant yanıtını öngörmeye yardım eder. Güncel fark: Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz. Klinik bağlantı: Ventrikül genişliği tek başına tanı değildir; atrofiye bağlı ex-vacuo genişlemesiyle klinik ve görüntüleme özellikleri üzerinden ayırmak gerekir.",
+      "keep": [
+        "Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir."
+      ],
+      "exam": [
+        "Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Normal basınçlı hidrosefaliyi klinikle ilişkilendirme",
+        "steps": [
+          "BOS dolaşımı/rezorpsiyonundaki bozulma ventrikülleri genişletebilir",
+          "Yürüme bozukluğu çoğu kez erken ve belirgindir",
+          "Bilişsel yavaşlama ve üriner yakınmalar tabloya eklenebilir",
+          "MRI örüntüsü klinik üçlü ve seçilmiş hastada BOS boşaltma yanıtıyla birlikte yorumlanır"
+        ]
+      }
     },
     {
       "n": 36,
       "title": "NORMAL BASINÇLI HİDROSEFALİ",
       "slideText": "NORMAL BASINÇLI HİDROSEFALİ\n• 3 temel semptomla kendini gösterir. \n• Yürüme Bozukluğu: Genellikle ilk ortaya çıkan ve en \nbelirgin semptomdur. Hastalar adımlarını açmakta \nzorlanır, ayakları yere yapışmış gibi (manyetik yürüyüş) kısa \nbasamaklarla ve dengesiz yürürler.  \n• Zihinsel Gerileme (Demans): Unutkanlık, dikkat dağınıklığı, \ngünlük işleri planlamada güçlük ve çevreye karşı ilgisizlik \ngibi hafif-orta şiddette bilişsel bozulmalar görülür.  \n• İdrar Kaçırma: Hastalığın ilerleyen dönemlerinde \nbelirginleşir. Başlangıçta ani idrar sıkışmaları ve sık tuvalete \nçıkma şeklinde başlarken, zamanla yetişememe ve \ntamamen kaçırma durumuna döner.",
-      "teaching": "📌 Slaytta: 3 temel semptomla kendini gösterir.; Yürüme Bozukluğu: Genellikle ilk ortaya çıkan ve en; belirgin semptomdur. Hastalar adımlarını açmakta; zorlanır, ayakları yere yapışmış gibi (manyetik yürüyüş) kısa. Klinik yorum: Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir. 📚 Textbook: Yürüyüş bozukluğu çoğu kez önce belirir; görüntüleme örüntüsü, BOS boşaltma testi sonrası yürüyüş değişimi ve klinik tablo birlikte şant yanıtını öngörmeye yardım eder. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: 3 temel semptomla kendini gösterir.; Yürüme Bozukluğu: Genellikle ilk ortaya çıkan ve en; belirgin semptomdur. Hastalar adımlarını açmakta; zorlanır, ayakları yere yapışmış gibi (manyetik yürüyüş) kısa. Klinik açıklama: Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir. Arka plan bilgisi: Yürüyüş bozukluğu çoğu kez önce belirir; görüntüleme örüntüsü, BOS boşaltma testi sonrası yürüyüş değişimi ve klinik tablo birlikte şant yanıtını öngörmeye yardım eder. Güncel fark: Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz. Klinik bağlantı: NPH'de yürüme çoğunlukla erken ve baskındır; geniş tabanlı, kısa adımlı veya başlatması güç yürüyüşü ve dönüşleri biliş/üriner bulgularla birlikte değerlendirin.",
+      "keep": [
+        "Normal basınçlı hidrosefalide ventrikül genişlemesine manyetik/küçük adımlı yürüyüş, bilişsel yavaşlama ve üriner sıkışma/kaçırma eşlik edebilir."
+      ],
+      "exam": [
+        "Klasik triadın tamamı şart değildir; test sonrası düzelme yararı öngörür fakat yokluğu NPH'yi kesin dışlamaz."
+      ]
     },
     {
       "n": 37,
       "title": "NORMAL BASINÇLI HİDROSEFALİ",
       "slideText": "NORMAL BASINÇLI HİDROSEFALİ\n• Beyin MR veya BT: Ventriküllerin (beyin içi sıvı odacıklarının) genişlediği, ancak \nbeyin dokusunda Alzheimer'daki gibi yaygın bir küçülme (atrofi) olmadığı \ngözlenir.  \n• Lomber Ponksiyon (LP ): BOS basıncına bakılır, iğneyle bir miktar BOS boşaltılır.  \n• Sıvı alındıktan hemen sonra hastanın yürümesinde ve bilişsel fonksiyonlarında \ngeçici bir düzelme olması, teşhisi kesinleştirir ve cerrahi tedaviden fayda \ngöreceğini kanıtlar. \n• Tedavi Yöntemleri \n• İlaçla kalıcı bir tedavisi bulunmayan bu hastalıkta, cerrahi müdahale tek etkin \nçözümdür. Ameliyat sayesinde demanstan yürüme bozukluğuna kadar olan \nbelirtiler büyük oranda geri döndürülebilir.  \n• Ventriküloperitoneal (VP) Şant Ameliyatı: En yaygın tedavi yöntemidir. Beyin \nodacığına yerleştirilen ince, esnek bir tüp (şant) vasıtasıyla fazla sıvı cilt \naltından karın boşluğuna (periton) aktarılır ve orada vücut tarafından emilir. \nTüp tamamen cilt altında kaldığı için dışarıdan görünmez. \n• Endoskopik Üçüncü Ventrikülostomi (ETV): Şant takılmasına alternatif olarak, \nuygun hastalarda endoskopik yöntemlerle beyin içinde sıvının akabileceği yeni \nbir alternatif yol açılması işlemidir.",
-      "teaching": "📌 Slaytta: Beyin MR veya BT: Ventriküllerin (beyin içi sıvı odacıklarının) genişlediği, ancak; beyin dokusunda Alzheimer'daki gibi yaygın bir küçülme (atrofi) olmadığı; gözlenir. Klinik yorum: MR/BT ventrikül genişlemesini gösterir; LP ile BOS boşaltma sonrası yürüme değerlendirilir ve uygun hastada VP şant düşünülür. 📚 Textbook: Tap testi için öncesi/sonrası yürüme hızı ve dönüş gibi ölçümler standartlaştırılabilir; yanıtsız şüpheli olguda uzun süreli drenaj/uzman değerlendirmesi düşünülebilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Şant belirtileri her zaman tamamen geri döndürmez ve enfeksiyon, kanama, aşırı drenaj riski taşır; NPH tanısı LP sonrası geçici düzelmeyle kesinleşmiş sayılmaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Beyin MR veya BT: Ventriküllerin (beyin içi sıvı odacıklarının) genişlediği, ancak; beyin dokusunda Alzheimer'daki gibi yaygın bir küçülme (atrofi) olmadığı; gözlenir. Klinik açıklama: MR/BT ventrikül genişlemesini gösterir; LP ile BOS boşaltma sonrası yürüme değerlendirilir ve uygun hastada VP şant düşünülür. Arka plan bilgisi: Tap testi için öncesi/sonrası yürüme hızı ve dönüş gibi ölçümler standartlaştırılabilir; yanıtsız şüpheli olguda uzun süreli drenaj/uzman değerlendirmesi düşünülebilir. Güncel fark: Şant belirtileri her zaman tamamen geri döndürmez ve enfeksiyon, kanama, aşırı drenaj riski taşır; NPH tanısı LP sonrası geçici düzelmeyle kesinleşmiş sayılmaz. Klinik bağlantı: Ventrikül genişliği tek başına tanı değildir; atrofiye bağlı ex-vacuo genişlemesiyle klinik ve görüntüleme özellikleri üzerinden ayırmak gerekir.",
+      "keep": [
+        "MR/BT ventrikül genişlemesini gösterir; LP ile BOS boşaltma sonrası yürüme değerlendirilir ve uygun hastada VP şant düşünülür."
+      ],
+      "exam": [
+        "Şant belirtileri her zaman tamamen geri döndürmez ve enfeksiyon, kanama, aşırı drenaj riski taşır; NPH tanısı LP sonrası geçici düzelmeyle kesinleşmiş sayılmaz."
+      ]
     },
     {
       "n": 38,
-      "title": "FRONTOTEMPORAL DEMANS (FTD",
+      "title": "Frontotemporal Demans: Klinik Spektrum",
       "slideText": "FRONTOTEMPORAL DEMANS (FTD\nKişilik, davranış ve dil yeteneklerini kontrol eden \n• Frontal +temporal  loblarındaki sinir hücrelerinin hasar görmesiyle oluşan \nnörodejeneratif bir hastalıktır.  \n• FTD, yaygın bilinen Alzheimer hastalığından farklı olarak unutkanlıkla değil, \nkişilik değişimleri ve dil bozuklukları ile başlar.  \n• Genellikle 45 ila 65 yaş arasındaki bireylerde görüldüğü için \"orta yaş demansı\" \nolarak da adlandırılır.  \n• Klinik Alt Tipleri \n• Hastalık, sinir hücresi kaybının beynin hangi bölgesinde yoğunlaştığına bağlı \nolarak üç ana klinik forma ayrılır:  \n• 1. Davranışsal Varyant (dvFTD) \n• 2. Primer  Progresif Afazi (PPA) \n• 3. Motor Varyantlar \n• En sık rastlanan ve genellikle psikiyatrik hastalıklarla karıştırılan türdür.",
-      "teaching": "📌 Slaytta: Kişilik, davranış ve dil yeteneklerini kontrol eden; Frontal +temporal loblarındaki sinir hücrelerinin hasar görmesiyle oluşan; nörodejeneratif bir hastalıktır. (slayttaki sayısal değerler: 65 yaş). Klinik yorum: FTD çoğunlukla kişilik, sosyal davranış veya dil değişikliğiyle başlar; davranışsal varyant, primer progresif afazi ve bazı motor nöron/parkinson fenotipleri vardır. 📚 Textbook: Empati kaybı, disinhibisyon, apati, stereotipi ve hiperoralite davranışsal varyantta; kelime anlamı kaybı veya çabasız/agramatik konuşma afazi varyantlarında öne çıkar. Görüntüleme ve aile öyküsü tanıyı destekler. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: FTD klinik ve biyolojik olarak heterojendir; her olgu Pick hastalığı değildir ve depresyon/psikozla karışma riski vardır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Frontal ve temporal lob ağlarının hasarıyla kişilik, davranış veya dilin etkilenebileceğini; davranışsal varyant, primer progresif afazi ve motor varyantları sıralar. Başlangıcın Alzheimer'dan daha genç yaşta olabileceğini belirtir.\nKlinik açıklama: FTD bir klinik spektrumdur. Frontal ağlar davranış ve sosyal kararları, temporal dil ağları sözcük anlamı ve konuşma üretimini destekler; tutulum bölgesi belirtilerin sırasını belirler. Bu nedenle her FTD hastasında aynı bellek profili veya aynı motor bulgular beklenmez.\nArka plan bilgisi: Orta yaşta yeni başlayan disinhibisyon, apati, empati kaybı veya ilerleyici dil bozukluğu aileden alınan zaman çizelgesiyle incelenir. Depresyon/psikoz, ilaç ve deliryum gibi taklitçiler dışlanır; MRI ve nöropsikolojik değerlendirme tanıyı destekleyebilir.\nGüncel fark: FTD patolojik açıdan heterojendir; “Pick hastalığı” tüm FTD olgularının eş adı değildir. Slayttaki yaş aralığı yaklaşık örüntüdür; daha erken veya geç başlangıç mümkündür.",
+      "keep": [
+        "Davranışsal, dil ve motor FTD fenotiplerini aynı genel unutkanlık anlatısına indirgeme."
+      ],
+      "exam": [
+        "FTD'de bellekten önce davranış/sosyal biliş veya dil bozulması öne çıkabilir; başlangıç yaşı tek başına tanı değildir."
+      ]
     },
     {
       "n": 39,
-      "title": "FRONTOTEMPORAL DEMANS (FTD",
+      "title": "FTD: Davranışsal Varyant ve Primer Progresif Afazi",
       "slideText": "FRONTOTEMPORAL DEMANS (FTD\n• Frontal lobun etkilenmesiyle şu belirtiler gözlenir. \n• Sosyal Uyumsuzluk ve Dürtüsellik: Toplum içinde uygunsuz şakalar yapma, kaba \nve filtreniz davranışlar sergileme. \n• Apati ve İçe Kapanma: Çevreye ve yakınlarına karşı aşırı ilgisizlik, empati \nyeteneğinin tamamen kaybı. \n• Tekrarlayan Davranışlar: Aynı kelimeleri sürekli söyleme, sürekli aynı rotada \nyürüme veya ritüeller geliştirme. \n• Beslenme Değişiklikleri: Aşırı yemek yeme, özellikle tatlı ve karbonhidratlı \ngıdalara karşı kontrolsüz bir istek duyma.  \n• 2. Primer Progresif Afazi (PPA) \n• Temporal lobun dil merkezlerinin hasar görmesiyle ortaya çıkar ve iki belirgin \nçeşidi bulunur. \n• Semantik Varyant: Hasta akıcı konuşur ancak kelimelerin anlamını unutur. \nÖrneğin, \"kalem\" kelimesini duyduğunda veya kalemi gördüğünde onun ne işe \nyaradığını anlamlandıramaz. \n• Akıcı Olmayan (Gramatik) Varyant: Kelimelerin anlamı korunur fakat konuşma \naşırı yavaş, tereddütlü, devrik ve kesintili hale gelir.",
-      "teaching": "📌 Slaytta: Frontal lobun etkilenmesiyle şu belirtiler gözlenir.; Sosyal Uyumsuzluk ve Dürtüsellik: Toplum içinde uygunsuz şakalar yapma, kaba; ve filtreniz davranışlar sergileme. Klinik yorum: FTD çoğunlukla kişilik, sosyal davranış veya dil değişikliğiyle başlar; davranışsal varyant, primer progresif afazi ve bazı motor nöron/parkinson fenotipleri vardır. 📚 Textbook: Empati kaybı, disinhibisyon, apati, stereotipi ve hiperoralite davranışsal varyantta; kelime anlamı kaybı veya çabasız/agramatik konuşma afazi varyantlarında öne çıkar. Görüntüleme ve aile öyküsü tanıyı destekler. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: FTD klinik ve biyolojik olarak heterojendir; her olgu Pick hastalığı değildir ve depresyon/psikozla karışma riski vardır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Frontal tutulumda sosyal uygunsuzluk/dürtüsellik, apati-empati kaybı, tekrarlayıcı davranış ve aşırı/tatlı yeme; temporal dil ağlarında primer progresif afazinin semantik ve akıcı olmayan biçimlerini açıklar.\nKlinik açıklama: Davranışsal varyantta kişi sosyal sınırları gözetmeyebilir, ilgisini/empatisini kaybedebilir, aynı ritüeli yineleyebilir veya yeme davranışını değiştirebilir. Semantik afazide konuşma akıcı kalsa da sözcük/nesne anlamı kaybolur; akıcı olmayan biçimde sözcük anlamı görece korunurken konuşma çabalı ve gramatik olarak bozulmuş olabilir.\nArka plan bilgisi: Yakının bildirdiği kişilik ve dil değişikliği eski işlevle karşılaştırılmalıdır. Bellek şikâyeti geri planda olsa da iş, para yönetimi, güvenlik ve sosyal ilişkiler etkilenebilir; depresyon/mani ve ilaç etkisi ayırıcı tanıda kalır.\nGüncel fark: FTD tek başına davranışsal belirtiyle tanınmaz; ilerleyici örüntü, nöropsikolojik profil ve görüntüleme birlikte değerlendirilir. Dil varyantlarının isimlendirmesi klinik fenotipe göre yapılır.",
+      "keep": [
+        "Davranış değişikliğiyle dil bozukluğunu frontal ve temporal ağ örüntülerine göre ayır."
+      ],
+      "exam": [
+        "Davranışsal FTD'de disinhibisyon/apati; semantik PPA'da sözcük anlamı kaybı; akıcı olmayan PPA'da çabalı konuşma öne çıkar."
+      ]
     },
     {
       "n": 40,
-      "title": "FRONTOTEMPORAL DEMANS (FTD)",
+      "title": "FTD: Motor Varyant, Tanı ve Bakım",
       "slideText": "FRONTOTEMPORAL DEMANS (FTD)\n•\n3. Motor Varyantlar \n•\nNadir durumlarda FTD; kas sertliği, titreme, yutma güçlüğü ve hareketlerde \nyavaşlama gibi Parkinson benzeri semptomlarla veya Amyotrofik Lateral Skleroz \n(ALS) gibi motor nöron hastalıklarıyla birlikte seyredebilir.  \n•\nTeşhis ve Tedavi Süreci \n•\nFTD, sinsi ilerleyen ve kesin bir tedavisi bulunmayan ilerleyici (kronik) bir hastalıktır. \n•\nTeşhis: Belirtiler genellikle depresyon, psikoz veya şizofreni ile karıştırıldığı için psikiyatri \nyerine doğrudan bir Nöroloji uzmanına başvurulmalıdır.  \n•\nBeyin MR görüntülemesinde frontal ve temporal loblardaki belirgin küçülme (atrofi) \ntanıyı destekler.  \n•\nGenetik Geçiş: Vakaların yaklaşık %10 ila %30'u kalıtsaldır. Ailesinde erken yaşta \ndemans öyküsü olan kişilerde gen mutasyon analizi yapılabilir. \n•\nTedavi Yaklaşımı: Hücre yıkımını tamamen durduracak bir ilaç olmasa da \ndepresyon, agresiflik, ajitasyon ve takıntı gibi davranışsal semptomları hafifletmek için \nsemptomatik ilaç tedavileri uygulanır.  \n•\nDil problemleri yaşayan hastalar için ise konuşma terapisi yaşam kalitesini artırabilir.",
-      "teaching": "📌 Slaytta: 3. Motor Varyantlar; Nadir durumlarda FTD; kas sertliği, titreme, yutma güçlüğü ve hareketlerde; yavaşlama gibi Parkinson benzeri semptomlarla veya Amyotrofik Lateral Skleroz (slayttaki sayısal değerler: %10, %30). Klinik yorum: FTD çoğunlukla kişilik, sosyal davranış veya dil değişikliğiyle başlar; davranışsal varyant, primer progresif afazi ve bazı motor nöron/parkinson fenotipleri vardır. 📚 Textbook: Empati kaybı, disinhibisyon, apati, stereotipi ve hiperoralite davranışsal varyantta; kelime anlamı kaybı veya çabasız/agramatik konuşma afazi varyantlarında öne çıkar. Görüntüleme ve aile öyküsü tanıyı destekler. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: FTD klinik ve biyolojik olarak heterojendir; her olgu Pick hastalığı değildir ve depresyon/psikozla karışma riski vardır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Nadir FTD motor varyantlarında parkinsonizm veya motor nöron hastalığı belirtilerinin görülebileceğini; MRI'de frontal/temporal atrofi, ailevi olgular ve tanı-bakım yaklaşımını ele alır.\nKlinik açıklama: Rijidite, bradikinezi, yutma güçlüğü veya motor nöron bulguları davranış/dil değişikliğine eklenebilir. Bu kombinasyon FTD spektrumunun motor nöron hastalığı ya da parkinsonizmle örtüşen fenotipini düşündürür; bakımda aspirasyon, düşme ve iletişim güçlüğü ayrıca planlanır.\nArka plan bilgisi: MRI'deki frontal/temporal atrofi destekleyicidir; aile öyküsü, nörolojik muayene ve bilişsel/davranışsal profil birlikte değerlendirilir. Ailede erken başlangıçlı demans veya ALS kümelenmesi genetik danışmanlık için gerekçe olabilir. Belirtiye yönelik bakım, konuşma-yutma desteği ve bakım veren eğitimi önemlidir.\nGüncel fark: Görüntüleme veya ailede tek bir demans öyküsü genetik tanı değildir. Slayttaki kalıtım yüzdeleri seriye göre değişebilir; test kararı uzman danışmanlıkla verilir.",
+      "keep": [
+        "FTD'nin motor varyantında bakım, yutma/iletişim ve motor nöron bulgularını da kapsar."
+      ],
+      "exam": [
+        "FTD motor varyantı parkinsonizm/ALS bulgularıyla gelebilir; MRI ve genetik öykü klinik fenotiple birlikte değerlendirilir."
+      ]
     },
     {
       "n": 41,
-      "title": "LEWY CİSİMCİKLİ DEMANS (LCD)",
+      "title": "Lewy Cisimcikli Demans: Biyoloji ve Klinik Çerçeve",
       "slideText": "LEWY CİSİMCİKLİ DEMANS (LCD)\n• Beyin hücrelerinde \"alfa-sinüklein\" adı verilen \nanormal protein  (Lewy cisimcikleri) birikmesiyle \nortaya çıkan ilerleyici bir nörodejeneratif hastalıktır.  \n• Alzheimer'dan sonra en sık görülen ikinci dejeneratif \ndemans türüdür. \n• Bu hastalık, Alzheimer'ın zihinsel belirtileri ile \nParkinson hastalığının hareket bozukluklarını \nbünyesinde barındıran karmaşık bir yapıya sahiptir.",
-      "teaching": "📌 Slaytta: Beyin hücrelerinde \"alfa-sinüklein\" adı verilen; anormal protein (Lewy cisimcikleri) birikmesiyle; ortaya çıkan ilerleyici bir nörodejeneratif hastalıktır.; Alzheimer'dan sonra en sık görülen ikinci dejeneratif; demans türüdür. Klinik yorum: Lewy cisimcikli demans alfa-sinüklein birikimi, dikkat dalgalanması, canlı görsel halüsinasyon, parkinsonizm ve REM uykusu davranış bozukluğuyla tanımlanır. 📚 Textbook: Otonom yetmezlik ve nöroleptik duyarlılığı güvenlik açısından önemlidir; asetilkolinesteraz inhibitörleri bilişe/halüsinasyona yardım edebilir, levodopa motor yakınmada düşük dozla denenir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik antipsikotiklerden kaçının; dopamin görüntüleme destekleyici olabilir ama tek başına DLB tanısı koymaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Lewy cisimcikli demansı alfa-sinüklein içeren Lewy patolojisiyle ilişkili nörodejeneratif bir hastalık olarak tanıtır; bilişsel ve Parkinson benzeri motor alanların birlikte etkilenebileceğini belirtir.\nKlinik açıklama: Bu sayfa hastalığın biyolojik/klinik çerçevesini kurar: kortikal ve subkortikal ağların tutulumu biliş, dikkat ve hareketi birlikte etkileyebilir. Klinik uygulamada hastanın bilişsel değişiminin başlangıç zamanını parkinsonizmle karşılaştırmak, DLB'yi Parkinson hastalığı demansından ayırmaya yardım eder.\nArka plan bilgisi: DLB'de otonom belirtiler, uyku bozuklukları ve nöroleptik duyarlılığı da bakım güvenliğini etkileyebilir; bunlar sonraki klinik alt başlıklarla ayrıca değerlendirilir. Hastalık tek bir görüntü veya patoloji varsayımıyla değil, öykü ve muayeneyle tanınır.\nGüncel fark: Slayttaki “Alzheimer'dan sonra ikinci sıklık” gibi sıklık ifadeleri seriye ve tanı ölçütlerine bağlıdır. Buradaki vurgu, alfa-sinüklein patolojisi ve karma motor-bilişsel fenotiptir.",
+      "keep": [
+        "Bu sayfa DLB'nin biyolojik çerçevesini kurar; belirgin klinik özellikler bir sonraki slaytta listelenir."
+      ],
+      "exam": [
+        "DLB, alfa-sinüklein ilişkili bilişsel-motor sendromdur; başlangıç zamanını Parkinson demansıyla ayırıcı tanıda kullan."
+      ]
     },
     {
       "n": 42,
-      "title": "LEWY CİSİMCİKLİ DEMANS (LCD)",
+      "title": "DLB'nin Dört Temel Klinik Özelliği",
       "slideText": "LEWY CİSİMCİKLİ DEMANS (LCD)\n• En Belirgin Dört Temel Özellik \n• Zihinsel Fonksiyonlarda Dalgalanma: Hastanın dikkat, uyanıklık ve algı düzeyleri \ngün içinde hatta saatler içinde değişkenlik gösterir. Bir an tamamen normal ve \nmantıklı konuşurken, kısa süre sonra bilinci bulanıklaşabilir veya aşırı \ndalgınlaşabilir. \n• Tekrarlayan Görsel Halüsinasyonlar: Hastalık erken evrelerden itibaren canlı, \nrenkli ve detaylı hayaller görmeyle karakterizedir. Hastalar odada olmayan \ninsanlar, çocuklar veya hayvanlar görebilir. Genellikle bu durumdan aşırı \nkorkmazlar, sadece gördüklerini iddia ederler. \n• Parkinsonizm (Hareket Bozuklukları): Kaslarda sertlik (rijidite), hareketlerde \nyavaşlama (bradikinezi), öne eğik yürüyüş, denge kaybı ve bazen titremeler \ngörülür. Bu nedenle hastalar düşmeye oldukça meyillidir. \n• REM Uykusu Davranış Bozukluğu: Hastalar uykunun rüya görülen evresinde \n(REM), rüyalarını fiziksel olarak yaşarlar. Uykuda bağırma, küfretme, tekme \natma, yumruk savurma gibi agresif hareketler sergilerler. Bu belirti genellikle \ndemanstan yıllar önce başlar.",
-      "teaching": "📌 Slaytta: En Belirgin Dört Temel Özellik; Zihinsel Fonksiyonlarda Dalgalanma: Hastanın dikkat, uyanıklık ve algı düzeyleri; gün içinde hatta saatler içinde değişkenlik gösterir. Bir an tamamen normal ve. Klinik yorum: Lewy cisimcikli demans alfa-sinüklein birikimi, dikkat dalgalanması, canlı görsel halüsinasyon, parkinsonizm ve REM uykusu davranış bozukluğuyla tanımlanır. 📚 Textbook: Otonom yetmezlik ve nöroleptik duyarlılığı güvenlik açısından önemlidir; asetilkolinesteraz inhibitörleri bilişe/halüsinasyona yardım edebilir, levodopa motor yakınmada düşük dozla denenir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik antipsikotiklerden kaçının; dopamin görüntüleme destekleyici olabilir ama tek başına DLB tanısı koymaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Dikkat/uyanıklıkta dalgalanma, canlı ve tekrarlayan görsel halüsinasyonlar, spontan parkinsonizm ve REM uykusu davranış bozukluğunu temel klinik özellikler olarak sıralar.\nKlinik açıklama: Dalgalanma saatler içinde dikkat ve uyanıklığın değişmesi şeklinde olabilir; yalnızca yorgunlukla açıklanmaz. Halüsinasyonlar çoğu kez iyi biçimlenmiş kişi/hayvan görüntüleridir. Parkinsonizm için rijidite ve gerçek bradikineziyi muayenede gösterin. Rüyayı fiziksel olarak canlandırma, düşme/yaralanma riski doğurabilir ve bilişsel belirtilerden yıllar önce başlayabilir.\nArka plan bilgisi: Uyku davranış bozukluğunda oda arkadaşı öyküsü alınır; gerekirse polisomnografi değerlendirilir. DLB için özelliklerin zaman içindeki birlikteliği önemlidir; tek bir görsel halüsinasyon veya parkinsonizm tek başına tanı koydurmaz.\nGüncel fark: Akut dikkat dalgalanması varsa önce enfeksiyon, ilaç, ağrı ve metabolik deliryum tetikleyicilerini araştırın; DLB'nin kronik dalgalanmasıyla karıştırmayın.",
+      "keep": [
+        "Dört çekirdek özelliğin zaman ilişkisini ve akut deliryum olasılığını ayrı değerlendir."
+      ],
+      "exam": [
+        "DLB çekirdek özellikleri: bilişsel dalgalanma, görsel halüsinasyon, spontan parkinsonizm ve REM uykusu davranış bozukluğu."
+      ]
     },
     {
       "n": 43,
-      "title": "LEWY CİSİMCİKLİ DEMANS (LCD)",
+      "title": "DLB'de Otonom Belirtiler ve Nöroleptik Duyarlılığı",
       "slideText": "LEWY CİSİMCİKLİ DEMANS (LCD)\n• Diğer Önemli Belirtiler ve Riskler \n• Otonom Sinir Sistemi Bozuklukları: Ani tansiyon düşmeleri \n(ortostatik hipotansiyon), buna bağlı bayılmalar, şiddetli \nkabızlık ve idrar kaçırma sık görülür. \n• İlaç Hassasiyeti: Lewy cisimcikli demansı olan hastalar, \npsikiyatrik semptomlar ve halüsinasyonlar için kullanılan \nantipsikotik ilaçlara karşı aşırı duyarlıdır. \n• Bu ilaçlar hastanın hareket edemeyecek kadar \nsertleşmesine veya durumunun ölümcül derecede \nkötüleşmesine yol açabilir. Bu yüzden tanı çok kritiktir.",
-      "teaching": "📌 Slaytta: Diğer Önemli Belirtiler ve Riskler; Otonom Sinir Sistemi Bozuklukları: Ani tansiyon düşmeleri; (ortostatik hipotansiyon), buna bağlı bayılmalar, şiddetli; kabızlık ve idrar kaçırma sık görülür. Klinik yorum: Lewy cisimcikli demans alfa-sinüklein birikimi, dikkat dalgalanması, canlı görsel halüsinasyon, parkinsonizm ve REM uykusu davranış bozukluğuyla tanımlanır. 📚 Textbook: Otonom yetmezlik ve nöroleptik duyarlılığı güvenlik açısından önemlidir; asetilkolinesteraz inhibitörleri bilişe/halüsinasyona yardım edebilir, levodopa motor yakınmada düşük dozla denenir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik antipsikotiklerden kaçının; dopamin görüntüleme destekleyici olabilir ama tek başına DLB tanısı koymaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Ortostatik hipotansiyon, senkop, kabızlık ve üriner sorunlar gibi otonom belirtileri; antipsikotiklere aşırı duyarlılık riskini vurgular.\nKlinik açıklama: Ayağa kalkınca baş dönmesi/bayılma, düşme ve yaralanmaya yol açabilir; yatarken-ayakta kan basıncı, sıvı durumu ve ilaçlar değerlendirilir. Kabızlık/üriner belirti hastalığın otonom yükünü ve bakım ihtiyacını gösterir, ancak tek başına DLB tanısı koydurmaz.\nArka plan bilgisi: DLB'de dopamin blokajı rijidite, bilinç ve genel durumu ağırlaştırabileceğinden davranışsal belirtilerde önce ağrı, deliryum, çevresel tetikleyiciler ve bakım yaklaşımı gözden geçirilir. İlaç gerekiyorsa nöroloji/geriatri-psikiyatri uzmanı risk-yarar hesabı yapar.\nGüncel fark: “Tüm antipsikotikler kesin kontrendikedir” şeklinde genelleme yapmayın; özellikle güçlü D2 blokörlerinden kaçınma ve çok dikkatli, düşük riskli seçenek değerlendirmesi klinik gerekliliğe göre uzman kararıdır.",
+      "keep": [
+        "Davranış belirtisini ilaçla bastırmadan önce deliryum nedenlerini ve düşme/otonom riski değerlendir."
+      ],
+      "exam": [
+        "DLB'de otonom düşme riski ve antipsikotik duyarlılığı tedavi güvenliği açısından kritik uyarılardır."
+      ]
     },
     {
       "n": 44,
-      "title": "LEWY CİSİMCİKLİ DEMANS (LCD",
+      "title": "DLB'de Tanı ve Tedavi Yaklaşımı",
       "slideText": "LEWY CİSİMCİKLİ DEMANS (LCD\n• Teşhis ve Tedavi Yaklaşımı \n• Teşhis: Kesin bir laboratuvar testi yoktur. Teşhis; detaylı \nnörolojik muayene, hasta yakınlarının gözlemleri ve beyin \nMR veya DaTSCAN (dopamin taşıyıcı görüntülemesi) gibi \ntetkiklerle klinik olarak konur. \n• Tedavi: Hastalığı tamamen durduran bir tedavi yoktur. \nAlzheimer'da kullanılan asetilkolinesteraz inhibitörleri \n(donepezil, rivastigmin vb.) hem zihinsel dalgalanmalara \nhem de halüsinasyonlara iyi gelebilir. Parkinson belirtileri \niçin levodopa içeren ilaçlar düşük dozda denenebilir \nancak bu ilaçların da halüsinasyonları artırma riski vardır.. \n• Lewy cisimcikli demans hastalarının bakımı, ani düşme \nriskleri ve ilaç hassasiyetleri nedeniyle oldukça özel bir \nyaklaşım gerektirir.",
-      "teaching": "📌 Slaytta: Teşhis ve Tedavi Yaklaşımı; Teşhis: Kesin bir laboratuvar testi yoktur. Teşhis; detaylı; nörolojik muayene, hasta yakınlarının gözlemleri ve beyin; MR veya DaTSCAN (dopamin taşıyıcı görüntülemesi) gibi. Klinik yorum: Lewy cisimcikli demans alfa-sinüklein birikimi, dikkat dalgalanması, canlı görsel halüsinasyon, parkinsonizm ve REM uykusu davranış bozukluğuyla tanımlanır. 📚 Textbook: Otonom yetmezlik ve nöroleptik duyarlılığı güvenlik açısından önemlidir; asetilkolinesteraz inhibitörleri bilişe/halüsinasyona yardım edebilir, levodopa motor yakınmada düşük dozla denenir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klasik antipsikotiklerden kaçının; dopamin görüntüleme destekleyici olabilir ama tek başına DLB tanısı koymaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: DLB için kesin bir rutin laboratuvar testi olmadığını; klinik öykü, nörolojik muayene, yakın gözlemi, MRI/DaTSCAN ve semptomatik tedaviyi ele alır.\nKlinik açıklama: Tanıda dalgalanma, görsel halüsinasyon, RBD ve parkinsonizm öyküsü; motor-bilişsel başlangıç sırası ve işlev etkisi birlikte sorgulanır. MRI yapısal ayırıcıları değerlendirir; dopamin taşıyıcı görüntülemesi presinaptik dopaminerjik kaybı destekleyebilir ama tek başına DLB ile diğer parkinsonizmleri ayırt etmez.\nArka plan bilgisi: Asetilkolinesteraz inhibitörleri biliş ve bazı nöropsikiyatrik belirtilerde yardımcı olabilir; levodopa motor yakınmaya dikkatle denenebilir, halüsinasyonu artırma olasılığı izlenir. Düşme, ortostaz ve antipsikotik duyarlılığı tedavi planına baştan katılır.\nGüncel fark: Hiçbir ilaç hastalığı durdurmaz; hedefler hasta ve bakım verenle belirlenir. Görüntüleme ve tedavi seçimleri klinik soruya göre uzman tarafından yapılır.",
+      "keep": [
+        "Tanı kliniktir; seçilmiş testler destekler, tedavi semptomlara göre risk-yarar dengesiyle verilir."
+      ],
+      "exam": [
+        "DaTSCAN destekleyici olabilir ancak DLB tanısını tek başına koymaz; kolinerjik ve dopaminerjik tedavinin hedef/riski farklıdır."
+      ]
     },
     {
       "n": 45,
       "title": "VASKÜLER DEMANS",
       "slideText": "VASKÜLER DEMANS\n. \n•\nİnme Sonrası (Post-Stroke) Demans: Büyük bir beyin damarının tıkanması veya kanaması (felç) sonucu, \nolayın hemen ardından veya birkaç ay içinde bilişsel kayıpların aniden tetiklenmesidir. \n•\nÇoklu Enfarktüslü (Multi-İnfarkt) Demans: Beynin farklı bölgelerinde fark edilmeyen, \"sessiz felç\" denilen \nçok sayıda küçük damar tıkanıklığının (infarkt) zamanla birikerek beyin hacmini ve işlevini \nkaybettirmesidir. \n•\nSubkortikal Küçük Damar Hastalığı (Binswanger): Beynin derinliklerindeki kılcal damarların daralarak \nbeyaz cevher adı verilen bağlantı liflerine kronik olarak az kan götürmesidir. Yavaş ama sürekli bir \ngerileme yaratır. \n•\nEn Belirgin Belirtileri \n•\nHasarın beynin hangi bölgesinde olduğuna göre belirtiler kişiden kişiye değişir, ancak genel hatlarıyla \nşunlar ön plandadır: \n•\nPlanlama ve Karar Verme Güçlüğü: Hafıza kaybından ziyade, organize olamamak, bir işi sıralı adımlarla \nyürütememek ve mantık yürütme becerisinde zayıflama ilk belirtilerdir. \n•\nDüşünme Hızında Yavaşlama: Soruları geç anlama, dikkatini toplamakta veya sürdürmekte ciddi zorluk \nyaşama. \n•\nYürüyüş ve Denge Bozuklukları: Erken evrelerde bile görülebilen, adımların küçülmesi, sık düşmeler veya \nyavaş yürüme gibi fiziksel motor sorunlar. \n•\nDuygusal ve Davranışsal Dalgalanmalar: Beyin damar hasarlarına bağlı olarak aniden ağlama veya \ngülme (psödobulber etki), depresyon, aşırı isteksizlik (apati) ve sinirlilik hali.",
-      "teaching": "📌 Slaytta: .; İnme Sonrası (Post-Stroke) Demans: Büyük bir beyin damarının tıkanması veya kanaması (felç) sonucu; olayın hemen ardından veya birkaç ay içinde bilişsel kayıpların aniden tetiklenmesidir. Klinik yorum: Vasküler demans inme sonrası, çoklu enfarkt veya küçük damar hastalığıyla gelişebilir; yürütücü yavaşlama, basamaklı kötüleşme ve nörolojik bulgular tabloya eşlik eder. 📚 Textbook: MR'deki infarkt ve beyaz cevher yükü klinik öyküyle ilişkilendirilmelidir; inme risklerinin kontrolü yeni damar hasarını önler, mevcut kaybı mutlaka geri döndürmez. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Vasküler ve Alzheimer patolojisi sık birlikte bulunur; basamaklı seyir tüm vasküler olgularda görülmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: .; İnme Sonrası (Post-Stroke) Demans: Büyük bir beyin damarının tıkanması veya kanaması (felç) sonucu; olayın hemen ardından veya birkaç ay içinde bilişsel kayıpların aniden tetiklenmesidir. Klinik açıklama: Vasküler demans inme sonrası, çoklu enfarkt veya küçük damar hastalığıyla gelişebilir; yürütücü yavaşlama, basamaklı kötüleşme ve nörolojik bulgular tabloya eşlik eder. Arka plan bilgisi: MR'deki infarkt ve beyaz cevher yükü klinik öyküyle ilişkilendirilmelidir; inme risklerinin kontrolü yeni damar hasarını önler, mevcut kaybı mutlaka geri döndürmez. Güncel fark: Vasküler ve Alzheimer patolojisi sık birlikte bulunur; basamaklı seyir tüm vasküler olgularda görülmez. Klinik bağlantı: Damar risklerini kontrol etmek yeni serebrovasküler olay riskini azaltmayı hedefler; mevcut bilişsel kaybı her zaman geri döndürmez.",
+      "keep": [
+        "Vasküler demans inme sonrası, çoklu enfarkt veya küçük damar hastalığıyla gelişebilir; yürütücü yavaşlama, basamaklı kötüleşme ve nörolojik bulgular tabloya eşlik eder."
+      ],
+      "exam": [
+        "Vasküler ve Alzheimer patolojisi sık birlikte bulunur; basamaklı seyir tüm vasküler olgularda görülmez."
+      ]
     },
     {
       "n": 46,
       "title": "CREUTZFELDT-JAKOB HASTALIĞI (CJD",
       "slideText": "CREUTZFELDT-JAKOB HASTALIĞI (CJD\n•\n CJD, beyindeki normal proteinlerin katlanma yapısının bozularak \"prion\" adı verilen \nanormal proteinlere dönüşmesiyle tetiklenen, çok nadir ve son derece hızlı ilerleyen \nölümcül bir beyin hastalığıdır. \n•\nBu demans türünün en sarsıcı özelliği, Alzheimer gibi yıllar içinde değil, haftalar veya \naylar içinde hastayı tamamen yatağa bağımlı hale getirecek kadar agresif \nseyretmesidir.  \n•\nHastaların yaklaşık %70 ila %90'ı semptomlar başladıktan sonraki 1 yıl içinde hayatını \nkaybeder.  \n•\nCreutzfeldt-Jakob (Jacobs) Hastalığının Çeşitleri \n•\nSporadik CJD (%85): En sık görülen formdur. Nedeni bilinmeyen bir şekilde, vücuttaki \nnormal proteinlerin aniden mutasyona uğramasıyla kendiliğinden başlar. Genellikle \n50-70 yaş arası yetişkinlerde görülür. \n•\nVaryant CJD (vCJD): Halk arasında \"Deli Dana Hastalığı\" olarak bilinir. Prion proteini \ntaşıyan enfekte sığır etlerinin tüketilmesiyle insanlara bulaşır. Diğer türlere göre daha \ngenç yaşlarda ortaya çıkabilir. \n•\nGenetik / Ailesel CJD (%10-15): Prion proteinini kodlayan genlerdeki kalıtımsal \nmutasyonlar nedeniyle aile geçişli olarak görülür",
-      "teaching": "📌 Slaytta: CJD, beyindeki normal proteinlerin katlanma yapısının bozularak \"prion\" adı verilen; anormal proteinlere dönüşmesiyle tetiklenen, çok nadir ve son derece hızlı ilerleyen; ölümcül bir beyin hastalığıdır. (slayttaki sayısal değerler: %70, %90, 1 yıl). Klinik yorum: CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır. 📚 Textbook: Hızlı ilerleyen demansta DWI/ADC MR, EEG ve BOS incelemesi birlikte kullanılır; prion hastalığında enfeksiyon kontrolü ve aile/genetik danışmanlık uygun koşullarda yürütülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: 14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: CJD, beyindeki normal proteinlerin katlanma yapısının bozularak \"prion\" adı verilen; anormal proteinlere dönüşmesiyle tetiklenen, çok nadir ve son derece hızlı ilerleyen; ölümcül bir beyin hastalığıdır. (slayttaki sayısal değerler: %70, %90, 1 yıl). Klinik açıklama: CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır. Arka plan bilgisi: Hızlı ilerleyen demansta DWI/ADC MR, EEG ve BOS incelemesi birlikte kullanılır; prion hastalığında enfeksiyon kontrolü ve aile/genetik danışmanlık uygun koşullarda yürütülür. Güncel fark: 14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır.",
+      "keep": [
+        "CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır."
+      ],
+      "exam": [
+        "14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır."
+      ]
     },
     {
       "n": 47,
       "title": "CREUTZFELDT-JAKOB HASTALIĞI (CJD",
       "slideText": "CREUTZFELDT-JAKOB HASTALIĞI (CJD\n.  \nİyatrojenik CJD: Kadavra kaynaklı büyüme hormonları, kornea nakli veya tam sterilize \nedilmemiş kontamine cerrahi aletlerle yapılan beyin ameliyatları sonucu tıbbi işlemlerle \nbulaşan türüdür. \n•\nBelirtileri \n•\nHastalık ilk haftalarda genellikle depresyon, anksiyete, kişilik değişimi veya uyku \nbozukluğu gibi psikiyatrik şikayetlerle başlar ve hızla nörolojik yıkıma dönüşür.  \n•\nHızlı İlerleyen Demans: Hafıza, mantık ve düşünme becerileri günler içinde hızla \nçöker. Hasta çok kısa sürede çevresini tanıyamaz hale gelir. \n•\nMiyoklonus (Ani Kas Sarsıntıları): Hastalığın en tipik belirtilerindendir. Özellikle ani bir \nses, ışık veya dokunmayla tetiklenen, vücutta irkilme benzeri istemsiz kas seğirmeleri \nve sarsıntıları yaşanır. \n•\nDenge ve Koordinasyon Kaybı (Ataksi): Beyinciğin hasar görmesiyle yürüme \nbozukluğu, peltek konuşma ve elleri koordine edememe gibi ciddi fiziksel kayıplar \ngelişir. \n•\nGörme Bozuklukları: Beynin görme merkezinin etkilenmesi sonucu bulanık görme, çift \ngörme, halüsinasyonlar ve ilerleyen evrelerde körlük ortaya çıkar.",
-      "teaching": "📌 Slaytta: .; İyatrojenik CJD: Kadavra kaynaklı büyüme hormonları, kornea nakli veya tam sterilize; edilmemiş kontamine cerrahi aletlerle yapılan beyin ameliyatları sonucu tıbbi işlemlerle; bulaşan türüdür.; Belirtileri. Klinik yorum: CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır. 📚 Textbook: Hızlı ilerleyen demansta DWI/ADC MR, EEG ve BOS incelemesi birlikte kullanılır; prion hastalığında enfeksiyon kontrolü ve aile/genetik danışmanlık uygun koşullarda yürütülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: 14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: .; İyatrojenik CJD: Kadavra kaynaklı büyüme hormonları, kornea nakli veya tam sterilize; edilmemiş kontamine cerrahi aletlerle yapılan beyin ameliyatları sonucu tıbbi işlemlerle; bulaşan türüdür.; Belirtileri. Klinik açıklama: CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır. Arka plan bilgisi: Hızlı ilerleyen demansta DWI/ADC MR, EEG ve BOS incelemesi birlikte kullanılır; prion hastalığında enfeksiyon kontrolü ve aile/genetik danışmanlık uygun koşullarda yürütülür. Güncel fark: 14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır. Klinik bağlantı: Difüzyon MRI, klinik ve BOS incelemeleriyle birlikte değerlendirilir; hızlı seyir tek başına prion hastalığını kanıtlamaz.",
+      "keep": [
+        "CJD prion kaynaklı, haftalar-aylar içinde hızla ilerleyen demans ve miyoklonus/ataksi yapabilen hastalıktır; sporadik, genetik, varyant ve iyatrojenik biçimler sıralanır."
+      ],
+      "exam": [
+        "14-3-3 BOS belirteci özgül değildir; RT-QuIC prion tohumlanmasını saptayarak daha özgül destek sunar. Varyant CJD bulaş yolu ve epidemiyolojisi sporadik formdan farklıdır."
+      ]
     },
     {
       "n": 48,
       "title": "CREUTZFELDT-JAKOB HASTALIĞI (CJD)",
       "slideText": "CREUTZFELDT-JAKOB HASTALIĞI (CJD) \nTANI\n• Beyin MR'ı (özellikle difüzyon ağırlıklı MR) beyindeki hasar \nörüntülerini %90 oranında gösterir. \n• Ayrıca EEG :Periyodik keskin dalga aktivitesi.  \n• Kesin tanıya en çok yaklaştıran yöntemlerden biri ise  BOS \n(Beyin Omurilik Sıvısı) 14-3-3 protein analizi . \n• Tedavi: Ne yazık ki günümüzde bu prion yıkımını durdurabilecek \nveya tamamen iyileştirebilecek kesin bir tedavi yöntemi \nbulunmamaktadır. \n• Uygulanan tedaviler tamamen \"semptomatiktir\"; yani hastanın \nağrılarını azaltmak, kas kasılmalarını hafifletmek ve bu zorlu \nsüreci olabildiğince konforlu ve huzurlu geçirmesini sağlamak \n(palyatif bakım) hedeflenir.",
-      "teaching": "📌 Slaytta: TANI; Beyin MR'ı (özellikle difüzyon ağırlıklı MR) beyindeki hasar; örüntülerini %90 oranında gösterir.; Ayrıca EEG :Periyodik keskin dalga aktivitesi.; Kesin tanıya en çok yaklaştıran yöntemlerden biri ise BOS (slayttaki sayısal değerler: 14-3). Klinik yorum: CJD tanısında difüzyon MR ve EEG bulguları, BOS 14-3-3 analizi; tedavide destek ve palyatif bakım vurgulanır. 📚 Textbook: DWI/ADC kortikal şeritlenme veya kaudat/putamen sinyali gösterebilir; EEG'de periyodik kompleksler her zaman bulunmaz. RT-QuIC güncel BOS testleri arasında özellikle değerlidir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: 14-3-3 nöronal hasar belirtecidir, CJD'ye özgü değildir; tek başına kesin tanı sayılmamalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: TANI; Beyin MR'ı (özellikle difüzyon ağırlıklı MR) beyindeki hasar; örüntülerini %90 oranında gösterir.; Ayrıca EEG :Periyodik keskin dalga aktivitesi.; Kesin tanıya en çok yaklaştıran yöntemlerden biri ise BOS (slayttaki sayısal değerler: 14-3). Klinik açıklama: CJD tanısında difüzyon MR ve EEG bulguları, BOS 14-3-3 analizi; tedavide destek ve palyatif bakım vurgulanır. Arka plan bilgisi: DWI/ADC kortikal şeritlenme veya kaudat/putamen sinyali gösterebilir; EEG'de periyodik kompleksler her zaman bulunmaz. RT-QuIC güncel BOS testleri arasında özellikle değerlidir. Güncel fark: 14-3-3 nöronal hasar belirtecidir, CJD'ye özgü değildir; tek başına kesin tanı sayılmamalıdır. Klinik bağlantı: Haftalar-aylar içinde hızla ilerleyen demans, miyoklonus/ataksi ve nörolojik kötüleşme varsa CJD yanında otoimmün, enfeksiyöz, toksik-metabolik ve vasküler aciller dışlanmalıdır.",
+      "keep": [
+        "CJD tanısında difüzyon MR ve EEG bulguları, BOS 14-3-3 analizi; tedavide destek ve palyatif bakım vurgulanır."
+      ],
+      "exam": [
+        "14-3-3 nöronal hasar belirtecidir, CJD'ye özgü değildir; tek başına kesin tanı sayılmamalıdır."
+      ]
     },
     {
       "n": 49,
-      "title": "Alzheimer ve kontrol beyni karşılaştırması",
+      "title": "Demans hastalıklarının sınıflandırılması",
       "slideText": "",
-      "teaching": "📌 Slaytta: Koronal MR çiftinde kontrol ve Alzheimer görüntüleri, turuncu dairelerle işaretlenmiş medial temporal/hipokampal hacmi karşılaştırır.. Klinik yorum: Koronal MR karşılaştırmasında kontrol beynine göre Alzheimer örneğinde medial temporal/hipokampal hacim kaybı ve çevre BOS boşluklarında genişleme işaretlenmiştir. 📚 Textbook: Hipokampal atrofi yakın bellek devrelerindeki nöron kaybıyla uyumlu olabilir; yaş ve diğer hastalıklar da atrofi yapabildiğinden klinik ve bilişsel değerlendirmeyle birlikte yorumlanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Görüntü Alzheimer için destekleyicidir, patognomonik değildir; yapısal MR amiloid/tau biyolojisini doğrudan göstermez.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Klinik açıklama: Bu sınıflama unutkanlığı hemen Alzheimer diye etiketlememek için bir ayırıcı tanı haritası sunar. Öyküde başlangıç yaşı ve hız; muayenede fokal bulgu, parkinsonizm ve yürüyüş; laboratuvar/görüntülemede düzeltilebilir nedenler aranır. Arka plan bilgisi: Demans nedenleri eşzamanlı bulunabilir; tabloda bir tanının yer alması o hastada mutlaka bulunduğu anlamına gelmez. Güncel fark: Liste slaytın eğitim amaçlı sınıflamasıdır, kapsamlı klinik kılavuz veya tüm olası nedenlerin eksiksiz dökümü değildir. Klinik bağlantı: Demans etiyolojisi tek nedenli olmak zorunda değildir; Alzheimer, damar yükü, ilaç etkisi, uyku ve duyu kaybı aynı kişide bilişi birlikte etkileyebilir.",
+      "keep": [
+        "Tablodaki sekonder nedenler tedavi edilebilir olabileceğinden, Alzheimer tanısından önce uygun ayırıcı incelemeyi yap."
+      ],
+      "exam": [
+        "Liste slaytın eğitim amaçlı sınıflamasıdır, kapsamlı klinik kılavuz veya tüm olası nedenlerin eksiksiz dökümü değildir."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak tablo primer dejeneratif demansları ve sekonder nedenleri iki sütunda sınıflandırır; Alzheimer, Lewy cisimcikli ve frontotemporal tablolarla vasküler, metabolik, enfeksiyöz ve diğer nedenler birlikte listelenmiştir."
+      }
     },
     {
       "n": 50,
-      "title": "Demans nörogörüntüleme örnekleri",
+      "title": "Alzheimer ve kontrol beyni karşılaştırması",
       "slideText": "",
-      "teaching": "📌 Slaytta: Görsel örnekler demans değerlendirmesinde yapısal MR ile fonksiyonel/nükleer tıp görüntülerinin farklı bilgi sağladığını gösterir.. Klinik yorum: Görsel set, farklı demanslarda yapısal görüntüleme ve fonksiyonel görüntüleme örneklerini karşılaştırır. 📚 Textbook: MR atrofi ve damar lezyonlarını, FDG-PET bölgesel glukoz kullanımını, amiloid/tau PET ise belirli protein patolojilerini değerlendirir; her yöntemin yanıtladığı klinik soru farklıdır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Metabolik ya da PET örüntüleri tek başına alt tip tanısı koydurmaz; yorum uzmanlık ve klinik ön test olasılığı gerektirir.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Klinik açıklama: Hipokampus ve ilişkili medial temporal ağ yeni epizodik belleğin kodlanmasında önemlidir; hacim kaybı unutkanlık örüntüsüyle biyolojik bağ kurar. Arka plan bilgisi: Atrofi yaş, damar hasarı ve başka nörodejeneratif süreçlerde de görülebildiğinden görüntüyü öykü, nöropsikolojik profil ve işlev kaybıyla birlikte yorumlayın. Bu kesit hastalığın şiddetini tek başına ölçmez ve Alzheimer tanısını tek başına doğrulamaz. Güncel fark: MRI yapısal ayırıcı değerlendirmeye yardım eder; amiloid/tau biyobelirteçleri farklı bir biyolojik soruya yanıt verir. Klinik bağlantı: Tipik Alzheimer'da yeni bilgiyi kaydetme ve yakın epizodik bellek erken etkilenir; dil, yönelim ve yürütücü işlev kaybı ilerleyen kortikal yayılımla belirginleşebilir.",
+      "keep": [
+        "Medial temporal/hipokampal atrofi Alzheimer'ı destekleyebilir ama tek başına tanı koydurmaz."
+      ],
+      "exam": [
+        "MRI yapısal ayırıcı değerlendirmeye yardım eder; amiloid/tau biyobelirteçleri farklı bir biyolojik soruya yanıt verir."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynakta kontrol ve Alzheimer etiketli koronal MRI görüntüleri yan yana verilmiş; turuncu daireler medial temporal/hipokampal alanı karşılaştırmayı amaçlar."
+      }
     },
     {
       "n": 51,
-      "title": "Normal basınçlı hidrosefali görüntüsü",
+      "title": "Demans nörogörüntüleme örnekleri",
       "slideText": "",
-      "teaching": "📌 Slaytta: Koronal MR'de genişlemiş lateral ventriküller normal basınçlı hidrosefali örneği olarak gösterilmiştir.. Klinik yorum: Koronal görüntü, normal basınçlı hidrosefalide geniş ventrikülleri ve belirgin sulkus/ventrikül oranı değişimini gösterir. 📚 Textbook: Ventrikülomegaliyi atrofiye bağlı ex-vacuo genişlemeden ayırmak gerekir; sulkus dağılımı, kallozal açı, yürüyüş ve BOS boşaltma yanıtı beraber değerlendirilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Ventrikül genişlemesi tek başına NPH değildir; radyolojik ölçüm ve klinik bağlam birlikte kullanılmalıdır.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Slayt bilgisi: Kaynak slaytta yapısal koronal MR ve farklı kontrast/işaretleme kullanan ikinci beyin görüntüsü yan yana sunulmuştur; bunlar demans incelemesindeki modalite örnekleridir. Klinik açıklama: MRI atrofi dağılımı, damar lezyonu, kitle veya hidrosefali gibi anatomik nedenleri değerlendirir; seçilmiş ileri görüntülemeler metabolizma ya da belirli biyolojik hedefler hakkında ek bilgi sağlayabilir. Arka plan bilgisi: Test seçimi başlangıç yaşı, seyir, muayene ve belirsiz klinik soruya göre yapılır; tarama olarak her hastaya tüm modaliteler gerekmez. Güncel fark: Tek bir renkli görüntü veya görüntüleme işareti demans alt tipini tek başına kesinleştirmez; klinik uyum aranır. Klinik bağlantı: MRI yapısal lezyon, damar yükü ve atrofi dağılımını değerlendirir; Alzheimer biyobelirteci veya ileri görüntüleme her unutkanlıkta ilk basamak değildir.",
+      "keep": [
+        "Görüntüleme yöntemini klinik soruya göre seç; MRI yapısal nedenleri değerlendirir, ileri modalite herkese gerekmez."
+      ],
+      "exam": [
+        "Tek bir renkli görüntü veya görüntüleme işareti demans alt tipini tek başına kesinleştirmez; klinik uyum aranır."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak slaytta yapısal koronal MR ve farklı kontrast/işaretleme kullanan ikinci beyin görüntüsü yan yana sunulmuştur; görüntüler demans incelemesindeki modalite örnekleridir, belirli bir tanıyı tek başına kanıtlamaz."
+      }
     },
     {
       "n": 52,
-      "title": "Demansların erken bilişsel profil tablosu",
+      "title": "Normal basınçlı hidrosefali görüntüsü",
       "slideText": "",
-      "teaching": "📌 Slaytta: Tablo dört demans alt tipinin bellek, yürütücü işlev, dil, görsel-uzamsal algı ve dikkat profillerini renk kodlarıyla karşılaştırır.. Klinik yorum: Karşılaştırma tablosu Alzheimer, vasküler, FTD ve Lewy demansında yakın bellek, yürütücü işlev, dil, görsel-uzamsal alan ve dikkat profillerini yan yana koyar. 📚 Textbook: Alzheimer'da yakın bellek, vasküler demansta yürütücü hız, FTD'de erken davranış/dil, DLB'de dikkat ve görsel-uzamsal işlev öne çıkabilir; profil olasılık oluşturur, kesin tanı değildir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tablodaki 'ağır/korunmuş' kategorileri öğretici şemadır; bireysel test bulguları ve karma patoloji bu sınırları bulanıklaştırır.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Slayt bilgisi: Kaynak koronal MR görüntüsünde geniş ventriküller normal basınçlı hidrosefali başlığı altında gösterilmiştir. Klinik açıklama: Ventrikül genişlemesi yürüme başlatma ve dönüşlerde güçlük, bilişsel yavaşlama ve üriner sıkışma/kaçırma üçlüsüyle birlikte araştırılır; çoğu hastada yürüyüş önce belirginleşir. Arka plan bilgisi: Kortikal atrofiye bağlı ex-vacuo ventrikül genişlemesi NPH'yi taklit edebilir; sulkus dağılımı, kallozal açı ve klinik örüntü radyolojik değerlendirmeye katılır. Gereken seçilmiş hastada BOS boşaltma testi şant yanıtı olasılığını değerlendirmeye yardımcı olabilir. Güncel fark: Tek görüntü veya normal BOS açılış basıncı tek başına klinik tanıyı koymaz/dışlamaz. Klinik bağlantı: NPH'de yürüme çoğunlukla erken ve baskındır; geniş tabanlı, kısa adımlı veya başlatması güç yürüyüşü ve dönüşleri biliş/üriner bulgularla birlikte değerlendirin.",
+      "keep": [
+        "Ventrikül genişlemesini yürüme, biliş ve üriner belirtilerle eşleştir; ex-vacuo genişlemeyi ayır."
+      ],
+      "exam": [
+        "Tek görüntü veya normal BOS açılış basıncı tek başına klinik tanıyı koymaz/dışlamaz."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak koronal MR görüntüsünde geniş ventriküller normal basınçlı hidrosefali başlığı altında gösterilmiştir; ventrikül genişliği klinik üçlü ve diğer görüntüleme özellikleriyle birlikte yorumlanmalıdır."
+      }
     },
     {
       "n": 53,
-      "title": "Demans sınıflandırma tablosu",
+      "title": "Demansların erken bilişsel profilleri",
       "slideText": "",
-      "teaching": "📌 Slaytta: Tablo primer dejeneratif demansları ve sekonder nedenleri iki sütunda sınıflandırır; klinik ayırıcı tanı için geniş neden yelpazesini hatırlatır.. Klinik yorum: Sınıflandırma tablosu primer dejeneratif, sekonder ve diğer demans nedenlerini; toksik-metabolik, enfeksiyöz, vasküler, otoimmün ve prion hastalıklarıyla birlikte listeler. 📚 Textbook: Tablo geniş ayırıcı tanıyı hatırlatır; öykü, başlangıç hızı, muayene, ilaçlar, laboratuvar ve görüntüleme olası grupları daraltır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Listedeki her neden her hastaya aynı test panelini gerektirmez; tetkik olasılığa ve tedavi edilebilirliğe göre seçilir.",
-      "keep": true,
-      "exam": "Görseldeki yapıyı/örüntüyü PDF üzerinde görerek tanımla; görsel yazıları otomatik çıkarılmadı."
+      "teaching": "Slayt bilgisi: Kaynak tablo Alzheimer, vasküler, frontotemporal ve Lewy cisimcikli demansta erken bellek, yürütücü işlev, dil, görsel-uzamsal alan ve dikkatin göreli etkilenmesini renklerle özetler. Klinik açıklama: Alzheimer'da yakın bellek, FTD'de erken davranış/dil, vasküler tabloda yürütücü hız ve Lewy cisimcikli demansta dikkat dalgalanması sık örüntülerdir; bunlar mutlak kurallar değildir. Arka plan bilgisi: Hastalıklar karma olabilir ve bireysel profil değişir; test sonucu işlev öyküsü ve nörolojik muayeneyle eşleştirilmelidir. Güncel fark: Renkli şema göreli bir öğretim özetidir, tanı ölçütü veya olasılık puanı değildir. Klinik bağlantı: Yürüme, idrar, otonom ve uyku belirtileri yalnızca eşlikçi değildir; NPH, DLB, vasküler ve ilaç ilişkili nedenler için yönlendirici olabilir. Sınavda ayırıcı nokta: Bilişsel, davranışsal ve işlevsel alanları ayrı kaydedin: aynı tarama puanına sahip iki hastanın günlük güvenlik ve bakım gereksinimi farklı olabilir.",
+      "keep": [
+        "Bilişsel profiller göreli örüntülerdir; tanı öykü, işlev, muayene ve test uyumuyla konur."
+      ],
+      "exam": [
+        "Renkli şema göreli bir öğretim özetidir, tanı ölçütü veya olasılık puanı değildir."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak karşılaştırma tablosu Alzheimer, vasküler, frontotemporal ve Lewy cisimcikli demansta erken bellek, yürütücü işlev, dil, görsel-uzamsal alan ve dikkatin göreli etkilenmesini renklerle özetler."
+      }
     },
     {
       "n": 54,
       "title": "• TEŞEKKÜRLER",
       "slideText": "• TEŞEKKÜRLER",
-      "teaching": "📌 Slaytta: Başlık: • TEŞEKKÜRLER. Klinik yorum: Kapanış slaydı demans ve Alzheimer dersini sonlandırır. 📚 Textbook: Klinik yaklaşım önce sendromu doğrulamak, işlev kaybını belgelemek, düzeltilebilir nedenleri aramak, alt tipi ve biyolojik kanıtı uygun biçimde belirlemek, hasta-aile hedeflerine göre bakım planlamaktır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Alzheimer tedavisinde semptomatik ilaçların yanı sıra uygun erken evre hastalarda hastalık biyolojisini hedefleyen tedaviler değerlendirilebilir; erişim/ruhsat, risk ve hasta seçimi ülkeye göre değişir.",
+      "teaching": "Slayt bilgisi: Başlık: • TEŞEKKÜRLER. Klinik açıklama: Kapanış slaydı demans ve Alzheimer dersini sonlandırır. Arka plan bilgisi: Klinik yaklaşım önce sendromu doğrulamak, işlev kaybını belgelemek, düzeltilebilir nedenleri aramak, alt tipi ve biyolojik kanıtı uygun biçimde belirlemek, hasta-aile hedeflerine göre bakım planlamaktır. Güncel fark: Alzheimer tedavisinde semptomatik ilaçların yanı sıra uygun erken evre hastalarda hastalık biyolojisini hedefleyen tedaviler değerlendirilebilir; erişim/ruhsat, risk ve hasta seçimi ülkeye göre değişir.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     }
   ],
   "diseaseSummaries": [
@@ -540,6 +802,156 @@
         "komplikasyon": "Hızlı bağımlılık, düşme, disfaji/aspirasyon, akinetik mutizm, bakım gereksinimi ve ölüm. Hastalık çoğu kez kısa sürede ilerler.",
         "sinav": "Haftalar-aylarda hızlı demans + miyoklonus + ataksi CJD’yi düşündürür. DWI MRI ve BOS RT-QuIC önemlidir; 14-3-3 tek başına kesin/özgül değildir. Tedavi destekleyicidir."
       }
+    }
+  ],
+  "overview": "Önce demansın bir hastalık adı değil, bilişsel gerilemenin bağımsız günlük yaşamı bozduğu bir sendrom olduğunu netleştirin; MCI’da bağımsızlığın korunduğunu unutmayın. Sonra Alzheimer’daki amiloid/tau biyolojisini ve tipik bellek ağı etkilenmesini, öykü–yakın bilgisi–bilişsel test–işlev–görüntüleme basamaklarıyla ilişkilendirin. Son bölümde tedavi edilebilir taklitçileri ve Alzheimer dışı demansları başlangıç yaşı, bilişsel profil, seyir, nörolojik bulgu ve görüntüleme örüntüsüne göre ayırın. Slayttaki eski oranları kesin bireysel öngörü saymayın; güncel biyobelirteç ve anti-amiloid tedavi kullanımını seçilmiş hastayla sınırlı değerlendirin.",
+  "studyPlan": [
+    [
+      "1–7",
+      "Demans sendromu, Alzheimer ile ayrımı, diğer demans tipleri ve geri döndürülebilir nedenler."
+    ],
+    [
+      "8–12",
+      "Alzheimer epidemiyolojisi, ailesel olgular ve amiloid/tau patofizyolojisi."
+    ],
+    [
+      "13–21",
+      "Bilişsel, davranışsal, işlevsel, motor, otonom ve uyku belirtileri."
+    ],
+    [
+      "22–25",
+      "Klinik tanı, nöropsikolojik değerlendirme, test formları ve görüntüleme."
+    ],
+    [
+      "26–34",
+      "Evreler, tedavi/prognoz, MCI ve geri dönüşsüz–geri döndürülebilir nedenler."
+    ],
+    [
+      "35–37",
+      "Normal basınçlı hidrosefali: klinik üçlü, görüntüleme ve değerlendirme."
+    ],
+    [
+      "38–44",
+      "Frontotemporal ve Lewy cisimcikli demans fenotipleri."
+    ],
+    [
+      "45–48",
+      "Vasküler demans ve Creutzfeldt–Jakob hastalığı."
+    ],
+    [
+      "49–53",
+      "Görseller ve tablolarla görüntüleme, bilişsel profil ve sınıflandırma."
+    ],
+    [
+      "54",
+      "Konu kapanışı."
+    ]
+  ],
+  "checkpointQuizzes": [
+    {
+      "afterPage": 7,
+      "questions": [
+        "Demans tanısını salt unutkanlık yakınmasından ayıran işlev ölçütü nedir?",
+        "MCI ile demans arasındaki temel günlük yaşam farkı nedir?",
+        "Ani başlayan dikkat dalgalanması kronik demans yerine önce hangi sendromu düşündürür?",
+        "Vasküler, DLB ve FTD için slaytta öne çıkan birer klinik ayırt edici özellik söyleyin."
+      ],
+      "answers": [
+        "Bilişsel gerilemenin önceki düzeye göre belirgin olup bağımsız günlük yaşamı bozması.",
+        "MCI’da bilişsel düşüş olsa da temel bağımsızlık korunur; demansta bilişsel kayıp günlük işlevi etkiler.",
+        "Deliryum; akut nedenleri ve ilaç/metabolik tetikleyicileri araştırmak gerekir.",
+        "Vasküler demansta basamaklı/fokal seyir; DLB’de dalgalanma, görsel halüsinasyon ve RBD; FTD’de erken davranış veya dil değişikliği."
+      ]
+    },
+    {
+      "afterPage": 14,
+      "questions": [
+        "Ailesel erken başlangıçlı Alzheimer ile ilişkilendirilen üç gen hangileridir?",
+        "Down sendromunda Alzheimer riskini yükselten gen doz değişikliği nedir?",
+        "Alzheimer biyolojisinde amiloid-beta ve tau birikimleri nerede/ nasıl tanımlanır?",
+        "Tipik Alzheimer'da erken bellek yakınması hangi ağ etkilenmesiyle ilişkilidir?"
+      ],
+      "answers": [
+        "APP, PSEN1 ve PSEN2.",
+        "Kromozom 21 trizomisi nedeniyle APP gen kopya dozunun artması.",
+        "Aβ hücre dışı plaklarda; hiperfosforile tau hücre içi nörofibriler yumaklarda birikir.",
+        "Medial temporal lob/hipokampal ağların yeni epizodik bellek kaydı ve geri çağırmadaki rolüyle."
+      ]
+    },
+    {
+      "afterPage": 22,
+      "questions": [
+        "Demans değerlendirmesinde hasta yakını öyküsü hangi açığı kapatır?",
+        "MMSE/MoCA puanını yorumlarken hangi hasta özellikleri göz önünde bulundurulur?",
+        "Araçsal günlük yaşam etkinliklerine üç örnek verin.",
+        "REM uykusu davranış bozukluğu hangi demans spektrumunu özellikle düşündürür?"
+      ],
+      "answers": [
+        "Bellek, davranış ve bağımsızlığın önceki düzeye göre ne zaman/nasıl değiştiğini ve hastanın fark etmediği günlük örnekleri ortaya koyar.",
+        "Eğitim, dil, kültür, işitme/görme, motor kısıtlılık ve test koşulları; tek puan tanı yerine geçmez.",
+        "Alışveriş, mali iş/fatura, ilaç yönetimi, yolculuk veya günlük aygıt kullanımı.",
+        "Lewy cisimcikli hastalık spektrumunu; klinik öykü gerekirse polisomnografiyle doğrulanır."
+      ]
+    },
+    {
+      "afterPage": 32,
+      "questions": [
+        "Alzheimer'da erken evreyle uyumlu bellek güçlüğü nedir?",
+        "Asetilkolinesteraz inhibitörleri hangi mekanizmayla semptomatik yarar sağlar?",
+        "Memantin hangi reseptörü modüle eder ve ne için kullanılır?",
+        "Alzheimer için anti-amiloid antikorlar tüm hastalara rutin başlanır mı?"
+      ],
+      "answers": [
+        "Yeni bilgiyi öğrenme/kodlama ve yakın dönem epizodik bellekte güçlük; bağımsızlık erken dönemde görece korunabilir.",
+        "Sinaptik asetilkolin yıkımını azaltıp kolinerjik iletimi artırır; hastalığın ilerleyişini durdurmaz.",
+        "NMDA glutamat reseptörünü; çoğunlukla orta-ileri evrede semptomatik tedavi seçeneği olarak.",
+        "Hayır. Biyobelirteçle doğrulanmış erken hastalıkta seçilmiş uygun hastalarda; yarar-risk, ARIA, seri MR izlemi ve yerel onay dikkate alınır."
+      ]
+    },
+    {
+      "afterPage": 40,
+      "questions": [
+        "Normal basınçlı hidrosefalide klasik klinik üçlü hangi üç alandır?",
+        "FTD'de erken davranış veya dil değişikliği Alzheimer'dan hangi yönüyle ayrılabilir?",
+        "DLB için bilişsel dalgalanma yanında hangi temel çekirdek özellikler aranır?",
+        "Ventrikül genişlemesi görüldüğünde tek başına NPH tanısı konur mu?"
+      ],
+      "answers": [
+        "Yürüme bozukluğu, bilişsel gerileme ve üriner yakınma/inkontinans.",
+        "Bellek dışı davranış-yürütücü işlev veya dil bozukluğu erken ve baskın olabilir; klinik örüntü ve seyir önemlidir.",
+        "Tekrarlayan iyi biçimlenmiş görsel halüsinasyon, spontan parkinsonizm ve REM uykusu davranış bozukluğu gibi özellikler.",
+        "Hayır; klinik tablo, ventrikül/sulkus örüntüsü ve gerektiğinde BOS boşaltma yanıtı gibi değerlendirmeler birlikte ele alınır."
+      ]
+    },
+    {
+      "afterPage": 48,
+      "questions": [
+        "Vasküler demansın klinik seyri ve nörolojik bulgularında hangi örüntü ipucudur?",
+        "Hızla ilerleyen bilişsel ve motor kötüleşmede CJD açısından hangi görüntüleme yöntemi öne çıkar?",
+        "CJD'de hastalığa yol açan anormal etken protein nasıl adlandırılır?",
+        "Hızlı demans tablosunu doğrudan Alzheimer kabul etmek neden sakıncalıdır?"
+      ],
+      "answers": [
+        "İnme/iskemik lezyonlarla zamansal ilişkili basamaklı kayıp, fokal bulgular veya yürütücü yavaşlama.",
+        "Difüzyon ağırlıklı beyin MRI; klinik bağlam ve diğer tetkiklerle birlikte yorumlanır.",
+        "Prion proteini.",
+        "CJD, enfeksiyöz/otoimmün, toksik-metabolik veya vasküler nedenler hızlı tedavi/değerlendirme gerektirebilir."
+      ]
+    },
+    {
+      "afterPage": 53,
+      "questions": [
+        "Alzheimer ile kontrol MRI karşılaştırmasında işaretlenen bölge hangi yapısal ağla ilişkilidir?",
+        "Demans görüntüleme örnekleri MR ve diğer modalitelerin hangi farklı sorulara yanıt verebildiğini gösterir?",
+        "Erken bilişsel profil tablosunda Alzheimer, FTD ve DLB için birer baskın örüntü söyleyin.",
+        "Sınıflandırma tablosundaki sekonder demans nedenleri klinik yaklaşımda neden önemlidir?"
+      ],
+      "answers": [
+        "Medial temporal/hipokampal hacim; atrofi destekleyici olabilir ama tek başına Alzheimer tanısı koydurmaz.",
+        "Yapısal görüntüleme atrofi, damar lezyonu ve kitle gibi anatomik nedenleri; fonksiyonel/ileri görüntüleme seçilmiş olgularda ağ/metabolizma örüntüsünü değerlendirmeye yardım eder.",
+        "Alzheimer: yakın bellek; FTD: erken davranış/dil; DLB: dalgalanan dikkat ve görsel-uzamsal/dikkat etkilenmesi; profiller örtüşebilir.",
+        "Bazıları tedavi edilebilir veya acil müdahale gerektirebilir; ilaç, metabolik, enfeksiyöz ve yapısal nedenler dışlanmalıdır."
+      ]
     }
   ]
 }

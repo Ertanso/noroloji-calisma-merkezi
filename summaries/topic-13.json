@@ -6,369 +6,565 @@
       "n": 1,
       "title": "HAREKET BOZUKLUKLARI",
       "slideText": "HAREKET BOZUKLUKLARI\nDr.Fügen Sönmez Çetinkaya",
-      "teaching": "📌 Slaytta: Dr.Fügen Sönmez Çetinkaya. 📚 Textbook: Hareket bozuklukları kas gücü kaybından çok hareketin başlatılması, seçilmesi, zamanlanması veya bastırılmasındaki sorunları inceler. Kapak slaytında klinik tanı ya da tedavi önerisi aranmaz.",
+      "teaching": "Slayt bilgisi: Dr.Fügen Sönmez Çetinkaya. Arka plan bilgisi: Hareket bozuklukları kas gücü kaybından çok hareketin başlatılması, seçilmesi, zamanlanması veya bastırılmasındaki sorunları inceler. Kapak slaytında klinik tanı ya da tedavi önerisi aranmaz.",
       "keep": false,
-      "exam": "Kapak slaydı; konu ve kapsamı tanı."
+      "exam": []
     },
     {
       "n": 2,
       "title": "NORMAL HAREKET",
       "slideText": "NORMAL HAREKET",
-      "teaching": "📌 Slaytta: Şemada motor korteks hareketi planlar, bazal ganglionlar uygun programı seçer, motor merkezler başlatır; serebellum duyusal geri bildirimle uyarlama yapar.. Klinik yorum: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. 📚 Textbook: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Klinik açıklama: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. Arka plan bilgisi: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın.",
+      "keep": [
+        "Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir."
+      ],
+      "exam": [
+        "Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak slayttaki akış şeması planlamayı motor kortekse, uygun programın seçimini bazal ganglionlara, başlatma ve motor çıktıyı beyin sapı/motor merkezlere bağlar; serebellumun duysal geri bildirimle adaptasyon ve propriyosepsiyona katkısı ayrıca gösterilmiştir."
+      }
     },
     {
       "n": 3,
       "title": "NORMAL HAREKET",
       "slideText": "NORMAL HAREKET",
-      "teaching": "📌 Slaytta: Akış diyagramı korteks, beyin sapı, bazal ganglion ve serebellumun motor sistemi modüle etmesini; spinal devre ve alt motor nöronların kas çıktısına bağlanmasını gösterir.. Klinik yorum: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. 📚 Textbook: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Klinik açıklama: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. Arka plan bilgisi: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın. Klinik bağlantı: Şemayı okurken planlama, seçme, başlatma ve geri bildirim basamaklarını ayırın. Hastanın kas gücü korunmuşken hareketi başlatamaması, motor çıkıştan çok devre seçimi sorununa işaret edebilir.",
+      "keep": [
+        "Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir."
+      ],
+      "exam": [
+        "Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak şema motor korteks, bazal ganglion ve serebellumu beyin sapı/omurilik alt motor nöronları ve iskelet kasına giden yollarla ilişkilendirir; duysal girdinin motor yanıta geri beslemesini gösterir."
+      }
     },
     {
       "n": 4,
       "title": "NORMAL HAREKET",
       "slideText": "NORMAL HAREKET",
-      "teaching": "📌 Slaytta: Beyin çiziminde striatum, globus pallidus, ventral pallidum, substantia nigra, subtalamik nukleus ve kaudat-putamen bağlantılı bazal ganglion bileşenleri olarak işaretlenmiştir.. Klinik yorum: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. 📚 Textbook: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Klinik açıklama: Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir. Arka plan bilgisi: Bu düğümler paralel kortiko-striato-talamo-kortikal döngülerle çalışır: bazal ganglionlar uygun programı kolaylaştırıp rakip programları baskılarken serebellum hata düzeltme ve koordinasyona katkı verir. Güncel fark: Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın. Klinik bağlantı: Klinik karşılığı şudur: bazal ganglion hasarı hareketi seçme/başlatmayı, serebellar ağ hasarı ise zamanlama ve hata düzeltimini daha çok bozar; güç ölçümü bu iki sorunu tek başına ayırt etmez.",
+      "keep": [
+        "Şema, istemli hareketin kortekste planlanıp bazal ganglionlarda seçildiğini, beyin sapı ve spinal devrelerle uygulandığını; serebellumun duyusal geri bildirimle hareketi uyarladığını gösterir."
+      ],
+      "exam": [
+        "Diyagram kavramsaldır; bazal ganglionları hareketi doğrudan başlatan tek merkez gibi yorumlamayın."
+      ],
+      "visual": {
+        "type": "source",
+        "description": "Kaynak anatomik çizimde bazal ganglion yapıları hemisfer içinde konumlandırılmış; striatum (kaudat ve putamen), globus pallidus, ventral pallidum, substantia nigra ve subtalamik çekirdek adlandırılmıştır."
+      }
     },
     {
       "n": 5,
       "title": "BAZAL GANGLİONLARDA",
       "slideText": "BAZAL GANGLİONLARDA \nNÖROTRANSMİTTERLER\n⦿GABAİnhibitör \n⦿Glutamateksitatör \n⦿Dopamin \n• D1 reseptörlerieksitatör \n• D2 reseptörleriinhibitör \n⦿Asetilkolinmodülatör \n• Eksitatör veya inhibitör değildir. \n• Uyarılabilirliği değiştirir.",
-      "teaching": "📌 Slaytta: NÖROTRANSMİTTERLER; GABAİnhibitör; Glutamateksitatör; Dopamin; D1 reseptörlerieksitatör; D2 reseptörleriinhibitör; Asetilkolinmodülatör; Eksitatör veya inhibitör değildir.; Uyarılabilirliği değiştirir. Klinik yorum: Slayt GABA'yı inhibitör, glutamatı eksitatör, dopamini D1 üzerinden kolaylaştırıcı ve D2 üzerinden baskılayıcı, asetilkolini ise modülatör olarak özetler. 📚 Textbook: D1 striatal nöronlar doğrudan yolun, D2 nöronlar dolaylı yolun parçasıdır; dopamin net olarak talamokortikal motor çıktıyı kolaylaştırır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: D1 ve D2 etkileri hücre türüne ve ağ bağlamına bağlıdır; bunları bütün beyinde basitçe eksitatör/inhibitör diye genellemeyin.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: NÖROTRANSMİTTERLER; GABAİnhibitör; Glutamateksitatör; Dopamin; D1 reseptörlerieksitatör; D2 reseptörleriinhibitör; Asetilkolinmodülatör; Eksitatör veya inhibitör değildir.; Uyarılabilirliği değiştirir. Klinik açıklama: Slayt GABA'yı inhibitör, glutamatı eksitatör, dopamini D1 üzerinden kolaylaştırıcı ve D2 üzerinden baskılayıcı, asetilkolini ise modülatör olarak özetler. Arka plan bilgisi: D1 striatal nöronlar doğrudan yolun, D2 nöronlar dolaylı yolun parçasıdır; dopamin net olarak talamokortikal motor çıktıyı kolaylaştırır. Güncel fark: D1 ve D2 etkileri hücre türüne ve ağ bağlamına bağlıdır; bunları bütün beyinde basitçe eksitatör/inhibitör diye genellemeyin. Klinik bağlantı: Bu devre mantığı tedaviyi de açıklar: Parkinson'da levodopa striatal dopamin işlevini artırır; dopamin blokajı ise aynı ağda hipokinetik belirti oluşturabilir.",
+      "keep": [
+        "Slayt GABA'yı inhibitör, glutamatı eksitatör, dopamini D1 üzerinden kolaylaştırıcı ve D2 üzerinden baskılayıcı, asetilkolini ise modülatör olarak özetler."
+      ],
+      "exam": [
+        "D1 ve D2 etkileri hücre türüne ve ağ bağlamına bağlıdır; bunları bütün beyinde basitçe eksitatör/inhibitör diye genellemeyin."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Nigrostriatal dopamin ve motor seçilim",
+        "steps": [
+          "Substantia nigra pars compacta striatuma dopamin yollar",
+          "D1 doğrudan yol kolaylaşır; D2 dolaylı yol baskılanır",
+          "GPi/SNr'nin talamusa inhibitör çıkışı net olarak azalır",
+          "Talamokortikal motor programın seçilip başlatılması kolaylaşır"
+        ]
+      }
     },
     {
       "n": 6,
       "title": "HAREKET BOZUKLUKLARI",
       "slideText": "HAREKET BOZUKLUKLARI\n⦿Kuvvet kaybı ve spastisite olmaksızın \n⦿İstemli ve otomatik hareketlerde \n⦿Hareket azlığı(hipokinetik) veya \nfazlalığı (hiperkinetik) ile giden \nhastalıklar.",
-      "teaching": "📌 Slaytta: Kuvvet kaybı ve spastisite olmaksızın; İstemli ve otomatik hareketlerde; Hareket azlığı(hipokinetik) veya; fazlalığı (hiperkinetik) ile giden; hastalıklar. Klinik yorum: Tanım, kuvvet kaybı ve spastisite olmaksızın istemli ya da otomatik hareketin azalması veya artmasını vurgular. 📚 Textbook: Muayenede hipokinezi, tremor, distoni, kore, miyoklonus ve tik gibi fenomenleri tanımlamak gerekir; bu fenomenoloji anatomik lezyonun kendisi değil, klinik gözlemdir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Güçsüzlük, piramidal bulgu ve ataksi eşlik ediyorsa yalnızca hareket bozukluğu çerçevesiyle yetinmeyin.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Kuvvet kaybı ve spastisite olmaksızın; İstemli ve otomatik hareketlerde; Hareket azlığı(hipokinetik) veya; fazlalığı (hiperkinetik) ile giden; hastalıklar. Klinik açıklama: Tanım, kuvvet kaybı ve spastisite olmaksızın istemli ya da otomatik hareketin azalması veya artmasını vurgular. Arka plan bilgisi: Muayenede hipokinezi, tremor, distoni, kore, miyoklonus ve tik gibi fenomenleri tanımlamak gerekir; bu fenomenoloji anatomik lezyonun kendisi değil, klinik gözlemdir. Güncel fark: Güçsüzlük, piramidal bulgu ve ataksi eşlik ediyorsa yalnızca hareket bozukluğu çerçevesiyle yetinmeyin. Klinik bağlantı: Klinik karşılığı şudur: bazal ganglion hasarı hareketi seçme/başlatmayı, serebellar ağ hasarı ise zamanlama ve hata düzeltimini daha çok bozar; güç ölçümü bu iki sorunu tek başına ayırt etmez. Klinik bağlantı: Klinik karşılığı şudur: bazal ganglion hasarı hareketi seçme/başlatmayı, serebellar ağ hasarı ise zamanlama ve hata düzeltimini daha çok bozar; güç ölçümü bu iki sorunu tek başına ayırt etmez.",
+      "keep": [
+        "Tanım, kuvvet kaybı ve spastisite olmaksızın istemli ya da otomatik hareketin azalması veya artmasını vurgular."
+      ],
+      "exam": [
+        "Güçsüzlük, piramidal bulgu ve ataksi eşlik ediyorsa yalnızca hareket bozukluğu çerçevesiyle yetinmeyin."
+      ]
     },
     {
       "n": 7,
-      "title": "HAREKET BOZUKLUKLARINDA",
+      "title": "Tremoru İstirahat ve Eylemde Ayırmak",
       "slideText": "HAREKET BOZUKLUKLARINDA \nANAMNEZ\n⦿İstirahat veya hareket bağlı olarak \nortaya çıkar \n• Esansiyel tremor hareket ile ortaya \nçıkar,istirahat ile kaybolur. \n \n• Parkinson tremoru için ise bunun tersi \nsözkonusudur.",
-      "teaching": "📌 Slaytta: ANAMNEZ; İstirahat veya hareket bağlı olarak; ortaya çıkar; Esansiyel tremor hareket ile ortaya; çıkar,istirahat ile kaybolur.; Parkinson tremoru için ise bunun tersi; sözkonusudur. Klinik yorum: Anamnezde hareketin istirahatte, eylemde veya belirli postürde ortaya çıkması; ritmi, hızı ve uykuyla ilişkisi ayırt ettiricidir. 📚 Textbook: İstirahat tremoru Parkinsonizmi, postüral/kinetik tremor esansiyel tremoru düşündürebilir; ortostatik tremor ayakta duruşta belirginleşir. Uykuya dalarken miyoklonus fizyolojik olabilir; huzursuz bacaklarda ise hareket ettirme dürtüsü ve istirahatte artış sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tremor tek başına tanı koydurmaz; ilaç, kafein, metabolik durum, aile öyküsü ve işlev kaybını da sorgulayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Öyküde hareketin istirahatte mi yoksa eylem sırasında mı belirdiğini sorar; esansiyel tremorun eylemle, Parkinson tremorunun ise istirahatte belirginleşmesi karşılaştırılır.\nKlinik açıklama: Hastaya elini dizinde gevşek bırakmasını, kollarını öne uzatmasını, yazı yazmasını ve bardaktan su içmesini isteyin. İstirahatteki tremor hareket başlayınca azalabilir; postür/eylem tremoru ise görev sırasında belirginleşir. Bu sınıflama tremorun zamanlamasını tarif eder, tek başına etiyolojik tanı koydurmaz.\nArka plan bilgisi: Parkinson tanısı için tremor şart değildir; bradikineziyle birlikte rijidite veya istirahat tremoru aranır. Esansiyel tremor klinik bir sendromdur ve tipik olarak bilateral üst ekstremite aksiyon tremorunu içerir. Distal hedefe yaklaşırken artan salınım serebellar bileşeni düşündürebilir.\nGüncel fark: Başlangıçta tek tarafta fark edilme, esansiyel tremorun uzunlamasına tanımının tek taraflı olduğu anlamına gelmez; başlangıç, yayılım ve eşlik eden bulguları birlikte değerlendirin.",
+      "keep": [
+        "İstirahatte gevşek uzuv, postür sürdürme ve hedefli eylem tremorunu ayrı ayrı muayene et."
+      ],
+      "exam": [
+        "İstirahat ve eylem tremorunu görev sırasında gözleyin; tremorun tipi tek başına Parkinson veya esansiyel tremor tanısı koydurmaz."
+      ]
     },
     {
       "n": 8,
       "title": "HAREKET BOZUKLUKLARINDA",
       "slideText": "HAREKET BOZUKLUKLARINDA \nANAMNEZ\n⦿Hareketin hızı \n• Miyoklonusşimşek gibi hızlı \n• Korehızlı \n• Atetozyavaş,akıcı \n⦿Ritmisite,devamlılık \n• Tremorritmik \n• Kore,miyoklonusaritmik",
-      "teaching": "📌 Slaytta: ANAMNEZ; Hareketin hızı; Miyoklonusşimşek gibi hızlı; Korehızlı; Atetozyavaş,akıcı; Ritmisite,devamlılık; Tremorritmik; Kore,miyoklonusaritmik. Klinik yorum: Anamnezde hareketin istirahatte, eylemde veya belirli postürde ortaya çıkması; ritmi, hızı ve uykuyla ilişkisi ayırt ettiricidir. 📚 Textbook: İstirahat tremoru Parkinsonizmi, postüral/kinetik tremor esansiyel tremoru düşündürebilir; ortostatik tremor ayakta duruşta belirginleşir. Uykuya dalarken miyoklonus fizyolojik olabilir; huzursuz bacaklarda ise hareket ettirme dürtüsü ve istirahatte artış sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tremor tek başına tanı koydurmaz; ilaç, kafein, metabolik durum, aile öyküsü ve işlev kaybını da sorgulayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: ANAMNEZ; Hareketin hızı; Miyoklonusşimşek gibi hızlı; Korehızlı; Atetozyavaş,akıcı; Ritmisite,devamlılık; Tremorritmik; Kore,miyoklonusaritmik. Klinik açıklama: Anamnezde hareketin istirahatte, eylemde veya belirli postürde ortaya çıkması; ritmi, hızı ve uykuyla ilişkisi ayırt ettiricidir. Arka plan bilgisi: İstirahat tremoru Parkinsonizmi, postüral/kinetik tremor esansiyel tremoru düşündürebilir; ortostatik tremor ayakta duruşta belirginleşir. Uykuya dalarken miyoklonus fizyolojik olabilir; huzursuz bacaklarda ise hareket ettirme dürtüsü ve istirahatte artış sorgulanır. Güncel fark: Tremor tek başına tanı koydurmaz; ilaç, kafein, metabolik durum, aile öyküsü ve işlev kaybını da sorgulayın. Klinik bağlantı: Öyküde başlangıç yaşı, ilaç/toksin maruziyeti, aile öyküsü, uyku ve bilinç değişikliği ile belirtilerin gün içi dalgalanmasını alın; fenomenoloji etiyoloji ve aciliyet için ipucu verir.",
+      "keep": [
+        "Anamnezde hareketin istirahatte, eylemde veya belirli postürde ortaya çıkması; ritmi, hızı ve uykuyla ilişkisi ayırt ettiricidir."
+      ],
+      "exam": [
+        "Tremor tek başına tanı koydurmaz; ilaç, kafein, metabolik durum, aile öyküsü ve işlev kaybını da sorgulayın."
+      ]
     },
     {
       "n": 9,
-      "title": "HAREKET BOZUKLUKLARINDA",
+      "title": "Postür ve Uyku ile Değişen Hareketler",
       "slideText": "HAREKET BOZUKLUKLARINDA \nANAMNEZ\n⦿Belli postürde ortaya çıkma veya \nşiddetlenme \n• Ortostatik tremorayakta sabit durma ile \n⦿Uykuda \n• Çoğu kaybolur \n⦿Bazıları uykuda da devam eder.(palatal \ntremor) \n⦿Bazıları sadece uykuya geçerken veya \nuyku esnasında ortaya çıkar. \n• Huzursuz bacaklar sendromu \n• Uykunun periyodik ekstremite hareketleri",
-      "teaching": "📌 Slaytta: ANAMNEZ; Belli postürde ortaya çıkma veya; şiddetlenme; Ortostatik tremorayakta sabit durma ile; Uykuda; Çoğu kaybolur; Bazıları uykuda da devam eder.(palatal; tremor); Bazıları sadece uykuya geçerken veya. Klinik yorum: Anamnezde hareketin istirahatte, eylemde veya belirli postürde ortaya çıkması; ritmi, hızı ve uykuyla ilişkisi ayırt ettiricidir. 📚 Textbook: İstirahat tremoru Parkinsonizmi, postüral/kinetik tremor esansiyel tremoru düşündürebilir; ortostatik tremor ayakta duruşta belirginleşir. Uykuya dalarken miyoklonus fizyolojik olabilir; huzursuz bacaklarda ise hareket ettirme dürtüsü ve istirahatte artış sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tremor tek başına tanı koydurmaz; ilaç, kafein, metabolik durum, aile öyküsü ve işlev kaybını da sorgulayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Ayakta sabit durmayla artan ortostatik tremoru; uykuda çoğunlukla kaybolan hareketleri; uykuda sürebilen palatal tremoru ve uykuya geçiş/uyku sırasında başlayan bacak hareketlerini vurgular.\nKlinik açıklama: Ortostatik tremorda kişi ayakta hareketsizken bacaklarda titreme/kararsızlık hisseder; oturmak, yürümek veya bir yere yaslanmak yakınmayı azaltabilir. Gerekli olguda yüzey EMG, ayakta duruşta yüksek frekanslı ritmik aktiviteyi gösterir. Uykuda devam eden damak hareketi, olağan tremor örüntüsünden ayrıdır.\nArka plan bilgisi: Huzursuz bacak sendromu istirahatte ortaya çıkan duyusal huzursuzluk ve hareket etme dürtüsüdür; periyodik ekstremite hareketi ise uykuda gözlenen yineleyici istemsiz harekettir. Uykuya dalarken tekil sıçrama çoğu kez fizyolojiktir.\nGüncel fark: Bu tabloları “uykuda hareket” ortaklığıyla aynı tanı saymayın; gündüz postürü, duyusal dürtü, uyku kaydı ve eşlik eden hastalıklar ayırıcıdır.",
+      "keep": [
+        "Ortostatik tremor, palatal tremor, uykuya geçiş miyoklonusu ve periyodik bacak hareketleri farklı klinik olaylardır."
+      ],
+      "exam": [
+        "Ortostatik tremor ayakta sabit duruşta artar; huzursuz bacak sendromu uyanıklıkta duyusal dürtüyle tanınır."
+      ]
     },
     {
       "n": 10,
       "title": "⦿HİPOKİNETİK HAREKET",
       "slideText": "⦿HİPOKİNETİK HAREKET \nBOZUKLUKLARI",
-      "teaching": "📌 Slaytta: BOZUKLUKLARI. Klinik yorum: Bu bölüm başlığı, azalmış hareket miktarı veya hızının ön planda olduğu hipokinetik sendromlara geçişi işaretler. 📚 Textbook: Hipokineziyi tarif ederken hareket başlangıç gecikmesi, amplitüd azalması, donma ve otomatik hareketlerin kaybı ayrı ayrı gözlenir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bir başlık slaytı klinik ölçüt sunmaz; sonraki parkinsonizm bulgularını bu çerçevede değerlendirin.",
+      "teaching": "Slayt bilgisi: BOZUKLUKLARI. Klinik açıklama: Bu bölüm başlığı, azalmış hareket miktarı veya hızının ön planda olduğu hipokinetik sendromlara geçişi işaretler. Arka plan bilgisi: Hipokineziyi tarif ederken hareket başlangıç gecikmesi, amplitüd azalması, donma ve otomatik hareketlerin kaybı ayrı ayrı gözlenir. Güncel fark: Bir başlık slaytı klinik ölçüt sunmaz; sonraki parkinsonizm bulgularını bu çerçevede değerlendirin.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     },
     {
       "n": 11,
       "title": "HİPOKİNETİK BOZUKLUKLAR",
       "slideText": "HİPOKİNETİK BOZUKLUKLAR\n⦿Akinetik-rigid bozukluklar \n⦿Hakim tablo \n• Hareketlerin azalması \n• Güçleşmesi \n• Yavaşlaması \n• Kas tonusunda artış \n⦿Akinetik rigid sendromların prototipi \nParkinson sendromudur.",
-      "teaching": "📌 Slaytta: Akinetik-rigid bozukluklar; Hakim tablo; Hareketlerin azalması; Güçleşmesi; Yavaşlaması; Kas tonusunda artış; Akinetik rigid sendromların prototipi; Parkinson sendromudur. Klinik yorum: Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir. 📚 Textbook: Parkinsonizm için bradikinezi temel bulgudur; buna rijidite veya istirahat tremorunun eşlik etmesi klinik sendromu destekler. Postural instabilite özellikle ileri dönemde belirginleşebilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Akinetik-rigid bozukluklar; Hakim tablo; Hareketlerin azalması; Güçleşmesi; Yavaşlaması; Kas tonusunda artış; Akinetik rigid sendromların prototipi; Parkinson sendromudur. Klinik açıklama: Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir. Arka plan bilgisi: Parkinsonizm için bradikinezi temel bulgudur; buna rijidite veya istirahat tremorunun eşlik etmesi klinik sendromu destekler. Postural instabilite özellikle ileri dönemde belirginleşebilir. Güncel fark: MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez. Klinik bağlantı: İstirahat tremoru Parkinson için destekleyicidir, şart değildir; tremoru gözlerken elin gevşekliği, postür alındıktan sonraki gecikme ve istemli hareketle değişim not edilir.",
+      "keep": [
+        "Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir."
+      ],
+      "exam": [
+        "MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez."
+      ]
     },
     {
       "n": 12,
       "title": "PARKİNSON SENDROMU",
       "slideText": "PARKİNSON SENDROMU\n⦿Bradikinezi-akinezi \n⦿Rigidite \n⦿Postural instabilite \n⦿İstirahat tremoru eşlik edebilir,    şart \ndeğildir.",
-      "teaching": "📌 Slaytta: Bradikinezi-akinezi; Rigidite; Postural instabilite; İstirahat tremoru eşlik edebilir, şart; değildir. Klinik yorum: Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir. 📚 Textbook: Parkinsonizm için bradikinezi temel bulgudur; buna rijidite veya istirahat tremorunun eşlik etmesi klinik sendromu destekler. Postural instabilite özellikle ileri dönemde belirginleşebilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Bradikinezi-akinezi; Rigidite; Postural instabilite; İstirahat tremoru eşlik edebilir, şart; değildir. Klinik açıklama: Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir. Arka plan bilgisi: Parkinsonizm için bradikinezi temel bulgudur; buna rijidite veya istirahat tremorunun eşlik etmesi klinik sendromu destekler. Postural instabilite özellikle ileri dönemde belirginleşebilir. Güncel fark: MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez. Klinik bağlantı: Bradikineziyi yalnızca yavaş görünmeye göre değil, tekrarlayan parmak vurma/aç-kapama sırasında hız veya genliğin azalması, duraksama ya da ardışık hareketin bozulmasıyla gösterin. Klinik bağlantı: Bradikineziyi yalnızca yavaş görünmeye göre değil, tekrarlayan parmak vurma/aç-kapama sırasında hız veya genliğin azalması, duraksama ya da ardışık hareketin bozulmasıyla gösterin.",
+      "keep": [
+        "Akinetik-rijid sendromda hareket yavaşlar ve güçleşir, tonus artar; parkinsonizm prototiptir ve istirahat tremoru zorunlu değildir."
+      ],
+      "exam": [
+        "MDS ölçütlerinde bradikineziye rijidite ya da istirahat tremorunun eşlik etmesi esastır; dört kardinal bulgunun tamamı gerekmez."
+      ]
     },
     {
       "n": 13,
-      "title": "PARKİNSON SENDROMU",
+      "title": "Parkinsonizmde Etiyolojik Sınıflama",
       "slideText": "PARKİNSON SENDROMU\nEtiyolojiye yönelik \n⦿Dejeneratif \n• İdiyopatik parkinson hastalığı \n• Parkinson plus sendromlar \n• Parkinsonun eşlik ettiği diğer dejeneratif \nsemptomlar \n• Bu hastalıklarda altta yatan patoloji \ndejeneratif hücre kaybıdır.Etiyolojik başka \nsebep aranmaz. \n⦿Semptomatik",
-      "teaching": "📌 Slaytta: Etiyolojiye yönelik; Dejeneratif; İdiyopatik parkinson hastalığı; Parkinson plus sendromlar; Parkinsonun eşlik ettiği diğer dejeneratif; semptomlar; Bu hastalıklarda altta yatan patoloji. Klinik yorum: Slayt parkinsonizmi dejeneratif nedenler ile vasküler, ilaç, toksik, enfeksiyöz, metabolik ve yapısal semptomatik nedenler olarak ayırır. 📚 Textbook: İlaç öyküsünde D2 reseptör blokörleri, metoklopramid gibi antiemetikler ve dopamin depolarını azaltan ilaçlar önemlidir; simetrik başlangıç, eşzamanlı diğer nörolojik bulgular veya erken düşme alternatif nedeni düşündürür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: İlaç ilişkili parkinsonizm her zaman hızla gerilemez; ilacı güvenle azaltma/değiştirme hekim gözetiminde yapılır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Parkinson sendromunu dejeneratif nedenler ve semptomatik/ikincil nedenler şeklinde iki ana grupta düzenler.\nKlinik açıklama: Bu ayrım tanıdan sonraki ilk soruyu belirler: hastada nörodejeneratif bir parkinsonizm mi, yoksa ilaç, damar hastalığı, toksin, metabolik bozukluk veya yapısal lezyonla açıklanabilen bir sendrom mu var? İlaç listesi, başlangıç hızı ve simetri, eşlik eden nörolojik bulgular ve beyin görüntülemesi bu sorguyu yanıtlamaya yardım eder.\nArka plan bilgisi: Dejeneratif grup idiopatik Parkinson’u, Parkinson-plus sendromlarını ve parkinsonizmin başka nörodejeneratif hastalığa eşlik ettiği tabloları kapsar. İkincil neden bulunduğunda bile belirtiler altta yatan dejenerasyonla birlikte bulunabilir; sınıflama mutlak ikilik değildir.\nGüncel fark: Bir nedeni saptamak, parkinsonizmin her zaman hızla gerileyeceği anlamına gelmez. İlaç azaltma/değiştirme kararı reçeteleyen klinisyenle verilir; ani kesme veya kendi kendine doz değişikliği uygun değildir.",
+      "keep": [
+        "İlk adım yalnızca idiopatik Parkinson’u değil, tedavi edilebilir ikincil parkinsonizm nedenlerini de aramaktır."
+      ],
+      "exam": [
+        "Parkinsonizm bir sendromdur; dejeneratif ve ikincil nedenleri ilaç öyküsü, klinik seyir ve görüntülemeyle ayır."
+      ]
     },
     {
       "n": 14,
-      "title": "PARKİNSON SENDROMU",
+      "title": "Dejeneratif Parkinsonizm Nedenleri",
       "slideText": "PARKİNSON SENDROMU\n⦿Dejeneratif \n⦿1.İdiopatik PH \n⦿2.Parkinson plus sendromlar \n• Multisistem atrofi,progresif supranukleer felç,kortikobazal \ndejenerasyon,levy cisimli demans \n⦿3.Parkinson eşlik edebildiği dejeneratif hastalıklar \n• Spinoserebellar ataksi,ataksi tip 2,3,17 \n• Huntington hastalığı, \n• Bilateral striatopallidodentat kalsinozis(Fahr) \n• Hemiparkinsohemiatrofi sendromu \n• Frontotemporal demans-parkinson kompleksi \n• Dentatorubropallidoluysian atrofi \n• Pallidal dejenerasyonlar. \n• Nöroakontositoz.",
-      "teaching": "📌 Slaytta: Dejeneratif; 1.İdiopatik PH; 2.Parkinson plus sendromlar; Multisistem atrofi,progresif supranukleer felç,kortikobazal; dejenerasyon,levy cisimli demans; 3.Parkinson eşlik edebildiği dejeneratif hastalıklar. Klinik yorum: Slayt parkinsonizmi dejeneratif nedenler ile vasküler, ilaç, toksik, enfeksiyöz, metabolik ve yapısal semptomatik nedenler olarak ayırır. 📚 Textbook: İlaç öyküsünde D2 reseptör blokörleri, metoklopramid gibi antiemetikler ve dopamin depolarını azaltan ilaçlar önemlidir; simetrik başlangıç, eşzamanlı diğer nörolojik bulgular veya erken düşme alternatif nedeni düşündürür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: İlaç ilişkili parkinsonizm her zaman hızla gerilemez; ilacı güvenle azaltma/değiştirme hekim gözetiminde yapılır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Dejeneratif grubu idiopatik Parkinson hastalığı, Parkinson-plus sendromları ve parkinsonizmin eşlik edebildiği diğer nörodejeneratif hastalıklar olarak ayırır; MSA, PSP, kortikobazal dejenerasyon, Lewy cisimcikli demans, Huntington ve nöroakantositoz örneklenir.\nKlinik açıklama: Aynı bradikinezi farklı anatomik ağların etkilenmesiyle oluşabilir. Erken otonom yetmezlik MSA'yı, erken düşme ve dikey bakış kısıtlılığı PSP'yi, asimetrik apraksi/kortikal duyu bulgusu kortikobazal sendromu, dalgalı biliş ve görsel halüsinasyon DLB'yi düşündürür.\nArka plan bilgisi: Huntington ve nöroakantositoz gibi tablolar kore, davranış değişikliği veya başka motor bulgularla başlayabilir; Parkinsonizm tanımı etiyolojiyi tek başına belirlemez. Aile öyküsü ve eşlik eden bilişsel/psikiyatrik belirtiler özellikle önemlidir.\nGüncel fark: “Parkinson-plus” tarihsel bir şemsiye terimdir; alt tipi tek belirtiyle koymak yerine klinik fenotip, zaman içindeki seyir ve destekleyici incelemeleri birlikte yorumlayın.",
+      "keep": [
+        "Parkinsonizm bulgusu dejeneratif hastalığın adını tek başına söylemez; eşlik eden fenotipi ara."
+      ],
+      "exam": [
+        "MSA, PSP, CBS ve DLB parkinsonizme ek otonom, göz hareketi, kortikal veya bilişsel ipuçlarıyla ayrışır."
+      ]
     },
     {
       "n": 15,
       "title": "PARKİNSON SENDROMU",
       "slideText": "PARKİNSON SENDROMU\n⦿Semptomatik \n⦿1.Vasküler(küçük damar hastalığına bağlı ,kortikal \nensefalopati,multilakünler,bazal ganglia ve beyin sapının \nhemorajileri ve infarktları \n⦿2.Normal basınçlı hidrosefali \n⦿3.YKL \n⦿4.İlaca bağlı(nöroleptikler,dopamin boşaltıcı ilaçlar,Ca kanal \nblokeri,antiemetikler,valproik asit,Lİ \n⦿4.İntoksikasyonlar(CO,Manganez,K permanganat,efedrin \nkötüye kullanımı,Civa,organik çözücüler,tiner,karbon \ndisülfid,siyanid) \n⦿5.İnfeksiyonlar(ensefalitler,prion \nhastalığr,nörosifiliz,toksoplazma \n⦿6.Metabolik nedenler(hipoksi,hipoparotiroidi,ekstrapontin \nmiyelinozis,kc hastalığı,Wilson, \n⦿7.Kafa travması,dementia pujilistica(boksörlerde) \n⦿8.Demiyelinizan hastalıklar \n⦿9.Psikojenik parkinsonizm",
-      "teaching": "📌 Slaytta: Semptomatik; 1.Vasküler(küçük damar hastalığına bağlı ,kortikal; ensefalopati,multilakünler,bazal ganglia ve beyin sapının; hemorajileri ve infarktları; 2.Normal basınçlı hidrosefali; 3.YKL. Klinik yorum: Slayt parkinsonizmi dejeneratif nedenler ile vasküler, ilaç, toksik, enfeksiyöz, metabolik ve yapısal semptomatik nedenler olarak ayırır. 📚 Textbook: İlaç öyküsünde D2 reseptör blokörleri, metoklopramid gibi antiemetikler ve dopamin depolarını azaltan ilaçlar önemlidir; simetrik başlangıç, eşzamanlı diğer nörolojik bulgular veya erken düşme alternatif nedeni düşündürür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: İlaç ilişkili parkinsonizm her zaman hızla gerilemez; ilacı güvenle azaltma/değiştirme hekim gözetiminde yapılır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Semptomatik; 1.Vasküler(küçük damar hastalığına bağlı ,kortikal; ensefalopati,multilakünler,bazal ganglia ve beyin sapının; hemorajileri ve infarktları; 2.Normal basınçlı hidrosefali; 3.YKL. Klinik açıklama: Slayt parkinsonizmi dejeneratif nedenler ile vasküler, ilaç, toksik, enfeksiyöz, metabolik ve yapısal semptomatik nedenler olarak ayırır. Arka plan bilgisi: İlaç öyküsünde D2 reseptör blokörleri, metoklopramid gibi antiemetikler ve dopamin depolarını azaltan ilaçlar önemlidir; simetrik başlangıç, eşzamanlı diğer nörolojik bulgular veya erken düşme alternatif nedeni düşündürür. Güncel fark: İlaç ilişkili parkinsonizm her zaman hızla gerilemez; ilacı güvenle azaltma/değiştirme hekim gözetiminde yapılır. Klinik bağlantı: İstirahat tremoru Parkinson için destekleyicidir, şart değildir; tremoru gözlerken elin gevşekliği, postür alındıktan sonraki gecikme ve istemli hareketle değişim not edilir.",
+      "keep": [
+        "Slayt parkinsonizmi dejeneratif nedenler ile vasküler, ilaç, toksik, enfeksiyöz, metabolik ve yapısal semptomatik nedenler olarak ayırır."
+      ],
+      "exam": [
+        "İlaç ilişkili parkinsonizm her zaman hızla gerilemez; ilacı güvenle azaltma/değiştirme hekim gözetiminde yapılır."
+      ]
     },
     {
       "n": 16,
       "title": "⦿DEJENERATİF PARKİNSON",
       "slideText": "⦿DEJENERATİF PARKİNSON \nSENDROMLARI",
-      "teaching": "📌 Slaytta: SENDROMLARI. Klinik yorum: Başlık, bir sonraki bölümde nörodejeneratif parkinson sendromlarının ayrı ayrı ele alınacağını bildirir. 📚 Textbook: Dejeneratif parkinsonizmde klinik fenotipin yanında levodopa yanıtı, otonom işlev, göz hareketleri, serebellar bulgular ve ilerleme hızı ayırıcı tanıda kullanılır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Bir hastalık alt tipini tek bulguya dayanarak atamayın; seyir ve eşlik eden bulguları birlikte değerlendirin.",
+      "teaching": "Slayt bilgisi: SENDROMLARI. Klinik açıklama: Başlık, bir sonraki bölümde nörodejeneratif parkinson sendromlarının ayrı ayrı ele alınacağını bildirir. Arka plan bilgisi: Dejeneratif parkinsonizmde klinik fenotipin yanında levodopa yanıtı, otonom işlev, göz hareketleri, serebellar bulgular ve ilerleme hızı ayırıcı tanıda kullanılır. Güncel fark: Bir hastalık alt tipini tek bulguya dayanarak atamayın; seyir ve eşlik eden bulguları birlikte değerlendirin.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     },
     {
       "n": 17,
       "title": "İDİYOPATİK PARKİNSON",
       "slideText": "İDİYOPATİK PARKİNSON \nHASTALIĞI\n⦿Parkinsonizmin %80-85 ini oluşturur. \n⦿Başlangıç yaşı 50-65 \n• Erken başlangıç <40 \n• Juvenil <20 \n⦿Patolojik değişiklikler,substantia nigra \npars kompaktadaki melanin içeren \ndopaminerjik hücrelerin kaybı. \n⦿Lewy cisimcikleri \n⦿Klinik belirtilerin ortaya çıkması için \ndopaminerjik hücre kaybının %60-70 \nseviyelerinde olması gerekir.",
-      "teaching": "📌 Slaytta: HASTALIĞI; Parkinsonizmin %80-85 ini oluşturur.; Başlangıç yaşı 50-65; Erken başlangıç <40; Juvenil <20; Patolojik değişiklikler,substantia nigra; pars kompaktadaki melanin içeren; dopaminerjik hücrelerin kaybı.; Lewy cisimcikleri (slayttaki sayısal değerler: %60). Klinik yorum: İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir. 📚 Textbook: Klinik bulgular, dopaminerjik rezerv belirgin azaldıktan sonra görünür hale gelir; sunumdaki %60–70 hücre kaybı tahmini klasik bir patofizyolojik eşiktir, yaşayan hastada doğrudan ölçülen tanı testi değildir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: HASTALIĞI; Parkinsonizmin %80-85 ini oluşturur.; Başlangıç yaşı 50-65; Erken başlangıç <40; Juvenil <20; Patolojik değişiklikler,substantia nigra; pars kompaktadaki melanin içeren; dopaminerjik hücrelerin kaybı.; Lewy cisimcikleri (slayttaki sayısal değerler: %60). Klinik açıklama: İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir. Arka plan bilgisi: Klinik bulgular, dopaminerjik rezerv belirgin azaldıktan sonra görünür hale gelir; sunumdaki %60–70 hücre kaybı tahmini klasik bir patofizyolojik eşiktir, yaşayan hastada doğrudan ölçülen tanı testi değildir. Güncel fark: Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur.",
+      "keep": [
+        "İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir."
+      ],
+      "exam": [
+        "Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur."
+      ]
     },
     {
       "n": 18,
       "title": "İDİYOPATİK PARKİNSON",
       "slideText": "İDİYOPATİK PARKİNSON \nHASTALIĞI\n⦿Bradikinezi \n⦿Tremor \n⦿Rigidite \n⦿Postural instabilite  \n• hepsinin birarada olması gerekmez \n⦿Hastalık sıklıkla asimetrik \nolarak,vücudun bir yarısında başlar.",
-      "teaching": "📌 Slaytta: HASTALIĞI; Bradikinezi; Tremor; Rigidite; Postural instabilite; hepsinin birarada olması gerekmez; Hastalık sıklıkla asimetrik; olarak,vücudun bir yarısında başlar. Klinik yorum: İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir. 📚 Textbook: Klinik bulgular, dopaminerjik rezerv belirgin azaldıktan sonra görünür hale gelir; sunumdaki %60–70 hücre kaybı tahmini klasik bir patofizyolojik eşiktir, yaşayan hastada doğrudan ölçülen tanı testi değildir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: HASTALIĞI; Bradikinezi; Tremor; Rigidite; Postural instabilite; hepsinin birarada olması gerekmez; Hastalık sıklıkla asimetrik; olarak,vücudun bir yarısında başlar. Klinik açıklama: İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir. Arka plan bilgisi: Klinik bulgular, dopaminerjik rezerv belirgin azaldıktan sonra görünür hale gelir; sunumdaki %60–70 hücre kaybı tahmini klasik bir patofizyolojik eşiktir, yaşayan hastada doğrudan ölçülen tanı testi değildir. Güncel fark: Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur. Klinik bağlantı: İlaç öyküsünde antipsikotik ve bulantı ilaçları, başlangıç simetrisi ve düşmelerin zamanı birlikte sorgulanır. Erken düşme, dikey bakış veya belirgin otonom yetmezlik atipik nedenleri araştırmayı gerektirir.",
+      "keep": [
+        "İdiyopatik Parkinson hastalığı substantia nigra pars compacta dopaminerjik nöron kaybı ve Lewy cisimcikleriyle ilişkilidir; belirti çoğunlukla asimetrik başlar ve tüm belirtilerin birlikteliği şart değildir."
+      ],
+      "exam": [
+        "Lewy patolojisi ve klinik fenotip heterojendir; idiopatik Parkinson tanısı biyopsiyle değil klinik ölçütlerle konur."
+      ]
     },
     {
       "n": 19,
       "title": "İPH TREMOR",
       "slideText": "İPH TREMOR\n⦿İstirahat/posural/re-emergen tremor \ngörülebilir. \n⦿Sıklıkla ilk motor semptom,%15 hiç \nolmayabilir. \n⦿4-6 hz frekanslı \n⦿Genellikle ellerde,bazen \nayak,dil,çene,dudakta olabilir. \n⦿Ses ve baş tremoru görülmez. \n⦿Stres,mental aktivite,yürüme ile artar.",
-      "teaching": "📌 Slaytta: İstirahat/posural/re-emergen tremor; görülebilir.; Sıklıkla ilk motor semptom,%15 hiç; olmayabilir.; 4-6 hz frekanslı; Genellikle ellerde,bazen; ayak,dil,çene,dudakta olabilir.; Ses ve baş tremoru görülmez. Klinik yorum: Slayt Parkinson tremorunun istirahatte, postürde yeniden ortaya çıkışta ya da hareket sırasında görülebileceğini; genellikle el ve 4–6 Hz aralığında olduğunu anlatır. 📚 Textbook: İstirahat tremoru çoğunlukla asimetrik distal elde para sayma görünümü verir; stres, zihinsel görev veya yürüme ile artabilir. Yaklaşık %15 hastada hiç tremor olmayabileceği bilgisi, tremor yokluğunun Parkinson'u dışlamadığını gösterir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Baş ve ses tremoru tipik Parkinson tremoru değildir; eşlik ederse esansiyel tremor veya başka nedenleri de araştırın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: İstirahat/posural/re-emergen tremor; görülebilir.; Sıklıkla ilk motor semptom,%15 hiç; olmayabilir.; 4-6 hz frekanslı; Genellikle ellerde,bazen; ayak,dil,çene,dudakta olabilir.; Ses ve baş tremoru görülmez. Klinik açıklama: Slayt Parkinson tremorunun istirahatte, postürde yeniden ortaya çıkışta ya da hareket sırasında görülebileceğini; genellikle el ve 4–6 Hz aralığında olduğunu anlatır. Arka plan bilgisi: İstirahat tremoru çoğunlukla asimetrik distal elde para sayma görünümü verir; stres, zihinsel görev veya yürüme ile artabilir. Yaklaşık %15 hastada hiç tremor olmayabileceği bilgisi, tremor yokluğunun Parkinson'u dışlamadığını gösterir. Güncel fark: Baş ve ses tremoru tipik Parkinson tremoru değildir; eşlik ederse esansiyel tremor veya başka nedenleri de araştırın. Klinik bağlantı: İstirahat tremoru Parkinson için destekleyicidir, şart değildir; tremoru gözlerken elin gevşekliği, postür alındıktan sonraki gecikme ve istemli hareketle değişim not edilir.",
+      "keep": [
+        "Slayt Parkinson tremorunun istirahatte, postürde yeniden ortaya çıkışta ya da hareket sırasında görülebileceğini; genellikle el ve 4–6 Hz aralığında olduğunu anlatır."
+      ],
+      "exam": [
+        "Baş ve ses tremoru tipik Parkinson tremoru değildir; eşlik ederse esansiyel tremor veya başka nedenleri de araştırın."
+      ]
     },
     {
       "n": 20,
       "title": "İPH-BRADİKİNEZİ",
       "slideText": "İPH-BRADİKİNEZİ\n⦿Bradikinezi/akinezi \n⦿Bazal ganglionların en karakteristik \nsemptomu \n⦿Tanı için varlığı şarttır. \n⦿Bradimimi,mikrografi,assosiye hareket \nbozukluğu ve siyalore buna bağlı \ngelişir. \n⦿Özürlülük yaratan en temel bulgudur.",
-      "teaching": "📌 Slaytta: Bradikinezi/akinezi; Bazal ganglionların en karakteristik; semptomu; Tanı için varlığı şarttır.; Bradimimi,mikrografi,assosiye hareket; bozukluğu ve siyalore buna bağlı; gelişir.; Özürlülük yaratan en temel bulgudur. Klinik yorum: Bradikinezi tanı için merkezi bulgudur; hipomimi, mikrografi, azalmış kol salınımı ve siyalore otomatik hareketlerin azalmasıyla ilişkilidir. 📚 Textbook: Bradikineziyi tekrarlayan parmak vurma, el açıp kapama veya ayak vurma sırasında hız, amplitüd ve ritimde progresif azalma olarak muayene edin; salt yavaşlık bu tanım için yeterli değildir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Klinik ölçütte hareketin yavaşlamasına amplitüd ya da hızda azalma ve tekrarla kötüleşme eşlik etmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Bradikinezi/akinezi; Bazal ganglionların en karakteristik; semptomu; Tanı için varlığı şarttır.; Bradimimi,mikrografi,assosiye hareket; bozukluğu ve siyalore buna bağlı; gelişir.; Özürlülük yaratan en temel bulgudur. Klinik açıklama: Bradikinezi tanı için merkezi bulgudur; hipomimi, mikrografi, azalmış kol salınımı ve siyalore otomatik hareketlerin azalmasıyla ilişkilidir. Arka plan bilgisi: Bradikineziyi tekrarlayan parmak vurma, el açıp kapama veya ayak vurma sırasında hız, amplitüd ve ritimde progresif azalma olarak muayene edin; salt yavaşlık bu tanım için yeterli değildir. Güncel fark: Klinik ölçütte hareketin yavaşlamasına amplitüd ya da hızda azalma ve tekrarla kötüleşme eşlik etmelidir. Klinik bağlantı: Bradikineziyi yalnızca yavaş görünmeye göre değil, tekrarlayan parmak vurma/aç-kapama sırasında hız veya genliğin azalması, duraksama ya da ardışık hareketin bozulmasıyla gösterin.",
+      "keep": [
+        "Bradikinezi tanı için merkezi bulgudur; hipomimi, mikrografi, azalmış kol salınımı ve siyalore otomatik hareketlerin azalmasıyla ilişkilidir."
+      ],
+      "exam": [
+        "Klinik ölçütte hareketin yavaşlamasına amplitüd ya da hızda azalma ve tekrarla kötüleşme eşlik etmelidir."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Nigrostriatal kayıptan bradikineziye",
+        "steps": [
+          "Striatal dopamin azalır",
+          "Bazal ganglion devreleri motor programı serbestleştirmekte zorlanır",
+          "Hareket başlatma gecikir; tekrarda hız ve amplitüd küçülür",
+          "Mikrografi, hipomimi ve küçük adımlı yürüyüş gibi hipokinetik bulgular belirir"
+        ]
+      }
     },
     {
       "n": 21,
       "title": "İPH-RİGİDİTE",
       "slideText": "İPH-RİGİDİTE\n⦿Agonist ve antagonist kaslarda eş \nzamanlı tonus artmasındandır. \n⦿Proksimal ve distal yerleşimli olabilir. \n⦿Dişli çark belirtisi görülür. \n⦿Pasif hareketlerle saptanır. \n⦿Karşı uzva hareket yaptırılınca \nbelirginleşir.(froment belirtisi) \n⦿Hastalık katılık ve sertlik olarak \ntanımlar.",
-      "teaching": "📌 Slaytta: Agonist ve antagonist kaslarda eş; zamanlı tonus artmasındandır.; Proksimal ve distal yerleşimli olabilir.; Dişli çark belirtisi görülür.; Pasif hareketlerle saptanır.; Karşı uzva hareket yaptırılınca. Klinik yorum: Rijidite agonist ve antagonist kaslardaki eşzamanlı tonus artışıdır; pasif harekette kurşun boru direnci veya tremorla dişli çark hissi alınabilir. 📚 Textbook: Karşı ekstremitede istemli hareket rijiditeyi belirginleştirebilir; bu Froment manevrasıdır. Spastisiteden farklı olarak hız bağımlı değildir ve piramidal yol bulguları beklenmez. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dişli çark tek başına hastalığa özgü değildir; muayeneyi bradikinezi ve klinik bağlamla birlikte yorumlayın.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Agonist ve antagonist kaslarda eş; zamanlı tonus artmasındandır.; Proksimal ve distal yerleşimli olabilir.; Dişli çark belirtisi görülür.; Pasif hareketlerle saptanır.; Karşı uzva hareket yaptırılınca. Klinik açıklama: Rijidite agonist ve antagonist kaslardaki eşzamanlı tonus artışıdır; pasif harekette kurşun boru direnci veya tremorla dişli çark hissi alınabilir. Arka plan bilgisi: Karşı ekstremitede istemli hareket rijiditeyi belirginleştirebilir; bu Froment manevrasıdır. Spastisiteden farklı olarak hız bağımlı değildir ve piramidal yol bulguları beklenmez. Güncel fark: Dişli çark tek başına hastalığa özgü değildir; muayeneyi bradikinezi ve klinik bağlamla birlikte yorumlayın. Klinik bağlantı: Güç genellikle korunur; işlev kaybını başlatma gecikmesi, tekrarda küçülme, rijidite ve otomatik hareket azalması açıklar. Bu nedenle kas gücü muayenesi normal diye parkinsonizm dışlanmaz.",
+      "keep": [
+        "Rijidite agonist ve antagonist kaslardaki eşzamanlı tonus artışıdır; pasif harekette kurşun boru direnci veya tremorla dişli çark hissi alınabilir."
+      ],
+      "exam": [
+        "Dişli çark tek başına hastalığa özgü değildir; muayeneyi bradikinezi ve klinik bağlamla birlikte yorumlayın."
+      ]
     },
     {
       "n": 22,
       "title": "İPH-POSTURAL İNSTABİLİTE",
       "slideText": "İPH-POSTURAL İNSTABİLİTE\n⦿Hastalığın en az spesifik ancak en fazla \nözürlülük yapan bulgusudur. \n⦿Hastalığın geç evrelerinde ortaya çıkar. \n⦿Postural refleks kaybına bağlı olarak \nortaya çıkar. \n⦿Düşmelerin en sık nedeni \n⦿Tanıda çekme pull testi kullanılır. \n⦿Blok tarzında oturmay a neden olur.",
-      "teaching": "📌 Slaytta: Hastalığın en az spesifik ancak en fazla; özürlülük yapan bulgusudur.; Hastalığın geç evrelerinde ortaya çıkar.; Postural refleks kaybına bağlı olarak; ortaya çıkar.; Düşmelerin en sık nedeni; Tanıda çekme pull testi kullanılır. Klinik yorum: Postural refleks kaybı genellikle geç evrede ortaya çıkar, düşme ve bağımsızlık kaybı açısından ağır sonuç doğurur; çekme testiyle değerlendirilir. 📚 Textbook: Çekme testinde geriye doğru kontrollü çekişe verilen düzeltici adımlar gözlenir; erken ve tekrarlayan düşmeler atipik parkinsonizm veya ek denge bozukluğu açısından uyarıcıdır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Postural instabilite Parkinson tanısı için gerekli değildir ve erken belirginliği kırmızı bayrak sayılır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Hastalığın en az spesifik ancak en fazla; özürlülük yapan bulgusudur.; Hastalığın geç evrelerinde ortaya çıkar.; Postural refleks kaybına bağlı olarak; ortaya çıkar.; Düşmelerin en sık nedeni; Tanıda çekme pull testi kullanılır. Klinik açıklama: Postural refleks kaybı genellikle geç evrede ortaya çıkar, düşme ve bağımsızlık kaybı açısından ağır sonuç doğurur; çekme testiyle değerlendirilir. Arka plan bilgisi: Çekme testinde geriye doğru kontrollü çekişe verilen düzeltici adımlar gözlenir; erken ve tekrarlayan düşmeler atipik parkinsonizm veya ek denge bozukluğu açısından uyarıcıdır. Güncel fark: Postural instabilite Parkinson tanısı için gerekli değildir ve erken belirginliği kırmızı bayrak sayılır. Klinik bağlantı: İlaç öyküsünde antipsikotik ve bulantı ilaçları, başlangıç simetrisi ve düşmelerin zamanı birlikte sorgulanır. Erken düşme, dikey bakış veya belirgin otonom yetmezlik atipik nedenleri araştırmayı gerektirir.",
+      "keep": [
+        "Postural refleks kaybı genellikle geç evrede ortaya çıkar, düşme ve bağımsızlık kaybı açısından ağır sonuç doğurur; çekme testiyle değerlendirilir."
+      ],
+      "exam": [
+        "Postural instabilite Parkinson tanısı için gerekli değildir ve erken belirginliği kırmızı bayrak sayılır."
+      ]
     },
     {
       "n": 23,
       "title": "PARKİNSON PLUS SENDROMLAR",
       "slideText": "PARKİNSON PLUS SENDROMLAR\n⦿Multisistem atrofi \n• Substantia nigra \n• Striatum \n• İnferir oliva \n• Pons \n• Medulla spinalsin intermedyolateral kolonu \n(otonom sinir sistemine ait) \n⦿Hastadan  hastaya değişen miktarlarda \nnöron kaybı ve gliozis gözlenir.",
-      "teaching": "📌 Slaytta: Multisistem atrofi; Substantia nigra; Striatum; İnferir oliva; Pons; Medulla spinalsin intermedyolateral kolonu; (otonom sinir sistemine ait); Hastadan hastaya değişen miktarlarda; nöron kaybı ve gliozis gözlenir. Klinik yorum: Multisistem atrofide substantia nigra yanında striatum, pons, inferior oliva ve otonom spinal çekirdeklerde değişen derecede nöron kaybı bulunabilir. 📚 Textbook: Tutulum bileşimi parkinsonizm, serebellar ataksi ve otonom yetmezliğin hastadan hastaya değişen birlikteliğini açıklar; bu yüzden kan basıncı, idrar ve yutma yakınmaları aktif sorgulanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: MSA klinik olarak tanınır; histopatoloji tipik glial sitoplazmik alfa-sinüklein inklüzyonlarını gösterir ancak yaşamda rutin biyopsi yapılmaz.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Multisistem atrofi; Substantia nigra; Striatum; İnferir oliva; Pons; Medulla spinalsin intermedyolateral kolonu; (otonom sinir sistemine ait); Hastadan hastaya değişen miktarlarda; nöron kaybı ve gliozis gözlenir. Klinik açıklama: Multisistem atrofide substantia nigra yanında striatum, pons, inferior oliva ve otonom spinal çekirdeklerde değişen derecede nöron kaybı bulunabilir. Arka plan bilgisi: Tutulum bileşimi parkinsonizm, serebellar ataksi ve otonom yetmezliğin hastadan hastaya değişen birlikteliğini açıklar; bu yüzden kan basıncı, idrar ve yutma yakınmaları aktif sorgulanır. Güncel fark: MSA klinik olarak tanınır; histopatoloji tipik glial sitoplazmik alfa-sinüklein inklüzyonlarını gösterir ancak yaşamda rutin biyopsi yapılmaz. Klinik bağlantı: İstirahat tremoru Parkinson için destekleyicidir, şart değildir; tremoru gözlerken elin gevşekliği, postür alındıktan sonraki gecikme ve istemli hareketle değişim not edilir.",
+      "keep": [
+        "Multisistem atrofide substantia nigra yanında striatum, pons, inferior oliva ve otonom spinal çekirdeklerde değişen derecede nöron kaybı bulunabilir."
+      ],
+      "exam": [
+        "MSA klinik olarak tanınır; histopatoloji tipik glial sitoplazmik alfa-sinüklein inklüzyonlarını gösterir ancak yaşamda rutin biyopsi yapılmaz."
+      ]
     },
     {
       "n": 24,
       "title": "⦿HİPERKİNETİK HAREKET",
       "slideText": "⦿HİPERKİNETİK HAREKET \nBOZUKLUKLARI",
-      "teaching": "📌 Slaytta: BOZUKLUKLARI. Klinik yorum: Bu başlık, tremor, distoni, kore ve miyoklonus gibi fazla ya da istemsiz hareketlerin sınıflandırılmasına geçiştir. 📚 Textbook: Hiperkinetik hareketleri ritim, süre, dağılım, tetikleyici, baskılanabilirlik ve uykuda değişim bakımından tanımlamak ayırıcı tanının temelidir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Gözlenen hareketi adlandırmadan doğrudan etiyoloji veya ilaç tedavisi çıkarmayın.",
+      "teaching": "Slayt bilgisi: BOZUKLUKLARI. Klinik açıklama: Bu başlık, tremor, distoni, kore ve miyoklonus gibi fazla ya da istemsiz hareketlerin sınıflandırılmasına geçiştir. Arka plan bilgisi: Hiperkinetik hareketleri ritim, süre, dağılım, tetikleyici, baskılanabilirlik ve uykuda değişim bakımından tanımlamak ayırıcı tanının temelidir. Güncel fark: Gözlenen hareketi adlandırmadan doğrudan etiyoloji veya ilaç tedavisi çıkarmayın.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     },
     {
       "n": 25,
-      "title": "DİSTONİ",
+      "title": "Distoni: Fenomenoloji ve Duyusal Hile",
       "slideText": "DİSTONİ\n⦿İstemsiz,devamlı,bükücü,döndürücü \nnitelikte kas kasılmalarıyla karakterizedir. \n⦿Agonist ve antagonist kasların eş zamanlı \nkasılmaları sonucu gelişir. \n⦿Tekrarlayıcıdır. \n⦿Geçici veya kalıcı anormal postürlere yol \naçar \n⦿Uykuda kaybolur. \n⦿Dokunma ile distonik kasılmalar geçici \nolarak kabolur. \n⦿Sensory trick.",
-      "teaching": "📌 Slaytta: İstemsiz,devamlı,bükücü,döndürücü; nitelikte kas kasılmalarıyla karakterizedir.; Agonist ve antagonist kasların eş zamanlı; kasılmaları sonucu gelişir.; Tekrarlayıcıdır.; Geçici veya kalıcı anormal postürlere yol; açar. Klinik yorum: Distoni, eşzamanlı agonist-antagonist kasılmaların oluşturduğu bükücü/döndürücü hareket ve anormal postürlerle seyreder; dokunma ile geçici rahatlama duyusal hiledir. 📚 Textbook: Fokal, segmental veya jeneralize olabilir; blefarospazm, servikal, oromandibular ve görev-özgül distoniler tipik örneklerdir. Çocuk ya da genç erişkinde distoniyle tremor/rijidite varsa Wilson hastalığı için bakır, seruloplazmin ve göz muayenesi düşünülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dopa yanıtlı distonide erken tanı önemlidir; genç başlangıçlı distonide levodopa denemesi ve sekonder neden taraması gerekir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Distoniyi istemsiz, tekrarlayan bükücü/döndürücü kasılmalar ve geçici ya da kalıcı anormal postürlerle tanımlar; agonist ve antagonist kasların eşzamanlı etkinleşmesini, uykuda azalabilmesini ve dokunmayla rahatlamayı (duyusal hile) belirtir.\nKlinik açıklama: Muayenede etkilenen vücut bölgesini, hareketin yönünü, sürekliliğini, görevle ilişkisini ve ağrıyı kaydedin. Servikal distonide başın belirli yöne çekilmesi, yazıcı krampında yalnızca yazı sırasında ortaya çıkan kasılma örnektir. Hafifçe yüze dokunma gibi bir duyusal hile distonik duruşu geçici azaltabilir.\nArka plan bilgisi: Fokal, segmental veya yaygın dağılım; başlangıç yaşı ve görev-özgüllük neden araştırmasını ve tedavi hedefini değiştirir. Fokal distonilerde botulinum toksin seçilmiş kaslara verilerek aşırı kasılma azaltılabilir.\nGüncel fark: Distoni tek bir hastalık değil, hareket fenomenidir; genç başlangıçta sekonder/metabolik nedenleri, özellikle Wilson hastalığını dışlamadan yalnızca semptomatik tedaviye yönelmeyin.",
+      "keep": [
+        "Distoninin klinik tarifi yön, görev, vücut dağılımı ve duyusal hileyi içermelidir."
+      ],
+      "exam": [
+        "Bükücü/döndürücü örüntülü kasılma ve duyusal hile distoniyi tanımaya yardım eder; görev ve dağılımı ayrıca tanımla."
+      ]
     },
     {
       "n": 26,
-      "title": "DİSTONİ",
+      "title": "Distoni Alt Tipleri ve Dopa Yanıtlı Distoni",
       "slideText": "DİSTONİ\n⦿İdiyopatik distoni \n⦿Dopa yanıtlı Distoni(SEGAWA \nhastalığı)Diurnal dalgalanma,dopa yanıtı \n⦿Fokal \nDistoniler,blefarospazm,oromandibuloli\nngual distoni,larengeal \ndistoni,hemifasyal spazm \n⦿Eyleme yönelik distoni,yazıcı \nkrampı,HFS",
-      "teaching": "📌 Slaytta: İdiyopatik distoni; Dopa yanıtlı Distoni(SEGAWA; hastalığı)Diurnal dalgalanma,dopa yanıtı; Fokal; Distoniler,blefarospazm,oromandibuloli; ngual distoni,larengeal; distoni,hemifasyal spazm; Eyleme yönelik distoni,yazıcı; krampı,HFS. Klinik yorum: Distoni, eşzamanlı agonist-antagonist kasılmaların oluşturduğu bükücü/döndürücü hareket ve anormal postürlerle seyreder; dokunma ile geçici rahatlama duyusal hiledir. 📚 Textbook: Fokal, segmental veya jeneralize olabilir; blefarospazm, servikal, oromandibular ve görev-özgül distoniler tipik örneklerdir. Çocuk ya da genç erişkinde distoniyle tremor/rijidite varsa Wilson hastalığı için bakır, seruloplazmin ve göz muayenesi düşünülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dopa yanıtlı distonide erken tanı önemlidir; genç başlangıçlı distonide levodopa denemesi ve sekonder neden taraması gerekir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: İdiyopatik distoni, dopa yanıtlı (Segawa) distoni, fokal kraniyal/larengeal distoniler ve yazıcı krampı gibi göreve özgü distonileri örnekler; hemifasiyal spazmı da listeler.\nKlinik açıklama: Segawa distonisi çocuklukta başlayan, gün içinde kötüleşebilen ve levodopaya belirgin yanıt verebilen tabloda akla gelir. Bu nedenle genç kişide bacak distonisi, ayak içe dönmesi veya gün sonuna doğru artan yürüme bozukluğu varsa kısa süreli yorgunluk diye geçiştirmeden değerlendirin.\nArka plan bilgisi: Blefarospazm göz çevresini, oromandibular distoni çene/dil-yüz kaslarını, larengeal distoni sesi etkiler; yazıcı krampı belirli motor göreve bağlıdır. Fenotipe göre botulinum toksin, rehabilitasyon veya ilaç düşünülür.\nGüncel fark: Hemifasiyal spazm fasiyal sinir kaynaklı bir hiperkinetik bozukluktur; her kaynak sınıflamasında distoni alt tipi sayılmaz. Belirti adını ve anatomik dağılımı tanıdan ayrı tutun.",
+      "keep": [
+        "Distoni alt tipi, etkilenen bölge ve görevle ilişkiye göre ayrılır; hemifasiyal spazmı ayrıca sınıflandır."
+      ],
+      "exam": [
+        "Diurnal dalgalanma gösteren çocukluk distonisinde tedavi edilebilir Segawa hastalığı ve levodopa yanıtı düşünülür."
+      ]
     },
     {
       "n": 27,
-      "title": "DİSTONİ",
+      "title": "Wilson Hastalığı: Distoninin Tedavi Edilebilir Nedeni",
       "slideText": "DİSTONİ\n⦿Wilson Hastalığı:Çocukluk \nçağında(10-20yaş) başlar,bakır \nmetabolizma bozukluğu nedeniyle \ntremor,distoni,rigidite,akinezi. \n⦿Kayser-Fleischer halkası ,yarık lamba \ntestiyle saptanır. \n⦿Kanda bakır yüksek,seruloplazmin \ndüşük. \n⦿Tedavide D penisilamin kullanılır.",
-      "teaching": "📌 Slaytta: Wilson Hastalığı:Çocukluk; çağında(10-20yaş) başlar,bakır; metabolizma bozukluğu nedeniyle; tremor,distoni,rigidite,akinezi.; Kayser-Fleischer halkası ,yarık lamba; testiyle saptanır.; Kanda bakır yüksek,seruloplazmin; düşük. Klinik yorum: Distoni, eşzamanlı agonist-antagonist kasılmaların oluşturduğu bükücü/döndürücü hareket ve anormal postürlerle seyreder; dokunma ile geçici rahatlama duyusal hiledir. 📚 Textbook: Fokal, segmental veya jeneralize olabilir; blefarospazm, servikal, oromandibular ve görev-özgül distoniler tipik örneklerdir. Çocuk ya da genç erişkinde distoniyle tremor/rijidite varsa Wilson hastalığı için bakır, seruloplazmin ve göz muayenesi düşünülür. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dopa yanıtlı distonide erken tanı önemlidir; genç başlangıçlı distonide levodopa denemesi ve sekonder neden taraması gerekir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Çocukluk/ergenlik başlangıçlı tremor, distoni, rijidite veya akinezinin bakır metabolizması bozukluğuyla ilişkisini; Kayser–Fleischer halkasını, seruloplazmin/bakır değerlendirmesini ve şelasyon tedavisini vurgular.\nKlinik açıklama: Genç bir kişide yeni hareket bozukluğuna davranış veya karaciğer bulguları eşlik ediyorsa Wilson hastalığı mutlaka araştırılmalıdır. Tanı tek bir serum bakır değerine dayanmaz: klinik, yarık lamba muayenesi, seruloplazmin, 24 saatlik idrar bakırı ve gerektiğinde genetik/karaciğer değerlendirmesi birleştirilir.\nArka plan bilgisi: ATP7B bozukluğu bakırın safra yoluyla atılımını aksatır; karaciğer ve bazal ganglionların etkilenmesi hem sistemik hem nörolojik bulgulara yol açabilir. Şelasyon ve çinko gibi tedaviler uzman gözetiminde, uzun süreli izlemle yürütülür.\nGüncel fark: “Kanda bakır yüksek, seruloplazmin düşük” her olguda zorunlu bir ikili değildir; normal tek sonuç klinik şüpheyi otomatik dışlamaz. D-penisilamin tek seçenek değildir ve tedavi seçimi bireyselleştirilir.",
+      "keep": [
+        "Wilson hastalığı nörolojik hareket bozukluğunun tedavi edilebilir sistemik bir nedenidir."
+      ],
+      "exam": [
+        "Genç başlangıçlı distonide Wilson için klinik, göz muayenesi ve uygun bakır testlerini birlikte değerlendir."
+      ]
     },
     {
       "n": 28,
-      "title": "KORE VE BALLİSİM",
+      "title": "Kore ve Ballizm: Hareketin Biçimi",
       "slideText": "KORE VE BALLİSİM\n⦿Aritmik,hızlı,sıçrayıcı veya akıcı,basit \nveya kompleks özellikte \n⦿Kore \n• Genellikle ekstremitelerin distalini tutar \n• Küçük amplitüdlü \n⦿Ballizm \n• Amplitüdü büyüktür. \n• Ekstremitelerin proksimalini tutar.",
-      "teaching": "📌 Slaytta: Aritmik,hızlı,sıçrayıcı veya akıcı,basit; veya kompleks özellikte; Kore; Genellikle ekstremitelerin distalini tutar; Küçük amplitüdlü; Ballizm; Amplitüdü büyüktür.; Ekstremitelerin proksimalini tutar. Klinik yorum: Kore kısa, düzensiz ve akıcı/sıçrayıcı hareketlerdir; ballizmde amplitüd artar ve çoğunlukla proksimal ekstremite savrulmaları görülür. 📚 Textbook: Huntington hastalığı otozomal dominant HTT CAG tekrar genişlemesiyle kore, davranış değişikliği ve yürütücü işlev kaybına yol açar; genetik danışmanlık öngörücü testten önce gerekir. Sydenham koresi A grubu streptokok sonrası çocuklarda ortaya çıkabilir; nöroakantositozda akantositler ve VPS13A/korein araştırılır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Huntington'da test sonucu aile üyelerine de yansır; prediktif ve prenatal testler gönüllülük, psikolojik danışmanlık ve genetik mahremiyetle yürütülmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Koreyi aritmik, küçük amplitüdlü, distal ve akıcı/sıçrayıcı; ballizmi ise büyük amplitüdlü ve çoğunlukla proksimal savrulmalar olarak karşılaştırır.\nKlinik açıklama: Korede hareketler düzensizdir, bir bölgeden diğerine akabilir ve hasta bunları kısa süreli amaçlı bir harekete katıp saklamaya çalışabilir. Ballizmde omuz/kalçadan başlayan geniş savrulmalar düşme ve yaralanma riski yaratır; ani başlangıçlı hemiballizmde karşı taraf subtalamik çekirdek/damar olayı araştırılır.\nArka plan bilgisi: “Kore” bir fenomen tanımıdır; yaşa göre ilaç, metabolik/otoimmün nedenler, akut romatizmal ateş ve kalıtsal dejenerasyonlar gözden geçirilir. Huntington, Sydenham koresi ve nöroakantositoz aynı kore spektrumunda farklı neden ve klinik örüntülerdir.\nGüncel fark: Yalnızca hareketin akıcı görünmesine dayanarak Huntington tanısı konmaz; başlangıç hızı, aile öyküsü, biliş/ruh sağlığı ve nörolojik muayene etiyolojiyi belirler.",
+      "keep": [
+        "Önce hareket fenomenini tanımla; kore ve ballizm etiyoloji değil, klinik hareket adlarıdır."
+      ],
+      "exam": [
+        "Kore küçük ve düzensiz/akıcıdır; ballizmde proksimal büyük amplitüdlü savrulmalar baskındır."
+      ]
     },
     {
       "n": 29,
-      "title": "HUNTİNGTON HASTALIĞI",
+      "title": "Huntington Hastalığı",
       "slideText": "HUNTİNGTON HASTALIĞI\n⦿KLİNİK ÖZELLİKLER \n⦿Korenin baskın olduğu hareket bozukluğu \n• Kore,distoni,parkinsonizm \n⦿Psikiyatrik bulgular \n⦿Demans \n⦿Herediter nörodejeneratif hastalık \n⦿Otozomal dominant geçişli \n⦿Çoğunlukla 4 ve 5. dekatta  \n⦿Kesin tanısı huntingtin geninde CAG \ntekrar sayısında artışın gösterilmesi ile \n⦿Prediktif ve prenatal tanı mümkündür.",
-      "teaching": "📌 Slaytta: KLİNİK ÖZELLİKLER; Korenin baskın olduğu hareket bozukluğu; Kore,distoni,parkinsonizm; Psikiyatrik bulgular; Demans; Herediter nörodejeneratif hastalık; Otozomal dominant geçişli; Çoğunlukla 4 ve 5. dekatta. Klinik yorum: Kore kısa, düzensiz ve akıcı/sıçrayıcı hareketlerdir; ballizmde amplitüd artar ve çoğunlukla proksimal ekstremite savrulmaları görülür. 📚 Textbook: Huntington hastalığı otozomal dominant HTT CAG tekrar genişlemesiyle kore, davranış değişikliği ve yürütücü işlev kaybına yol açar; genetik danışmanlık öngörücü testten önce gerekir. Sydenham koresi A grubu streptokok sonrası çocuklarda ortaya çıkabilir; nöroakantositozda akantositler ve VPS13A/korein araştırılır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Huntington'da test sonucu aile üyelerine de yansır; prediktif ve prenatal testler gönüllülük, psikolojik danışmanlık ve genetik mahremiyetle yürütülmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Huntington hastalığında koreye distoni/parkinsonizm, psikiyatrik bulgular ve demansın eşlik edebileceğini; otozomal dominant kalıtımı, sık erişkin başlangıcını ve HTT geninde CAG tekrar artışını gösterir.\nKlinik açıklama: Bazal ganglion devrelerinin ilerleyici dejenerasyonu istemsiz hareketin yanında planlama, yargılama ve davranışta değişiklik yapar. Aile öyküsünde birden çok kuşakta benzer hastalık bulunabilir; negatif aile öyküsü eksik bilgi, erken ölüm veya yeni varyant olasılığı nedeniyle kesin dışlama değildir.\nArka plan bilgisi: Tanı klinikle birlikte HTT CAG tekrar testine dayanır. Belirtisiz erişkinde öngörücü test, kişinin bilgilendirilmiş ve gönüllü kararı, genetik danışmanlık ve psikolojik destekle yürütülür; sonuç akrabaları da etkileyebilir.\nGüncel fark: Prenatal/öngörücü test teknik olarak mümkün olsa da rutin tarama değildir; aile planlaması ve mahremiyet hakkında uzman genetik danışmanlık gerekir. Tedavi işlev, ruh sağlığı ve bakım gereksinimine göre planlanır.",
+      "keep": [
+        "Kore Huntington'un tek bulgusu değildir; genetik test öncesi danışmanlık ve gönüllü karar önemlidir."
+      ],
+      "exam": [
+        "Huntington: otozomal dominant HTT CAG tekrar genişlemesi; motor, bilişsel ve psikiyatrik alanlar birlikte etkilenir."
+      ]
     },
     {
       "n": 30,
-      "title": "SYNDENHAM KORESİ",
+      "title": "Sydenham Koresi",
       "slideText": "SYNDENHAM KORESİ\n⦿(Romatik kore,st.vidus dansı,kore minör) \n• Akut romatizmal ateşin majör kriterlerinden \nbiri(A grubu streptokok) \n⦿Genellikle 5-15 yaş arasında K>E \n⦿Kore ani veya basamaksal olarak başlar \nve hızla jeneralize olma eğilimindedir. \n⦿En şiddetli ilk 3-6 ay,genellikle 6-9 ay \niçinde düzelir.",
-      "teaching": "📌 Slaytta: (Romatik kore,st.vidus dansı,kore minör); Akut romatizmal ateşin majör kriterlerinden; biri(A grubu streptokok); Genellikle 5-15 yaş arasında K>E; Kore ani veya basamaksal olarak başlar; ve hızla jeneralize olma eğilimindedir. (slayttaki sayısal değerler: 3-6, 6-9). Klinik yorum: Kore kısa, düzensiz ve akıcı/sıçrayıcı hareketlerdir; ballizmde amplitüd artar ve çoğunlukla proksimal ekstremite savrulmaları görülür. 📚 Textbook: Huntington hastalığı otozomal dominant HTT CAG tekrar genişlemesiyle kore, davranış değişikliği ve yürütücü işlev kaybına yol açar; genetik danışmanlık öngörücü testten önce gerekir. Sydenham koresi A grubu streptokok sonrası çocuklarda ortaya çıkabilir; nöroakantositozda akantositler ve VPS13A/korein araştırılır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Huntington'da test sonucu aile üyelerine de yansır; prediktif ve prenatal testler gönüllülük, psikolojik danışmanlık ve genetik mahremiyetle yürütülmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Çoğunlukla çocuklarda görülen Sydenham koresini, A grubu streptokok enfeksiyonu sonrası akut romatizmal ateşin nörolojik majör bulgularından biri olarak açıklar.\nKlinik açıklama: Kore ani ya da günler içinde gelişebilir; el yazısı, yüz hareketleri, konuşma ve ince motor kontrol bozulabilir. Çocukta eşlik eden kalp üfürümü, artrit, ateş öyküsü ve davranış değişikliğini sorgulayın; romatizmal kalp hastalığı açısından değerlendirme hareket bulgusundan bağımsız olarak önemlidir.\nArka plan bilgisi: Poststreptokokal otoimmün süreç bazal ganglion ağlarını etkiler. Tanı klinik seyir ve akut romatizmal ateş değerlendirmesiyle konur; streptokok kanıtı, kardiyak inceleme ve uzun dönem sekonder profilaksi gereksinimi uzman ekipçe ele alınır.\nGüncel fark: Slayttaki yaş ve düzelme süreleri tipik aralıklardır, her çocukta aynı seyir beklenmez. Hareket bozukluğu düzeliyor olsa bile kalp tutulumu ve yeniden enfeksiyondan korunma planı ihmal edilmemelidir.",
+      "keep": [
+        "Sydenham koresi kalp ve romatizmal ateş değerlendirmesini gerektiren poststreptokokal çocukluk çağı kore nedenidir."
+      ],
+      "exam": [
+        "Çocukta yeni kore ve yakın streptokok öyküsü Sydenham koresi/akut romatizmal ateşi düşündürür; kardiyak değerlendirme de gerekir."
+      ]
     },
     {
       "n": 31,
-      "title": "NÖROAKANTOSİTOZ",
+      "title": "Nöroakantositoz",
       "slideText": "NÖROAKANTOSİTOZ\n⦿Kore, distoni, parkinsonizm, oromandibuler \ndiskineziler, motor ve vokal tikler gibi zengin \nnörolojik bulguların eşlik ettiği nadir \nnörodejeneratif bir hastalıktır..  \n⦿3. veya 4. onyılda başlar... \n⦿Periferik yaymadaki akantosit sayısının \nartışına bağlı olarak tanı koyulur. \nHastalığa VPS13A genindeki mutasyon neden \nolur..  \n⦿Western blot ile eritrosit membranında korein \nproteinin olmadığının gösterilmesi kesin \ntanıyı koydurmaktadır.  Kesin tedavisi yoktur.",
-      "teaching": "📌 Slaytta: Kore, distoni, parkinsonizm, oromandibuler; diskineziler, motor ve vokal tikler gibi zengin; nörolojik bulguların eşlik ettiği nadir; nörodejeneratif bir hastalıktır..; 3. veya 4. onyılda başlar. Klinik yorum: Kore kısa, düzensiz ve akıcı/sıçrayıcı hareketlerdir; ballizmde amplitüd artar ve çoğunlukla proksimal ekstremite savrulmaları görülür. 📚 Textbook: Huntington hastalığı otozomal dominant HTT CAG tekrar genişlemesiyle kore, davranış değişikliği ve yürütücü işlev kaybına yol açar; genetik danışmanlık öngörücü testten önce gerekir. Sydenham koresi A grubu streptokok sonrası çocuklarda ortaya çıkabilir; nöroakantositozda akantositler ve VPS13A/korein araştırılır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Huntington'da test sonucu aile üyelerine de yansır; prediktif ve prenatal testler gönüllülük, psikolojik danışmanlık ve genetik mahremiyetle yürütülmelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Nöroakantositozda kore, distoni, parkinsonizm, oromandibular diskinezi ve tiklerin bir arada bulunabileceğini; erişkin başlangıcı, VPS13A değişikliği, korein proteini ve akantositleri belirtir.\nKlinik açıklama: Belirgin ağız-dil hareketleri, dudak/dil ısırma, yutma güçlüğü, nöbet veya periferik nöropati koreye eşlik edebilir. Aile öyküsü çekinik kalıtım nedeniyle olmayabilir. Bu sistemik-motor birleşim, yalnızca Huntington'a odaklanmak yerine nadir nörodejeneratif ve hematolojik taklitçileri de araştırmayı gerektirir.\nArka plan bilgisi: VPS13A ilişkili hastalıkta korein eksikliği destekleyicidir; periferik yaymada akantosit oranı değişken olduğundan tek yayma ile tanı dışlanmaz veya doğrulanmaz. CK ve nörolojik değerlendirme, eritrosit incelemesi ve uygun genetik test uzman merkezde birlikte yorumlanır.\nGüncel fark: Akantositler başka durumlarda da görülebilir ve ölçüm tekniğine duyarlıdır. Tanı yalnızca “akantosit sayısı artmış” sonucuna bağlanmamalıdır; genetik/biokimyasal doğrulama gerekir.",
+      "keep": [
+        "Nöroakantositoz, koreye eşlik eden özgül sistemik ve nörolojik bulgularla Huntington'dan ayrılır."
+      ],
+      "exam": [
+        "Oral-mandibular diskinezi ve koreyle birlikte nöropati/nöbet varsa VPS13A ilişkili nöroakantositozu düşün; akantosit tek başına yeterli değildir."
+      ]
     },
     {
       "n": 32,
-      "title": "TREMOR",
+      "title": "Tremor: Fenomenolojik Tanım",
       "slideText": "TREMOR\n⦿Bir vücut parçasını hareket etttiren \nresiprokal kasların alternan veya \nsenkron kasılması sonucu oluşan \nistemsiz,ritmik osilasyonlardır.",
-      "teaching": "📌 Slaytta: Bir vücut parçasını hareket etttiren; resiprokal kasların alternan veya; senkron kasılması sonucu oluşan; istemsiz,ritmik osilasyonlardır. Klinik yorum: Tremor ritmik osilasyondur; fizyolojik tremor ince ve düşük amplitüdlü olup stres, tirotoksikoz, hipoglisemi, ilaç veya toksinle belirginleşebilir. 📚 Textbook: Esansiyel tremor genellikle iki taraflı aksiyon/postür tremorudur, elleri etkiler ve bazen baş/seste görülür; sunumdaki 4–12 Hz aralığı geniştir. İşlev kaybı, aile öyküsü, alkol yanıtı ve eşlik eden parkinsonizm tanıyı yönlendirir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Esansiyel tremoru yalnızca istirahatte kaybolmasına göre tanımlamayın; güncel sınıflama eşlik eden bulgulara göre ET-plus ayrımını da kullanır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Tremoru, vücut bölümünü hareket ettiren resiprokal kasların dönüşümlü ya da eşzamanlı kasılmasıyla ortaya çıkan istemsiz, ritmik salınım olarak tanımlar.\nKlinik açıklama: Tremorun ayırt edici çekirdeği düzenli osilasyondur. Muayenede istirahat, postür sürdürme, hedefli eylem ve hedefe yaklaşma koşullarını ayrı ayrı gözleyin; frekans, amplitüd, simetri ve etkilenen bölgeyi not edin. Böylece gözlenen olayı önce “tremor” olarak tarif edip sonra olası kaynağı tartışırsınız.\nArka plan bilgisi: Tremor ritmik olduğu için kısa ve şimşek benzeri miyoklonustan; akıcı, düzensiz koreden ayrılır. Aynı hastada farklı aktivasyon koşullarında birden fazla bileşen bulunabilir, örneğin istirahat tremoruna postüral yeniden belirme eşlik edebilir.\nGüncel fark: Sıklık tek başına hastalığı belirlemez; klinik sınıflamada aktivasyon koşulu, eşlik eden nörolojik bulgular ve zaman içindeki seyir birlikte kullanılır.",
+      "keep": [
+        "Önce hareketin ritmik salınım olup olmadığını ve hangi koşulda ortaya çıktığını belirle."
+      ],
+      "exam": [
+        "Tremor ritmik osilasyondur; aktivasyon koşulunu ve düzenliliğini yazarak miyoklonus/koreden ayır."
+      ]
     },
     {
       "n": 33,
-      "title": "TREMOR",
+      "title": "Fizyolojik ve Artmış Fizyolojik Tremor",
       "slideText": "TREMOR\nEtiyoloji ve fizyolojik belirtilere göre \nFizyolojik tremor \n• Normal kas kasılmalarına bağlı \n• 10-12 hz,düşük genlikli,postural tremor \n• Aksiyonda ve istirahatte görülmez. \n• İnce işlerle uğraşanlarda daha çok göze çarpar. \n• Mental nedenler(anksiyete,stres,yorgunluk) \n• Metabolik nedenler(ateş,tirotoksikoz,hipoglisemi) \n• İlaçlar(nöroleptikler,beta adrenerjik agonistler,valproik \nasit,lityum,steroidler,dopaminagonistleri,antidepresanl\nar \n• Toksinler(civa,kurşun,arsenik) \n• Bazı gıda maddeleri(kafein) \n●Artmış fizyolojik tremora yol açar.",
-      "teaching": "📌 Slaytta: Etiyoloji ve fizyolojik belirtilere göre; Fizyolojik tremor; Normal kas kasılmalarına bağlı; 10-12 hz,düşük genlikli,postural tremor; Aksiyonda ve istirahatte görülmez.; İnce işlerle uğraşanlarda daha çok göze çarpar. Klinik yorum: Tremor ritmik osilasyondur; fizyolojik tremor ince ve düşük amplitüdlü olup stres, tirotoksikoz, hipoglisemi, ilaç veya toksinle belirginleşebilir. 📚 Textbook: Esansiyel tremor genellikle iki taraflı aksiyon/postür tremorudur, elleri etkiler ve bazen baş/seste görülür; sunumdaki 4–12 Hz aralığı geniştir. İşlev kaybı, aile öyküsü, alkol yanıtı ve eşlik eden parkinsonizm tanıyı yönlendirir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Esansiyel tremoru yalnızca istirahatte kaybolmasına göre tanımlamayın; güncel sınıflama eşlik eden bulgulara göre ET-plus ayrımını da kullanır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Fizyolojik tremorun düşük amplitüdlü, postür sırasında görülebilen normal kas salınımı olduğunu; ince işlerde fark edilir hale geldiğini ve stres/anksiyete, yorgunluk, ateş, tirotoksikoz, hipoglisemi, ilaç, toksin ve kafeinle artabileceğini listeler.\nKlinik açıklama: Kişi normalde tremoru fark etmeyebilir; adrenerjik uyarı veya metabolik/ilaç etkisi amplitüdü artırıp yazma, bardak tutma gibi görevlerde görünür kılar. Yeni başlayan artmış tremorda zaman ilişkisini, kafein/enerji içeceğini ve reçeteli-reçetesiz ilaçları sorun; klinik ipucuna göre glukoz, tiroid ve diğer metabolik nedenleri değerlendirin.\nArka plan bilgisi: Bu tremor çoğunlukla postür/eylemde ince ve hızlıdır; Parkinson istirahat tremorundan ve esansiyel tremor sendromundan ayrılmalıdır. Tetikleyicinin düzeltilmesi çoğu kez doğrudan tremor ilacı vermekten daha akılcıdır.\nGüncel fark: Slayttaki 10–12 Hz aralığı yaklaşık eğitim bilgisidir. Frekans ölçümü klinikte tek başına tanı koydurmaz; “istirahatte ve eylemde hiç görülmez” gibi kesin ifadeler yerine aktivasyon koşulunu muayenede tarif edin.",
+      "keep": [
+        "Stres, kafein, ilaç ve metabolik durum fizyolojik tremorun görünürlüğünü artırabilir."
+      ],
+      "exam": [
+        "İnce postür/eylem tremoru ve fizyolojik tetikleyiciler artmış fizyolojik tremoru düşündürür; önce nedeni gözden geçir."
+      ]
     },
     {
       "n": 34,
-      "title": "TREMOR",
+      "title": "Esansiyel Tremor: Tanı ve Klinik Yönetim",
       "slideText": "TREMOR\nEsansiyel tremor \n• Asimetrik ve postural tremor olarak \nunilateral başlar,zamanla karşı tarafa yayılır \n• Daima bilateraldir. \n• Aksiyonla artıp,istirahatte geçer. \n• Frekansı genelde hızlıdır(4-12hz) \n• Hastaların yarısından fazlasında penetransı \ndeğişken aile öyküsü \n• Hayat kalitesini önemli ölçüde bozar.",
-      "teaching": "📌 Slaytta: Esansiyel tremor; Asimetrik ve postural tremor olarak; unilateral başlar,zamanla karşı tarafa yayılır; Daima bilateraldir.; Aksiyonla artıp,istirahatte geçer.; Frekansı genelde hızlıdır(4-12hz). Klinik yorum: Tremor ritmik osilasyondur; fizyolojik tremor ince ve düşük amplitüdlü olup stres, tirotoksikoz, hipoglisemi, ilaç veya toksinle belirginleşebilir. 📚 Textbook: Esansiyel tremor genellikle iki taraflı aksiyon/postür tremorudur, elleri etkiler ve bazen baş/seste görülür; sunumdaki 4–12 Hz aralığı geniştir. İşlev kaybı, aile öyküsü, alkol yanıtı ve eşlik eden parkinsonizm tanıyı yönlendirir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Esansiyel tremoru yalnızca istirahatte kaybolmasına göre tanımlamayın; güncel sınıflama eşlik eden bulgulara göre ET-plus ayrımını da kullanır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Esansiyel tremoru eylem/postür sırasında artan, zamanla karşı kola yayılabilen, işlevi bozabilen tremor olarak sunar; değişken aile öyküsü ve yaklaşık 4–12 Hz aralığını verir.\nKlinik açıklama: Hastadan yazma, kaşık kullanma, su dökme ve kolları öne uzatma görevlerini isteyin. İlk fark edilen taraf asimetrik olabilir; ancak güncel MDS sendrom tanımı tipik olarak en az üç yıldır süren bilateral üst ekstremite aksiyon tremoruna dayanır. Baş/ses tremoru eşlik edebilir. Aile öyküsü ve alkolle geçici azalma destekleyebilir ama tanı ölçütü değildir.\n| Özellik | Esansiyel tremor | Parkinson tremoru |\n|---|---|---|\n| Belirgin koşul | Postür/eylem; yazma, taşıma | Gevşek uzuvda istirahat |\n| Dağılım | Genellikle iki üst ekstremite; baş/ses olabilir | Sıklıkla asimetrik başlangıç |\n| Tanı yaklaşımı | Klinik fenomenoloji ve eşlik eden bulgular | Bradikinezi + rijidite veya istirahat tremoru |\nArka plan bilgisi: Belirti hafifse eğitim, tetikleyici azaltma ve işlev hedefi yeterli olabilir. Günlük yaşamı bozan el tremorunda propranolol veya primidon ilk seçenekler arasındadır; astım/bradikardi, sedasyon, düşme ve eşlik eden hastalıklar seçimi değiştirir. Dirençli ağır tremorda topiramat, botulinum toksin veya seçilmiş olguda VIM-DBS/odaklı ultrason uzmanla değerlendirilir.\nGüncel fark: Eşlik eden hafif nörolojik bulgu varsa ET-plus sınıflaması düşünülür; istirahatte tremorun kaybolması tek başına ET tanısı koydurmaz.",
+      "keep": [
+        "Esansiyel tremoru eylemde göster; aile öyküsü veya alkol yanıtını tanı ölçütü gibi kullanma."
+      ],
+      "exam": [
+        "Esansiyel tremor tanısı bilateral üst ekstremite aksiyon tremoru ve süre/klinik bağlamla konur; tedavi işlev kaybına ve eşlik eden risklere göre seçilir."
+      ]
     },
     {
       "n": 35,
-      "title": "TİK BOZUKLUKLARI",
+      "title": "Tikler: Temel Fenomenoloji",
       "slideText": "TİK BOZUKLUKLARI\n⦿İstemli olarak kısa sürede bastırılabilir. \n⦿İçten gelen dayanılmaz bir hareket etme \nisteği \n⦿İstemsiz hareket \n• Kısa \n• Ritmik olmayan \n• Sterotipik \n• Normal hareket zemininde bir veya birkaç kas \ngrubunu turtan \n• Ani \n⦿İstemsiz hareketler(motor tik) \n⦿İstemsiz sesler,(vokal tik)",
-      "teaching": "📌 Slaytta: İstemli olarak kısa sürede bastırılabilir.; İçten gelen dayanılmaz bir hareket etme; isteği; İstemsiz hareket; Kısa; Ritmik olmayan; Sterotipik; Normal hareket zemininde bir veya birkaç kas; grubunu turtan; Ani. Klinik yorum: Tikler ani, kısa, stereotipik motor hareket ya da vokal seslerdir; çoğu geçici olarak baskılanabilir ve öncesinde dürtü hissi bulunabilir. 📚 Textbook: Tourette sendromunda çocukluk başlangıçlı çoklu motor tiklerle birlikte en az bir vokal tik hastalık seyri içinde görülür ve belirtiler bir yıldan uzun sürer; eşlik eden DEHB ve obsesif-kompulsif belirtiler işlev kaybını artırabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Koprolali Tourette için zorunlu değildir ve hastaların azınlığında görülür; tikler istemli davranış ya da kötü tutum olarak etiketlenmemelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Tikleri kısa, ani, ritmik olmayan, stereotipik motor hareket veya istemsiz ses olarak tanımlar; çoğunun kısa süre bastırılabildiğini ve öncesinde hareket etme dürtüsü olabileceğini belirtir.\nKlinik açıklama: Tikler stres/yorgunlukla artıp dikkat başka yöne çevrilince azalabilir; bastırma geçici olduğu için hastayı “isteyerek yapıyor” diye yorumlamak yanlıştır. Muayenede önsezi, bastırma sonrası rahatlama, başlangıç yaşı ve hareketin tekrar örüntüsünü sorun.\nArka plan bilgisi: Tik, kore gibi düzensiz akan hareketten ve daha uzun süreli sabit stereotipiden farklıdır. Tik bozukluklarının sınıflaması motor/vokal tip, başlangıç yaşı ve süreye göre yapılır; DEHB ve obsesif-kompulsif belirtiler sık eşlik edebilir.\nGüncel fark: Tourette tanısı için koprolali gerekmez. Eğitim, davranışsal müdahale (ör. kapsamlı davranışsal tik müdahalesi) ve işlevi belirgin etkileyen olguda ilaç seçenekleri şiddet ve eş tanılara göre değerlendirilir.",
+      "keep": [
+        "Bastırılabilirlik ve önsezi tik fenomenolojisini anlamaya yardım eder; tikler istemli davranış sayılmaz."
+      ],
+      "exam": [
+        "Tik: kısa, stereotipik, ritmik olmayan ve çoğu kez önsezili/bastırılabilir hareket veya sestir."
+      ]
     },
     {
       "n": 36,
-      "title": "TİK BOZUKLUKLARI",
+      "title": "Basit Motor ve Vokal Tikler",
       "slideText": "TİK BOZUKLUKLARI\n⦿Basit tikler \n⦿Motor tikler \n• Göz kırpma,göz kayması,sırıtma,ağız \naçma,omuz silkme \n• Vokal tikler \n●İlkel sesler,boğaz temizleme,burun çekme",
-      "teaching": "📌 Slaytta: Basit tikler; Motor tikler; Göz kırpma,göz kayması,sırıtma,ağız; açma,omuz silkme; Vokal tikler; ●İlkel sesler,boğaz temizleme,burun çekme. Klinik yorum: Tikler ani, kısa, stereotipik motor hareket ya da vokal seslerdir; çoğu geçici olarak baskılanabilir ve öncesinde dürtü hissi bulunabilir. 📚 Textbook: Tourette sendromunda çocukluk başlangıçlı çoklu motor tiklerle birlikte en az bir vokal tik hastalık seyri içinde görülür ve belirtiler bir yıldan uzun sürer; eşlik eden DEHB ve obsesif-kompulsif belirtiler işlev kaybını artırabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Koprolali Tourette için zorunlu değildir ve hastaların azınlığında görülür; tikler istemli davranış ya da kötü tutum olarak etiketlenmemelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Basit motor tiklere göz kırpma, göz kaydırma, yüz buruşturma, ağzı açma ve omuz silkme; basit vokal tiklere boğaz temizleme ve burun çekme örneklerini verir.\nKlinik açıklama: “Basit” sözcüğü tek bir kas grubu veya kısa ses patlamasını anlatır; şiddetin hafif olduğu veya kişinin kontrol edebildiği anlamına gelmez. Sıklık ve vücut bölgesi zamanla değişebilir, belirti bir dönem azalıp başka tik belirginleşebilir.\nArka plan bilgisi: Basit tikler çoğunlukla çocuklukta başlar. Göz kırpma yeni başladıysa göz irritasyonu, görme kusuru veya ilaç etkisi gibi taklitçiler; ses tikinde üst solunum yolu/alerji gibi nedenler de klinik bağlamda sorgulanır. Tik uzun süreli baskılandığında rahatsızlık artabilir.\nGüncel fark: Çocuğu sürekli “yapma” diye uyarmak tikleri ortadan kaldırmaz ve kaygıyı artırabilir. Tedavi kararı belirti yükü, okul/yaşam etkisi ve eşlik eden DEHB/OKB'ye göre verilir.",
+      "keep": [
+        "Göz kırpma/omuz silkme ve boğaz temizleme/burun çekme basit motor ve vokal tik örnekleridir."
+      ],
+      "exam": [
+        "Basit tikler tek, kısa motor hareket veya seslerdir; örnekleri kompleks tik dizileriyle karıştırma."
+      ]
     },
     {
       "n": 37,
-      "title": "⦿Kompleks tikler",
+      "title": "Kompleks Tikler",
       "slideText": "⦿Kompleks tikler \n⦿Motor tikler: \n⦿Dokunma,  \n⦿Koklama, \n⦿El çırpma,  \n⦿Ekopraksi(aynı hareketi tekrarlama) \n⦿Koproraksi(küfür şeklinde hareketler) \n⦿Vokal tikler \n⦿Şarkı söyleme,  \n⦿Islık çalma,  \n⦿Ekokali, \n⦿Palilali (kendi söylediklerini tekrar etme) \n⦿Koprolali (küfür etme).",
-      "teaching": "📌 Slaytta: Motor tikler; Dokunma; Koklama; El çırpma; Ekopraksi(aynı hareketi tekrarlama); Koproraksi(küfür şeklinde hareketler); Vokal tikler; Şarkı söyleme; Islık çalma; Ekokali; Palilali (kendi söylediklerini tekrar etme). Klinik yorum: Tikler ani, kısa, stereotipik motor hareket ya da vokal seslerdir; çoğu geçici olarak baskılanabilir ve öncesinde dürtü hissi bulunabilir. 📚 Textbook: Tourette sendromunda çocukluk başlangıçlı çoklu motor tiklerle birlikte en az bir vokal tik hastalık seyri içinde görülür ve belirtiler bir yıldan uzun sürer; eşlik eden DEHB ve obsesif-kompulsif belirtiler işlev kaybını artırabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Koprolali Tourette için zorunlu değildir ve hastaların azınlığında görülür; tikler istemli davranış ya da kötü tutum olarak etiketlenmemelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Dokunma, koklama ve el çırpma gibi kompleks motor tikleri; ekopraksi, ekolali, palilali ve koprolali gibi tekrar/ifade biçimlerini listeler.\nKlinik açıklama: Kompleks tik birkaç hareketin veya sesin ardışık dizisi olduğundan dışarıdan amaçlı davranış gibi görünebilir; hasta öncesinde dürtü hissedebilir ve bir süre bastırabilir. Ekopraksi başkasının hareketini, ekolali duyulan sözü, palilali kendi söylediği sözü yinelemedir. Koprolali küfürlü söz, kopropraksi müstehcen jest örneğidir.\nArka plan bilgisi: Kompleks tikler karmaşık olsa da tik fenomenolojisinin parçasıdır; nöbet, kompulsiyon, stereotipi ve işlevsel belirtilerle ayrım için bilinç, tetiklenme, bastırılabilirlik ve önsezi sorgulanır.\nGüncel fark: Koprolali Tourette sendromunun zorunlu özelliği değildir ve çoğu hastada görülmez. Toplumda bilinen görüntü, tanı ölçütlerinin yerine geçmez; eşlik eden işlev ve ruh sağlığı yükü ayrıca değerlendirilir.",
+      "keep": [
+        "Basit tik tek hareket/sestir; kompleks tik birden fazla motor ya da vokal öğeyi diziler."
+      ],
+      "exam": [
+        "Kompleks tiklerde ekolali/ekopraksi/palilali görülebilir; koprolali Tourette tanısı için şart değildir."
+      ]
     },
     {
       "n": 38,
-      "title": "TİK BOZUKLUKLARI",
+      "title": "Tourette Sendromu ve Hiperpleksi Ayrımı",
       "slideText": "TİK BOZUKLUKLARI\n⦿Gilles de la tourette sendromu \n⦿Davranışsal ve psikiyatrik \nbozukluklar+motor ve vokal tikler \n⦿İrkilme(hiperpleksi)sendromları \n⦿Ani, beklenmedik duyusal stimulusa \n(ses, dokunma)karşı irkilme refleksi",
-      "teaching": "📌 Slaytta: Gilles de la tourette sendromu; Davranışsal ve psikiyatrik; bozukluklar+motor ve vokal tikler; İrkilme(hiperpleksi)sendromları; Ani, beklenmedik duyusal stimulusa; (ses, dokunma)karşı irkilme refleksi. Klinik yorum: Tikler ani, kısa, stereotipik motor hareket ya da vokal seslerdir; çoğu geçici olarak baskılanabilir ve öncesinde dürtü hissi bulunabilir. 📚 Textbook: Tourette sendromunda çocukluk başlangıçlı çoklu motor tiklerle birlikte en az bir vokal tik hastalık seyri içinde görülür ve belirtiler bir yıldan uzun sürer; eşlik eden DEHB ve obsesif-kompulsif belirtiler işlev kaybını artırabilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Koprolali Tourette için zorunlu değildir ve hastaların azınlığında görülür; tikler istemli davranış ya da kötü tutum olarak etiketlenmemelidir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Aynı sayfada Tourette sendromunu motor/vokal tik ve davranışsal/psikiyatrik eşlikçilerle; hiperpleksiyi ise ani, beklenmedik ses/dokunma uyaranına aşırı irkilme yanıtıyla yan yana verir. Bunlar aynı hastalık değildir.\n| Özellik | Tourette sendromu | Hiperpleksi (hiperekpleksi) |\n|---|---|---|\n| Temel olay | Çoklu motor ve vokal tik | Beklenmedik uyaranla aşırı irkilme/rijidite |\n| Öncesi | Dürtü hissi olabilir; kısa süre bastırılabilir | Ani uyaran tetikler; istemli bastırma tipik değildir |\n| Zaman örüntüsü | Tikler dalgalanır, çocuklukta başlar | Klasik kalıtsal biçim erken yaşamdan beri belirgindir |\nKlinik açıklama: Tourette için birden çok motor tik ve en az bir vokal tik, başlangıcın 18 yaş öncesi olması ve bir yıldan uzun süre önemlidir; DEHB/OKB eşlik edebilir. Hiperplekside ani ses/dokunma ile irkilme ve gövde/uzuvlarda sertleşme görülebilir; bebekte apne veya düşme/yaralanma riski varsa acil değerlendirme gerekir.\nArka plan bilgisi: Kalıtsal hiperekpleksi çoğunlukla glisin inhibitör iletimiyle ilişkili genlerdeki değişikliklerle bağlantılıdır. Nöroloji/genetik değerlendirme tanıyı destekler; klonazepam seçilmiş olguda kullanılır.\nGüncel fark: Tik önsezisi/bastırılabilirliği ile tetiklenmiş startle rijiditesini ayrı sorgulayın; hiperpleksi Tourette'in bir tiki değildir.",
+      "keep": [
+        "Önsezi ve bastırılabilir tikleri, uyaranla ortaya çıkan aşırı irkilme-rijiditeden ayır."
+      ],
+      "exam": [
+        "Tourette tik bozukluğudur; hiperpleksi ani duyusal uyaranla tetiklenen startle/sertleşme sendromudur."
+      ]
     },
     {
       "n": 39,
       "title": "MİYOKLONUS",
       "slideText": "MİYOKLONUS\n⦿Ani,kısa süreli(<100ms),şimşek çakar \ngibi hızlı \n⦿Atma,sıçrama şeklinde \n• Pozitif miyoklonus(belli kas grubunun aniden \nkasılması) \n• Negatif miyoklonus(asteriksis) \n• Bir postürü sürdüren kasların aniden \ngevşemesi",
-      "teaching": "📌 Slaytta: Ani,kısa süreli(<100ms),şimşek çakar; gibi hızlı; Atma,sıçrama şeklinde; Pozitif miyoklonus(belli kas grubunun aniden; kasılması); Negatif miyoklonus(asteriksis); Bir postürü sürdüren kasların aniden; gevşemesi. Klinik yorum: Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir. 📚 Textbook: Uykuya dalış sıçraması fizyolojik olabilir; yeni başlayan yaygın miyoklonusta ilaçlar, böbrek/karaciğer işlevi, elektrolitler, hipoksi ve nöbet/ensefalopati olasılıkları değerlendirilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Ani,kısa süreli(<100ms),şimşek çakar; gibi hızlı; Atma,sıçrama şeklinde; Pozitif miyoklonus(belli kas grubunun aniden; kasılması); Negatif miyoklonus(asteriksis); Bir postürü sürdüren kasların aniden; gevşemesi. Klinik açıklama: Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir. Arka plan bilgisi: Uykuya dalış sıçraması fizyolojik olabilir; yeni başlayan yaygın miyoklonusta ilaçlar, böbrek/karaciğer işlevi, elektrolitler, hipoksi ve nöbet/ensefalopati olasılıkları değerlendirilir. Güncel fark: Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır. Klinik bağlantı: Pozitif miyoklonus kısa kasılma, negatif tip kısa tonus kaybıdır; ikisi de nesneyi düşürme ya da sıçrama yapabilir. Fenomenin epileptik, metabolik veya ilaç ilişkili olup olmadığı klinik bağlamla araştırılır.",
+      "keep": [
+        "Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir."
+      ],
+      "exam": [
+        "Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır."
+      ]
     },
     {
       "n": 40,
       "title": "MİYOKLONUS",
       "slideText": "MİYOKLONUS\n⦿Fizyolojik miyoklonus \n• (Uykuya dalış sırasında,anksiyetede ve aşırı \negzersiz sonrasında) \n⦿Esansiyel miyoklonus \n• Miyoklonus dışında patolojik bulgu ve belirti yok \n• Alkole olumlu yanıt vermesi tipiktir. \n⦿Semptomatik miyoklonus \n• Kc yetmezliği,üremi,elektrolit dengesizliği,kafa \ntravması,hipoksik iskemik ensefalopati,(Lance \nAdams sendromu)nörodejeneratif \nhastalıklar,CNS infek,prion hastalıkları gibi \nhastalıkların seyrinde.",
-      "teaching": "📌 Slaytta: Fizyolojik miyoklonus; (Uykuya dalış sırasında,anksiyetede ve aşırı; egzersiz sonrasında); Esansiyel miyoklonus; Miyoklonus dışında patolojik bulgu ve belirti yok; Alkole olumlu yanıt vermesi tipiktir.; Semptomatik miyoklonus. Klinik yorum: Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir. 📚 Textbook: Uykuya dalış sıçraması fizyolojik olabilir; yeni başlayan yaygın miyoklonusta ilaçlar, böbrek/karaciğer işlevi, elektrolitler, hipoksi ve nöbet/ensefalopati olasılıkları değerlendirilir. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Fizyolojik miyoklonus; (Uykuya dalış sırasında,anksiyetede ve aşırı; egzersiz sonrasında); Esansiyel miyoklonus; Miyoklonus dışında patolojik bulgu ve belirti yok; Alkole olumlu yanıt vermesi tipiktir.; Semptomatik miyoklonus. Klinik açıklama: Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir. Arka plan bilgisi: Uykuya dalış sıçraması fizyolojik olabilir; yeni başlayan yaygın miyoklonusta ilaçlar, böbrek/karaciğer işlevi, elektrolitler, hipoksi ve nöbet/ensefalopati olasılıkları değerlendirilir. Güncel fark: Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır. Klinik bağlantı: Ani sıçramanın uyanıklık, uykuya dalma, eylem, uyaran ve ilaçlarla ilişkisini belirleyin; yaygınlaşma, bilinç değişikliği veya nöbet eşliği EEG ve metabolik değerlendirme gereksinimini değiştirir.",
+      "keep": [
+        "Miyoklonus, çoğu pozitif formda kasın ani kasılması; negatif formda postürü sürdüren kas aktivitesinin kısa kesilmesidir ve asteriksis örnektir."
+      ],
+      "exam": [
+        "Lance–Adams sendromu hipoksik beyin hasarı sonrası aksiyon miyoklonusudur; neden tedavisi ve EEG bağlamı göz önüne alınmalıdır."
+      ]
     },
     {
       "n": 41,
       "title": "UYKU İLE İLİŞKİLİ HAREKET",
       "slideText": "UYKU İLE İLİŞKİLİ HAREKET \nBOZUKLUKLARI\n⦿Huzursuz bacaklar sendromu(Restless \nLegs synd) \n• İstirahatte veya uykudan önce bacaklarda \ntanımlanamayan huzursuzluk hissi \n⦿Uykunun periyodik ekstremite \nHareketleri (Periodic Limb \nMovements of Sleep) \n• Uykuda özellikle ayaklarda semisimetrik \nistemsiz hareketler.",
-      "teaching": "📌 Slaytta: BOZUKLUKLARI; Huzursuz bacaklar sendromu(Restless; Legs synd); İstirahatte veya uykudan önce bacaklarda; tanımlanamayan huzursuzluk hissi; Uykunun periyodik ekstremite; Hareketleri (Periodic Limb; Movements of Sleep). Klinik yorum: Huzursuz bacaklarda istirahat ve akşam artan rahatsızlıkla hareket ettirme dürtüsü; periyodik ekstremite hareketlerinde uykuda tekrarlayan bacak hareketleri öne çıkar. 📚 Textbook: Tanı kliniktir; demir eksikliği, gebelik, böbrek hastalığı ve tetikleyici ilaçlar sorgulanır. Periyodik hareketler uyku kalitesini bozabilir ancak her hastada huzursuz bacak sendromu anlamına gelmez. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tedavi öncesi ferritin ve ilaçlar gözden geçirilir; dopamin agonistleri uzun kullanımda belirtilerin erkene yayılması/şiddetlenmesi (augmentasyon) yapabilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: BOZUKLUKLARI; Huzursuz bacaklar sendromu(Restless; Legs synd); İstirahatte veya uykudan önce bacaklarda; tanımlanamayan huzursuzluk hissi; Uykunun periyodik ekstremite; Hareketleri (Periodic Limb; Movements of Sleep). Klinik açıklama: Huzursuz bacaklarda istirahat ve akşam artan rahatsızlıkla hareket ettirme dürtüsü; periyodik ekstremite hareketlerinde uykuda tekrarlayan bacak hareketleri öne çıkar. Arka plan bilgisi: Tanı kliniktir; demir eksikliği, gebelik, böbrek hastalığı ve tetikleyici ilaçlar sorgulanır. Periyodik hareketler uyku kalitesini bozabilir ancak her hastada huzursuz bacak sendromu anlamına gelmez. Güncel fark: Tedavi öncesi ferritin ve ilaçlar gözden geçirilir; dopamin agonistleri uzun kullanımda belirtilerin erkene yayılması/şiddetlenmesi (augmentasyon) yapabilir. Klinik bağlantı: Huzursuz bacaklar uyanıklıkta duyusal dürtüyle ilişkilidir; periyodik ekstremite hareketleri uykuda gözlenen yineleyici harekettir. İkisini aynı tanı gibi kullanmayın.",
+      "keep": [
+        "Huzursuz bacaklarda istirahat ve akşam artan rahatsızlıkla hareket ettirme dürtüsü; periyodik ekstremite hareketlerinde uykuda tekrarlayan bacak hareketleri öne çıkar."
+      ],
+      "exam": [
+        "Tedavi öncesi ferritin ve ilaçlar gözden geçirilir; dopamin agonistleri uzun kullanımda belirtilerin erkene yayılması/şiddetlenmesi (augmentasyon) yapabilir."
+      ]
     },
     {
       "n": 42,
       "title": "İLAÇ KULLANIMINA BAĞLI",
       "slideText": "İLAÇ KULLANIMINA BAĞLI \nHAREKET BOZUKLUKLARI\n⦿Akut distonik reaksiyonlar \n• İlaç alımını izleyen saatler içinde \n• Özellikle baş,boyun,yüz,dil,ağız çevresinde \n• Distonik ve diskinetik nitelikte istemsiz hareketler. \n⦿Subakut gelişenparkinsonizm veya akatizi \n• Nöroleptik kullanımından sonra 1-3 ay \niçinde,genellikle reversible. \n⦿Tardiv sendromlar \n• Uzun süreli nöroleptik kullanımı sonucu \n• Bazen irreversibl",
-      "teaching": "📌 Slaytta: HAREKET BOZUKLUKLARI; Akut distonik reaksiyonlar; İlaç alımını izleyen saatler içinde; Özellikle baş,boyun,yüz,dil,ağız çevresinde; Distonik ve diskinetik nitelikte istemsiz hareketler.; Subakut gelişenparkinsonizm veya akatizi (slayttaki sayısal değerler: 1-3). Klinik yorum: İlaç kaynaklı akut distoni saatler içinde, ilaç parkinsonizmi/akatizi çoğunlukla haftalar-aylar içinde, tardif hareketler ise uzun süreli maruziyetle gelişebilir. 📚 Textbook: Özellikle dopamin D2 blokörleri risk taşır; akatizi iç huzursuzluğu ve yerinde duramama, tardif diskinezi ise ağız-yüz ve uzuvlarda tekrarlayıcı hareketlerle belirir. Nedensel ilacın azaltılması veya değiştirilmesi uzman kararıyla planlanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tardif diskinezi ilacı kesince düzelmeyebilir; antikolinerjikler bazı tardif tabloları kötüleştirebilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: HAREKET BOZUKLUKLARI; Akut distonik reaksiyonlar; İlaç alımını izleyen saatler içinde; Özellikle baş,boyun,yüz,dil,ağız çevresinde; Distonik ve diskinetik nitelikte istemsiz hareketler.; Subakut gelişenparkinsonizm veya akatizi (slayttaki sayısal değerler: 1-3). Klinik açıklama: İlaç kaynaklı akut distoni saatler içinde, ilaç parkinsonizmi/akatizi çoğunlukla haftalar-aylar içinde, tardif hareketler ise uzun süreli maruziyetle gelişebilir. Arka plan bilgisi: Özellikle dopamin D2 blokörleri risk taşır; akatizi iç huzursuzluğu ve yerinde duramama, tardif diskinezi ise ağız-yüz ve uzuvlarda tekrarlayıcı hareketlerle belirir. Nedensel ilacın azaltılması veya değiştirilmesi uzman kararıyla planlanır. Güncel fark: Tardif diskinezi ilacı kesince düzelmeyebilir; antikolinerjikler bazı tardif tabloları kötüleştirebilir.",
+      "keep": [
+        "İlaç kaynaklı akut distoni saatler içinde, ilaç parkinsonizmi/akatizi çoğunlukla haftalar-aylar içinde, tardif hareketler ise uzun süreli maruziyetle gelişebilir."
+      ],
+      "exam": [
+        "Tardif diskinezi ilacı kesince düzelmeyebilir; antikolinerjikler bazı tardif tabloları kötüleştirebilir."
+      ]
     },
     {
       "n": 43,
       "title": "PSİKOJENİK HAREKET",
       "slideText": "PSİKOJENİK HAREKET \nBOZUKLUKLARI\n⦿\nDistoni,miyoklonus,tremor,tik gibi her türlü organik hareket bozukluğunu \ntaklit edebilir. \n⦿\nYakınmaların başlangıcının ani olması \n⦿\nPsişik bir travmayı takiben ortaya çıkması \n⦿\nCiddi handikaplar yaratması \n⦿\nAlışılmış biçimin dışında  bir görünüm sergilemesi \n⦿\nAnatomik ve patofizyolojik kalıpların dışına çıkması \n⦿\nHasta dikkati dağılınca yakınmalarının düzelmesi \n⦿\nKendiliğinden iyileşme dönemlerinin bulunması \n⦿\nPlasebo ile yanıt, \n⦿\n2. kazanç varlığı, \n⦿\nNm normal oluşu \n⦿\nHastada psikopatoloji lehine belirtilerin olması.",
-      "teaching": "📌 Slaytta: BOZUKLUKLARI; Distoni,miyoklonus,tremor,tik gibi her türlü organik hareket bozukluğunu; taklit edebilir.; Yakınmaların başlangıcının ani olması; Psişik bir travmayı takiben ortaya çıkması; Ciddi handikaplar yaratması. Klinik yorum: Fonksiyonel hareket bozukluğu tremor, distoni veya miyoklonusu taklit edebilir; dikkat dağılmasıyla değişkenlik ve muayenede iç tutarlılık bozukluğu pozitif tanısal işaretlerdir. 📚 Textbook: Tanı yalnızca normal test, psikiyatrik öykü ya da stres varlığına dayanmaz; Hoover benzeri işaretler, entrainment ve dikkatle değişim gibi pozitif bulgular aranır. Hastaya belirtilerin gerçek olduğu ve sinir ağı işlevindeki değişimle ilişkili olduğu açıklanır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Güncel yaklaşım fonksiyonel nörolojik bozukluğu dışlama tanısı değil, pozitif klinik bulgularla konan bir tanı olarak ele alır.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: BOZUKLUKLARI; Distoni,miyoklonus,tremor,tik gibi her türlü organik hareket bozukluğunu; taklit edebilir.; Yakınmaların başlangıcının ani olması; Psişik bir travmayı takiben ortaya çıkması; Ciddi handikaplar yaratması. Klinik açıklama: Fonksiyonel hareket bozukluğu tremor, distoni veya miyoklonusu taklit edebilir; dikkat dağılmasıyla değişkenlik ve muayenede iç tutarlılık bozukluğu pozitif tanısal işaretlerdir. Arka plan bilgisi: Tanı yalnızca normal test, psikiyatrik öykü ya da stres varlığına dayanmaz; Hoover benzeri işaretler, entrainment ve dikkatle değişim gibi pozitif bulgular aranır. Hastaya belirtilerin gerçek olduğu ve sinir ağı işlevindeki değişimle ilişkili olduğu açıklanır. Güncel fark: Güncel yaklaşım fonksiyonel nörolojik bozukluğu dışlama tanısı değil, pozitif klinik bulgularla konan bir tanı olarak ele alır.",
+      "keep": [
+        "Fonksiyonel hareket bozukluğu tremor, distoni veya miyoklonusu taklit edebilir; dikkat dağılmasıyla değişkenlik ve muayenede iç tutarlılık bozukluğu pozitif tanısal işaretlerdir."
+      ],
+      "exam": [
+        "Güncel yaklaşım fonksiyonel nörolojik bozukluğu dışlama tanısı değil, pozitif klinik bulgularla konan bir tanı olarak ele alır."
+      ]
     },
     {
       "n": 44,
       "title": "TEDAVİ",
       "slideText": "TEDAVİ\n⦿Dopaminerjik İlaçlar: Parkinson \nhastalığında eksilen dopamini yerine \nkoymak için kullanılır. \n⦿Antikolinerjikler ve Benzodiazepinler: \nTitreme (tremor) ve istemsiz kasılma \n(distoni) semptomlarını hafifletir. \n⦿Dopamin AntagoniStleri: Kore ve tik \nbozukluklarının kontrol altına \nalınmasında etkilidir. \n⦿BOTOX",
-      "teaching": "📌 Slaytta: Dopaminerjik İlaçlar: Parkinson; hastalığında eksilen dopamini yerine; koymak için kullanılır.; Antikolinerjikler ve Benzodiazepinler; Titreme (tremor) ve istemsiz kasılma; (distoni) semptomlarını hafifletir. Klinik yorum: Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler. 📚 Textbook: Botulinum toksini fokal distonide hedef kasa uygulanır; dopaminerjik tedavi Parkinson'da, dopamin azaltıcı ilaçlar seçilmiş kore/tiklerde kullanılır. Derin beyin stimülasyonu seçilmiş dirençli hareket bozukluklarında ayarlanabilir uyarım sağlar. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: Dopaminerjik İlaçlar: Parkinson; hastalığında eksilen dopamini yerine; koymak için kullanılır.; Antikolinerjikler ve Benzodiazepinler; Titreme (tremor) ve istemsiz kasılma; (distoni) semptomlarını hafifletir. Klinik açıklama: Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler. Arka plan bilgisi: Botulinum toksini fokal distonide hedef kasa uygulanır; dopaminerjik tedavi Parkinson'da, dopamin azaltıcı ilaçlar seçilmiş kore/tiklerde kullanılır. Derin beyin stimülasyonu seçilmiş dirençli hareket bozukluklarında ayarlanabilir uyarım sağlar. Güncel fark: Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir.",
+      "keep": [
+        "Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler."
+      ],
+      "exam": [
+        "Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir."
+      ]
     },
     {
       "n": 45,
       "title": "TEDAVİ -CERRAHİ",
       "slideText": "TEDAVİ -CERRAHİ\n⦿. Derin Beyin Stimülasyonu (DBS / \nBeyin Pili \n⦿Ablatif Cerrahiler (Talamotomi / \nPallidotomi):",
-      "teaching": "📌 Slaytta: . Derin Beyin Stimülasyonu (DBS /; Beyin Pili; Ablatif Cerrahiler (Talamotomi /; Pallidotomi). Klinik yorum: Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler. 📚 Textbook: Botulinum toksini fokal distonide hedef kasa uygulanır; dopaminerjik tedavi Parkinson'da, dopamin azaltıcı ilaçlar seçilmiş kore/tiklerde kullanılır. Derin beyin stimülasyonu seçilmiş dirençli hareket bozukluklarında ayarlanabilir uyarım sağlar. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir.",
-      "keep": true,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "teaching": "Slayt bilgisi: . Derin Beyin Stimülasyonu (DBS /; Beyin Pili; Ablatif Cerrahiler (Talamotomi /; Pallidotomi). Klinik açıklama: Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler. Arka plan bilgisi: Botulinum toksini fokal distonide hedef kasa uygulanır; dopaminerjik tedavi Parkinson'da, dopamin azaltıcı ilaçlar seçilmiş kore/tiklerde kullanılır. Derin beyin stimülasyonu seçilmiş dirençli hareket bozukluklarında ayarlanabilir uyarım sağlar. Güncel fark: Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir. Klinik bağlantı: DBS ve ablasyon seçenekleri belirli hedef/ağları modüle eder; aday seçimi, baskın semptom, ilaç yanıtı ve bilişsel güvenlik değerlendirmesine dayanır, her hiperkinetik/hipokinetik tabloda uygulanmaz.",
+      "keep": [
+        "Tedavi seçimi hareket fenomenine ve nedenine göre yapılır; slayt dopaminerjik/antikolinerjik ilaçları, benzodiazepin, dopamin blokajı, botulinum toksini ve cerrahiyi listeler."
+      ],
+      "exam": [
+        "Dopamin antagonistleri ve antikolinerjiklerin önemli riskleri vardır; ilaç seçimi yaş, biliş, komorbidite ve hedef belirtiye göre kişiselleştirilir."
+      ]
     },
     {
       "n": 46,
       "title": "⦿TEŞEKKÜRLER.",
       "slideText": "⦿TEŞEKKÜRLER.",
-      "teaching": "📌 Slaytta: Başlık: ⦿TEŞEKKÜRLER. Klinik yorum: Kapanış slaydı, hareket bozuklukları dersinin tamamlandığını bildirir. 📚 Textbook: Dersin ana klinik becerisi önce fenomenolojiyi doğru adlandırmak, ardından başlangıç yaşı, seyir, ilaçlar, muayene ve eşlik eden belirtilerle neden aramaktır. Bu nedenle değerlendirme, sayfadaki bulguyu hastanın seyri ve işlev kaybıyla birlikte ele almalıdır. ⚠️ güncel fark: Tek bir hareket görünümü tanı koydurmaz; şüphede hareket bozuklukları uzmanı değerlendirmesi gerekir.",
+      "teaching": "Slayt bilgisi: Başlık: ⦿TEŞEKKÜRLER. Klinik açıklama: Kapanış slaydı, hareket bozuklukları dersinin tamamlandığını bildirir. Arka plan bilgisi: Dersin ana klinik becerisi önce fenomenolojiyi doğru adlandırmak, ardından başlangıç yaşı, seyir, ilaçlar, muayene ve eşlik eden belirtilerle neden aramaktır. Güncel fark: Tek bir hareket görünümü tanı koydurmaz; şüphede hareket bozuklukları uzmanı değerlendirmesi gerekir.",
       "keep": false,
-      "exam": "Bu sayfanın klinik ana fikrini, mekanizmasını ve en yakın ayırıcı tanıyı bir cümleyle açıklayın."
+      "exam": []
     }
   ],
   "diseaseSummaries": [
@@ -461,6 +657,127 @@
         "komplikasyon": "Aspirasyon/yaralanma, uyku ve gündüz işlev kaybı; tardiv belirtiler kalıcı olabilir. İlaç kesilmesi altta yatan psikiyatrik hastalığı bozabileceğinden reçeteleyen hekimle planlanır.",
         "sinav": "Asteriksis negatif miyoklonustur. HBS hareketle rahatlama ve akşam artışıyla tanınır; PLMS aynı şey değildir. Akut distoni saatler-günler, tardiv diskinezi uzun maruziyet sonrası. Fonksiyonel hareket bozukluğu pozitif muayene işaretleriyle tanınır."
       }
+    }
+  ],
+  "overview": "Bu sunum, hareket bozukluklarını kas gücü kaybından ayrı bir fenomenoloji olarak ele alır: önce normal motor ağ ve bazal ganglion devrelerini kurun, sonra hareketin hızını, ritmini, biçimini, tetikleyicisini ve baskılanabilirliğini tarif edin. Hipokinetik parkinsonizm ile hiperkinetik tremor, distoni, kore, tik ve miyoklonusu ayırmak tanı ve tedavi seçimini yönlendirir. Slayt içeriğini temel alırken tanı ölçütleri ve ilaç yaklaşımlarındaki güncel farkları ayrıca işaretledim.",
+  "studyPlan": [
+    [
+      "1–9",
+      "Normal hareket devresi, nörotransmiterler ve hareket bozukluğu öyküsünde fenomenoloji."
+    ],
+    [
+      "10–23",
+      "Hipokinetik sendrom, parkinsonizm tanımı, idiopatik Parkinson ve atipik parkinsonizm."
+    ],
+    [
+      "24–31",
+      "Hiperkinetik bozukluklar: distoni, kore, Huntington, Sydenham koresi ve nöroakantositoz."
+    ],
+    [
+      "32–40",
+      "Tremor, tik ve miyoklonusu ritim, istemli baskılama ve tetikleyiciyle karşılaştırın."
+    ],
+    [
+      "41–45",
+      "Uyku/ilaç ilişkili ve fonksiyonel hareketler; ilaç, botulinum toksin ve cerrahi ilkeleri."
+    ],
+    [
+      "46",
+      "Konu kapanışı."
+    ]
+  ],
+  "checkpointQuizzes": [
+    {
+      "afterPage": 9,
+      "questions": [
+        "Normal hareket akışında bazal ganglionların temel seçici rolü nedir?",
+        "Dopamin D1 ve D2 striatal yolları üzerinden hareketi net olarak nasıl etkiler?",
+        "Tremoru öyküde sınıflandırırken hangi iki koşul özellikle sorgulanır?",
+        "Hareketin hız ve ritmi tanımlamak miyoklonusu koreden nasıl ayırmaya yardım eder?"
+      ],
+      "answers": [
+        "Motor kortekste planlanan programlar arasından uygun olanı seçip başlatılmasını kolaylaştırır; serebellum ise zamanlama ve hata düzeltimine katkı verir.",
+        "D1 doğrudan yolu kolaylaştırır, D2 dolaylı yolu baskılar; net etki talamokortikal motor çıktının serbestleşmesidir.",
+        "İstirahatte mi yoksa postür/eylem sırasında mı ortaya çıktığı ve hangi postür, görev veya uyarıyla değiştiği.",
+        "Miyoklonus çok kısa, şimşek benzeri sıçramalardır; kore daha akıcı, düzensiz ve bir vücut bölgesinden diğerine akan hareketlerdir."
+      ]
+    },
+    {
+      "afterPage": 15,
+      "questions": [
+        "Parkinsonizm tanımında bradikineziye hangi bulgulardan en az biri eşlik etmelidir?",
+        "Erken postüral instabilite neden tipik idiopatik Parkinson’dan uzaklaştırır?",
+        "D2 blokajı hangi tür ikincil parkinsonizme yol açabilir?",
+        "Tek taraflı, sinsi başlangıç ve yavaş ilerleme hangi klinik nedeni destekler?"
+      ],
+      "answers": [
+        "Rijidite veya istirahat tremoru. Dört kardinal bulgunun tamamı zorunlu değildir.",
+        "Parkinson hastalığında postür refleks kaybı çoğunlukla daha geç gelişir; erken düşme PSP, MSA veya vasküler/başka nedenleri araştırmayı gerektirir.",
+        "İlaç kaynaklı parkinsonizme; antipsikotikler ve metoklopramid gibi dopamin D2 reseptörünü bloke eden ilaçlar sorgulanır.",
+        "Özellikle asimetrik başlayan idiopatik Parkinson hastalığını; yine de muayene, seyir ve dışlayıcı bulgular birlikte değerlendirilir."
+      ]
+    },
+    {
+      "afterPage": 23,
+      "questions": [
+        "İPH tanısında zorunlu motor öğe nedir; hangi bulgular ona eşlik edebilir?",
+        "İstirahat tremoru Parkinson tanısı için zorunlu mudur?",
+        "İPH ile atipik parkinsonizmi ayırırken erken düşme ve bakış felci ne düşündürür?",
+        "Parkinson-plus tablolarında hangi ek sistemlerin tutulumu sorgulanır?"
+      ],
+      "answers": [
+        "Bradikinezi zorunludur; buna rijidite veya istirahat tremorundan en az biri eşlik eder.",
+        "Hayır. Parkinsonizmde destekleyicidir ancak bradikineziye rijidite eşlik ediyorsa şart değildir.",
+        "PSP/MSA gibi atipik sendromları ve yapısal/vasküler nedenleri araştırmayı gerektiren kırmızı bayraklardır.",
+        "Otonom, serebellar, kortikal, göz hareketi ve bilişsel işlevler."
+      ]
+    },
+    {
+      "afterPage": 31,
+      "questions": [
+        "Distoni hareketi nasıl bir kasılma ve postür örüntüsüyle tanımlanır?",
+        "Çocuk/ergen başlangıçlı distonide Wilson hastalığı neden akılda tutulur?",
+        "Huntington hastalığında koreye hangi iki klinik alan eşlik edebilir?",
+        "Sydenham koresi hangi klinik bağlamla ilişkilidir?"
+      ],
+      "answers": [
+        "Sürekli veya aralıklı kas kasılmalarının tekrarlayan bükücü/döndürücü postür ya da hareket oluşturması; görev ve vücut bölgesiyle tanımlanır.",
+        "Tedavi edilebilir bakır metabolizması bozukluğu çocukluk/ergenlikte distoni, tremor veya parkinsonizmle başlayabilir.",
+        "Bilişsel gerileme ve psikiyatrik/davranışsal değişiklikler; Huntington tek bir motor hastalık değildir.",
+        "A grubu streptokok enfeksiyonu sonrası akut romatizmal ateşin nörolojik bulgusu olarak gelişebilir."
+      ]
+    },
+    {
+      "afterPage": 40,
+      "questions": [
+        "Basit ve kompleks tikler klinik örneklerle nasıl ayrılır?",
+        "Tourette sendromu için yaş, tik tipi ve süre bakımından hangi ölçütler aranır?",
+        "Hiperpleksiyi tikten ayıran tetikleyici ve baskılanabilirlik farkı nedir?",
+        "Pozitif ve negatif miyoklonus arasındaki fark nedir?",
+        "İşlev bozucu esansiyel tremorda ilk basamak ilaç seçenekleri ve seçim mantığı nedir?"
+      ],
+      "answers": [
+        "Basit tik tek kısa hareket/sestir; kompleks tik birden fazla motor veya vokal öğeyi diziler, örneğin dokunma-koklama ya da ekolali/ekopraksi.",
+        "Birden fazla motor tik ve en az bir vokal tik; başlangıç çocukluk/ergenlikte olur ve belirtiler bir yıldan uzun sürer.",
+        "Hiperplekside ani ses/dokunma gibi uyaran aşırı irkilme ve sertleşmeyi tetikler; tikte önsezi olabilir ve hareket kısa süre bastırılabilir.",
+        "Pozitif miyoklonus ani kasılma, negatif miyoklonus kısa kas tonusu kaybıdır; ikisi de sıçrama/düşürme yapabilir.",
+        "Güncel tanım tipik olarak en az üç yıldır bilateral üst ekstremite aksiyon tremorudur. İşlev bozuluyorsa propranolol veya primidon ilk seçenekler arasındadır; eşlik eden hastalık ve yan etki riski seçimi belirler."
+      ]
+    },
+    {
+      "afterPage": 45,
+      "questions": [
+        "Antipsikotik sonrası saatler içinde gelişen boyun/çene kasılması hangi reaksiyonu düşündürür?",
+        "İlaç kaynaklı diskinezide sorumlu mekanizma/ilaç grupları nasıl gözden geçirilir?",
+        "Parkinson’da levodopanın temel gerekçesi nedir?",
+        "Derin beyin stimülasyonu hangi hasta grubunda gündeme gelir ve hangi belirtileri garanti olarak düzeltmez?"
+      ],
+      "answers": [
+        "Akut distonik reaksiyon; acil klinik değerlendirme ve sorumlu ilacın gözden geçirilmesi gerekir.",
+        "Zaman ilişkisi kurulup dopaminerjik ve dopamin bloke edici ilaçlar, doz değişiklikleri ve tardif hareketler ayrıştırılır.",
+        "Beyne geçen öncül madde olarak striatal dopamini artırıp dopamin eksikliğine bağlı motor bulguları azaltmak.",
+        "İlaçla düzelip motor dalgalanma yaşayan seçilmiş hastalarda; demans, belirgin denge/yürüme bozukluğu veya atipik parkinsonizm belirtilerini güvenilir biçimde düzeltmez."
+      ]
     }
   ]
 }
