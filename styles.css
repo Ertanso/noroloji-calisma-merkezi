@@ -101,6 +101,13 @@ h1 { margin:0; font-size:24px; line-height:1.15; }
 .result strong { display:block; color:var(--blue); font-size:12px; margin-bottom:5px; }
 .result span { font-size:12px; line-height:1.5; color:#4d5a6d; }
 .no-result { color:var(--muted); font-size:13px; padding:20px 2px; }
+.disease-card { border:1px solid var(--line); border-radius:10px; margin-bottom:12px; overflow:hidden; }
+.disease-card h3 { margin:0; background:#f5f8fc; padding:12px 14px; font-size:14px; }
+.disease-card .sections { padding:4px 14px 12px; }
+.disease-section { padding:9px 0; border-bottom:1px solid #edf1f6; }
+.disease-section:last-child { border-bottom:0; }
+.disease-section strong { display:block; color:var(--teal); font-size:11px; text-transform:uppercase; letter-spacing:.04em; margin-bottom:4px; }
+.disease-section p { margin:0; font-size:13px; line-height:1.65; white-space:pre-wrap; }
 
 .overlay { display:none; position:fixed; inset:0; background:rgba(10,23,42,.38); z-index:40; }
 dialog { width:min(760px,calc(100vw - 32px)); border:0; border-radius:14px; padding:22px; box-shadow:0 20px 70px rgba(7,23,48,.25); }

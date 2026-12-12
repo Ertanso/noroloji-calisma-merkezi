@@ -1,0 +1,939 @@
+{
+  "topic": "Nörolojik Aciller",
+  "title": "Nörolojik Aciller",
+  "summary": "Baş ağrısı/SAK, SSS enfeksiyonu, nöbet-status, koma, inme, vertigo ve akut kuvvetsizlikte güvenli acil yaklaşım. ABC stabilizasyonu ile neden odaklı tanı eşzamanlı yürütülür; slayttaki tarihsel veya güncelliği değişmiş öneriler güncel klinik bağlamdan ayrı işaretlenmiştir.",
+  "totalPages": 103,
+  "pages": [
+    {
+      "n": 1,
+      "title": "Nörolojik aciller — sunum",
+      "slideText": "NÖROLOJİK ACİLLER\nDr.Fügen Sönmez Çetinkaya",
+      "teaching": "Slaytın mesajı: Nörolojik aciller — sunum. Metin ve görselin ana fikri, nörolojik aciller — sunum başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde nörolojik aciller — sunum başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde nörolojik aciller — sunum başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde nörolojik aciller — sunum başlığını konumlandırır."
+    },
+    {
+      "n": 2,
+      "title": "Sunumun kapsamı",
+      "slideText": "∗Acilde sık görülen hastalıkların tanımı \n∗Kısaca tanı ve dikkat edilmesi gerekenler \n∗Tanıda kullanılan görüntüleme yöntemleri \n∗Tedavi uygulamaları\nSunum planı",
+      "teaching": "Slaytın mesajı: Sunumun kapsamı. Metin ve görselin ana fikri, sunumun kapsamı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde sunumun kapsamı başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde sunumun kapsamı başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde sunumun kapsamı başlığını konumlandırır."
+    },
+    {
+      "n": 3,
+      "title": "Amaç: semptomdan etiyolojiye",
+      "slideText": "∗Başvuru semptomlarından yola çıkarak nörolojik \nhastalıklara etiyolojiye göre değerlendirilmesi \nanlatılacaktır.\nAMAÇ",
+      "teaching": "Slaytın mesajı: Amaç: semptomdan etiyolojiye. Metin ve görselin ana fikri, amaç: semptomdan etiyolojiye başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde amaç: semptomdan etiyolojiye başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde amaç: semptomdan etiyolojiye başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde amaç: semptomdan etiyolojiye başlığını konumlandırır."
+    },
+    {
+      "n": 4,
+      "title": "Nörolojik acillerde zamanın önemi",
+      "slideText": "∗Mümkün olan en kısa sürede müdahale edilmezse \nmortalite ve morbidite riski yüksektir. \n∗Kişinin varsa yakınması ve ağrısı dikkate \nalınmalıdır. \n∗Beyin ve sinir doku hassas olup, kısa sürede geri \ndönüşümsüz zarar görme olasılığı yüksektir.\nÖNEMİ",
+      "teaching": "Slaytın mesajı: Nörolojik acillerde zamanın önemi. Metin ve görselin ana fikri, nörolojik acillerde zamanın önemi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Nöral doku enerji/oksijen yoksunluğuna duyarlıdır; inme ve herniasyonda gecikme kalıcı hasarı büyütür. İlk yaklaşım eşzamanlı stabilizasyon ve geri döndürülebilir nedeni aramaktır.",
+      "keep": "🎯 Nöral doku enerji/oksijen yoksunluğuna duyarlıdır; inme ve herniasyonda gecikme kalıcı hasarı büyütür.",
+      "exam": "⭐ Sınav odağı: öral doku enerji/oksijen yoksunluğuna duyarlıdır; inme ve herniasyonda gecikme kalıcı hasarı büyütür."
+    },
+    {
+      "n": 5,
+      "title": "Anamnez, muayene ve tetkik planı",
+      "slideText": "∗Tanıya ulaşmada,  \n∗İyi bir anamnez ve klinik bilgi gerektirir. \n∗Sistemik ve nörolojik muayeneyi iyi yapabilmek. \n∗Tetkikleri iyi planlayabilmek. \n∗Sonuçları iyi değerlendirebilmek önemlidir.\nÖNEMİ",
+      "teaching": "Slaytın mesajı: Anamnez, muayene ve tetkik planı. Metin ve görselin ana fikri, anamnez, muayene ve tetkik planı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde anamnez, muayene ve tetkik planı başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde anamnez, muayene ve tetkik planı başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde anamnez, muayene ve tetkik planı başlığını konumlandırır."
+    },
+    {
+      "n": 6,
+      "title": "Başlıca nörolojik acil tablolar",
+      "slideText": "∗1.Baş ağrısı \n∗2.Epilepsi \n∗3.Bilinç değişiklikleri \n∗4.İnme \n∗5.Baş Dönmesi\nBaşlıca Acil Nörolojik Hastalıklar",
+      "teaching": "Slaytın mesajı: Başlıca nörolojik acil tablolar. Metin ve görselin ana fikri, başlıca nörolojik acil tablolar başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde başlıca nörolojik acil tablolar başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde başlıca nörolojik acil tablolar başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde başlıca nörolojik acil tablolar başlığını konumlandırır."
+    },
+    {
+      "n": 7,
+      "title": "Baş ağrısı: primer ağrı ve tehlikeli ikincil nedenler",
+      "slideText": "∗Migren ve gerilim baş ağrısı gibi baş ağrıları en sık \ngördüğümüz primer baş ağrılarıdır. \n∗Bu şekilde ağrısı olan hastalar hayati tehlike \noluşturacak SAK (subaraknoid kanama) gibi bir ağrı \nile acile başvurabilir.\n1.Baş ağrısı",
+      "teaching": "Slaytın mesajı: Baş ağrısı: primer ağrı ve tehlikeli ikincil nedenler. Metin ve görselin ana fikri, baş ağrısı: primer ağrı ve tehlikeli ikincil nedenler başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Öyküsü tipik migren olan kişide dahi yeni/ani en şiddetli ağrı, bilinç bozukluğu, ateş veya fokal defisit ikincil neden alarmıdır. Baş ağrısı örüntüsündeki değişim kırmızı bayraktır.",
+      "keep": "🎯 Öyküsü tipik migren olan kişide dahi yeni/ani en şiddetli ağrı, bilinç bozukluğu, ateş veya fokal defisit ikincil neden alarmıdır.",
+      "exam": "🚨 Acil/sınav odağı: yküsü tipik migren olan kişide dahi yeni/ani en şiddetli ağrı, bilinç bozukluğu, ateş veya fokal defisit ikincil neden alarmıdır."
+    },
+    {
+      "n": 8,
+      "title": "Primer baş ağrısında acil yaklaşım",
+      "slideText": "∗Acilde geçmeyen migren ağrıları, \n∗Küme baş ağrısı bazen nedeni acilde tanısı hemen \nkonulamamış ağrı ile gelebilir.Bu ağrılarda acil \ngörüntülemelerde ve öyküde özellik bulunmadığı \ndurumlarda semptomatik tedavi verilir. \n∗Küme baş ağrılarında analjezik yanında O2tedavisi . \n∗Migren ataklarında,analzejik,sıvı içinde \ndiazem,prednol verilebilir.\nPrimer Baş ağrıları",
+      "teaching": "Slaytın mesajı: Primer baş ağrısında acil yaklaşım. Metin ve görselin ana fikri, primer baş ağrısında acil yaklaşım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Önce sekonder acil nedenleri dışlayın; migren/küme tedavisini tanı ve kontrendikasyona göre yapın. Slayttaki diazepam/steroid uygulaması her migren için standart akut tedavi değildir; güncel protokol farklıdır.",
+      "keep": "🎯 Önce sekonder acil nedenleri dışlayın; migren/küme tedavisini tanı ve kontrendikasyona göre yapın.",
+      "exam": "⭐ Sınav odağı: nce sekonder acil nedenleri dışlayın; migren/küme tedavisini tanı ve kontrendikasyona göre yapın."
+    },
+    {
+      "n": 9,
+      "title": "Acil baş ağrısının ikincil nedenleri",
+      "slideText": "∗SAK \n∗Sinir sistem enfeksiyonları \n∗Beyin tümörleri \n∗İnme\nAcil Baş ağrısı Nedenleri",
+      "teaching": "Slaytın mesajı: Acil baş ağrısının ikincil nedenleri. Metin ve görselin ana fikri, acil baş ağrısının ikincil nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "⭐ Sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 10,
+      "title": "Baş ağrısı öyküsünde sorgulanacaklar",
+      "slideText": "∗Ağrının başlangıç zamanı \n∗Ağrının sıklığı ve süresi \n∗Ağrının lokalizasyonu \n∗Ağrının şiddeti  \n∗Ağrının gün içinde ortaya çıkış zamanı ve süresi \n∗Ağrıya eşlik eden özellikler \n∗Ağrıyı başlatan ve kötüleştiren faktörler \n∗Ağrıyı geçiren veya hafifleten nedenler\nBaş ağrısında dikkat edilmesi gerekli \nbilgiler",
+      "teaching": "Slaytın mesajı: Baş ağrısı öyküsünde sorgulanacaklar. Metin ve görselin ana fikri, baş ağrısı öyküsünde sorgulanacaklar başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Başlangıç ve maksimuma ulaşma süresi, ilk/öncekinden farklı olma, efor/öksürük, gebelik, ateş, travma, immünsüpresyon, kanser ve nörolojik eşlikçiler tanıyı yönlendirir.",
+      "keep": "🎯 Başlangıç ve maksimuma ulaşma süresi, ilk/öncekinden farklı olma, efor/öksürük, gebelik, ateş, travma, immünsüpresyon, kanser ve nörolojik eşlikçiler tanıyı yönlendirir.",
+      "exam": "⭐ Sınav odağı: aşlangıç ve maksimuma ulaşma süresi, ilk/öncekinden farklı olma, efor/öksürük, gebelik, ateş, travma, immünsüpresyon, kanser ve nörolojik eşlikçiler tanıyı yönlendirir."
+    },
+    {
+      "n": 11,
+      "title": "Baş ağrısında alarm bulguları",
+      "slideText": "∗İlk kez olan, yeni başlayan baş ağrısı \n∗Öncekilerden farklı veya daha kötü olan ağrı \n∗Sıklığı ve şiddeti giderek artan ağrı \n∗Nörolojik muayene bulgusu eşlik ediyorsa, \n∗Egzersizle birlikte ortaya çıkan ağrı \n∗Atipik bir ağrı \n∗Tedaviye yanıt vermeyen bir ağrı\nDİKKAT",
+      "teaching": "Slaytın mesajı: Baş ağrısında alarm bulguları. Metin ve görselin ana fikri, baş ağrısında alarm bulguları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Ani thunderclap baş ağrısı, yeni fokal defisit, ateş-ense sertliği, papilödem, kanser/immünsüpresyon, gebelik/lohusalık veya progresif örüntü acil görüntüleme/inceleme gerektirir.",
+      "keep": "🎯 Ani thunderclap baş ağrısı, yeni fokal defisit, ateş-ense sertliği, papilödem, kanser/immünsüpresyon, gebelik/lohusalık veya progresif örüntü acil görüntüleme/inceleme gerektirir.",
+      "exam": "⭐ Sınav odağı: ni thunderclap baş ağrısı, yeni fokal defisit, ateş-ense sertliği, papilödem, kanser/immünsüpresyon, gebelik/lohusalık veya progresif örüntü acil görüntüleme/inceleme gerektirir."
+    },
+    {
+      "n": 12,
+      "title": "Baş ağrısında değerlendirme",
+      "slideText": "∗Nörolojik muayene \n∗BT, Kraniyal MR, kan tahlilleri,\nDeğerlendirme",
+      "teaching": "Slaytın mesajı: Baş ağrısında değerlendirme. Metin ve görselin ana fikri, baş ağrısında değerlendirme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "⭐ Sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 13,
+      "title": "Beyin BT örneği",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Beyin BT örneği. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde beyin bt örneği başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde beyin bt örneği başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde beyin bt örneği başlığını konumlandırır."
+    },
+    {
+      "n": 14,
+      "title": "Subaraknoid kanamanın BT görünümü",
+      "slideText": "Subaraknoid kanama\n#Sulcuslar! dolduran h!perdens\nKoama",
+      "teaching": "Slaytın mesajı: Subaraknoid kanamanın BT görünümü. Metin ve görselin ana fikri, subaraknoid kanamanın bt görünümü başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Kontrastsız BT’de sulkuslardaki hiperdens kan SAK’ı düşündürür. İlk saatlerde BT duyarlılığı yüksektir; negatif inceleme ile klinik kuşku sürüyorsa ileri değerlendirme gerekir.",
+      "keep": "🎯 Kontrastsız BT’de sulkuslardaki hiperdens kan SAK’ı düşündürür.",
+      "exam": "🚨 Acil/sınav odağı: ontrastsız BT’de sulkuslardaki hiperdens kan SAK’ı düşündürür."
+    },
+    {
+      "n": 15,
+      "title": "Subdural kanama",
+      "slideText": "Subdural kanama",
+      "teaching": "Slaytın mesajı: Subdural kanama. Metin ve görselin ana fikri, subdural kanama başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "⭐ Sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 16,
+      "title": "İntraserebral hematom",
+      "slideText": "İntraserebral hematom",
+      "teaching": "Slaytın mesajı: İntraserebral hematom. Metin ve görselin ana fikri, i̇ntraserebral hematom başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde i̇ntraserebral hematom başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde i̇ntraserebral hematom başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde i̇ntraserebral hematom başlığını konumlandırır."
+    },
+    {
+      "n": 17,
+      "title": "Epidural kanama",
+      "slideText": "Epidural kanama",
+      "teaching": "Slaytın mesajı: Epidural kanama. Metin ve görselin ana fikri, epidural kanama başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "⭐ Sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 18,
+      "title": "Subaraknoid kanamanın klinik bulguları",
+      "slideText": "SAK KLİNİK BULGU\n∗Şiddetli baş ağrısı \n∗Bulantı, kusma, bilinç değişikliği \n∗Meningial irritasyon bulgusu \n∗Fokal defisitler \n∗Epileptik nöbet.",
+      "teaching": "Slaytın mesajı: Subaraknoid kanamanın klinik bulguları. Metin ve görselin ana fikri, subaraknoid kanamanın klinik bulguları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: SAK baş ağrısı saniyeler-dakikalar içinde maksimum şiddete ulaşabilir; meningeal irritasyon, kusma, fotofobi, nöbet ve bilinç kaybı eşlik edebilir. Bu, ayaktan izlenecek sıradan baş ağrısı değildir.",
+      "keep": "🎯 SAK baş ağrısı saniyeler-dakikalar içinde maksimum şiddete ulaşabilir; meningeal irritasyon, kusma, fotofobi, nöbet ve bilinç kaybı eşlik edebilir.",
+      "exam": "🚨 Acil/sınav odağı: AK baş ağrısı saniyeler-dakikalar içinde maksimum şiddete ulaşabilir; meningeal irritasyon, kusma, fotofobi, nöbet ve bilinç kaybı eşlik edebilir."
+    },
+    {
+      "n": 19,
+      "title": "Subaraknoid kanamada tanısal yaklaşım",
+      "slideText": "∗Başağrısı ,yaşanan en şiddetli ağrı \n∗Fokal nörolojik bulgu eşlik etmesi \n∗BT kanamaların %95  ‘ini gösterebilir. \n∗Btde kanama varsa cerrahi öncesi anjıo yapılabilir.\nSAK",
+      "teaching": "Slaytın mesajı: Subaraknoid kanamada tanısal yaklaşım. Metin ve görselin ana fikri, subaraknoid kanamada tanısal yaklaşım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: BT ilk testtir; görünür kanama varsa CTA ile anevrizma araştırılır. BT negatif ancak yüksek klinik kuşku varsa başvuru zamanı ve yerel algoritmaya göre lomber ponksiyon/CTA seçilir.",
+      "keep": "🎯 BT ilk testtir; görünür kanama varsa CTA ile anevrizma araştırılır.",
+      "exam": "🚨 Acil/sınav odağı: T ilk testtir; görünür kanama varsa CTA ile anevrizma araştırılır."
+    },
+    {
+      "n": 20,
+      "title": "Subaraknoid kanama nedenleri",
+      "slideText": "SAK Nedenleri\n∗Kafa travması (en sık) \n∗Anevrizma (en sık ACA) \n∗AVM \n∗Hipertansif, aterosklerotik \n∗Bilinmeyen.\n(Arter!yovenöz malformasyonlar)",
+      "teaching": "Slaytın mesajı: Subaraknoid kanama nedenleri. Metin ve görselin ana fikri, subaraknoid kanama nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "🚨 Acil/sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 21,
+      "title": "Damar görüntülemesi — olası anevrizma/kanama örneği",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Damar görüntülemesi — olası anevrizma/kanama örneği. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Yeni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir.",
+      "exam": "⭐ Sınav odağı: eni thunderclap ağrı, bilinç değişimi veya fokal defisit sekonder intrakraniyal kanamayı düşündürür; hızlı kontrastsız BT ve kuşku sürerse uygun damar/CSF incelemesi gerekir."
+    },
+    {
+      "n": 22,
+      "title": "Subaraknoid kanamada ilk tedavi ve kesin tedavi",
+      "slideText": "SAK tedavisi\n∗Hava yolu açıklığı sağlanması \n∗Uygun ventilasyon \n∗Kardiyak monitörizasyon. \n∗HT tedavi \n∗Epileptik nöbet tedavisi \n∗Koagülopatinin düzelmesi \n∗Antiödem tedavi, nimotop.. \n∗Cerrahi.",
+      "teaching": "Slaytın mesajı: Subaraknoid kanamada ilk tedavi ve kesin tedavi. Metin ve görselin ana fikri, subaraknoid kanamada ilk tedavi ve kesin tedavi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Önce ABC, analjezi, nöroyoğun bakım ve uygun tansiyon yönetimi; koagülopati düzeltilir. Nimodipin anevrizmal SAK’ta gecikmiş serebral iskemi riskini azaltır; anevrizma koil/kliple erken kapatılır. Steroid rutin SAK tedavisi değildir.",
+      "keep": "🎯 Önce ABC, analjezi, nöroyoğun bakım ve uygun tansiyon yönetimi; koagülopati düzeltilir.",
+      "exam": "🚨 Acil/sınav odağı: nce ABC, analjezi, nöroyoğun bakım ve uygun tansiyon yönetimi; koagülopati düzeltilir."
+    },
+    {
+      "n": 23,
+      "title": "Santral sinir sistemi enfeksiyonları",
+      "slideText": "∗İNFEKSİYONLAR",
+      "teaching": "Slaytın mesajı: Santral sinir sistemi enfeksiyonları. Metin ve görselin ana fikri, santral sinir sistemi enfeksiyonları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde santral sinir sistemi enfeksiyonları başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde santral sinir sistemi enfeksiyonları başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde santral sinir sistemi enfeksiyonları başlığını konumlandırır."
+    },
+    {
+      "n": 24,
+      "title": "Akut bakteriyel menenjit",
+      "slideText": "Akut bakteriyel menengit \n∗Ateş, irritabilite, baş ağrısı, ense sertliği \n∗Mental durumda etkilenme her zaman olmayabilir \n∗Majör fokal bulgu olmayabilir \n∗Papilödem yok \n∗Geç dönemde nöbet, kranial sinir tutulumu, \nsağırlık gelişebilir\nSSS Enfeksiyonları",
+      "teaching": "Slaytın mesajı: Akut bakteriyel menenjit. Metin ve görselin ana fikri, akut bakteriyel menenjit başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Menenjit ateş, baş ağrısı ve ense sertliğiyle gelebilir; klasik triadın tamamı her hastada bulunmaz. Kan kültürü ve uygun LP; bakteriyel olasılıkta ampirik antibiyotiği geciktirmeme esastır.",
+      "keep": "🎯 Menenjit ateş, baş ağrısı ve ense sertliğiyle gelebilir; klasik triadın tamamı her hastada bulunmaz.",
+      "exam": "🚨 Acil/sınav odağı: enenjit ateş, baş ağrısı ve ense sertliğiyle gelebilir; klasik triadın tamamı her hastada bulunmaz."
+    },
+    {
+      "n": 25,
+      "title": "Menenjit — klinik/görüntü örneği",
+      "slideText": "Akut bakteriyel menengit",
+      "teaching": "Slaytın mesajı: Menenjit — klinik/görüntü örneği. Metin ve görselin ana fikri, menenjit — klinik/görüntü örneği başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Görsel/klinik örnekte meninks enfeksiyonu düşünülür. Bilinç baskılanması, fokal bulgu, yeni nöbet veya papilödem varsa LP öncesi görüntüleme gerekebilir; ancak antibiyotik görüntüleme/LP beklenerek geciktirilmez.",
+      "keep": "🎯 Görsel/klinik örnekte meninks enfeksiyonu düşünülür.",
+      "exam": "🚨 Acil/sınav odağı: örsel/klinik örnekte meninks enfeksiyonu düşünülür."
+    },
+    {
+      "n": 26,
+      "title": "Akut ensefalit",
+      "slideText": "Akut ensefalit \n.Mental durumda değişme \n.Garip davranışlar, konuşma bozuklukları \n.Hallüsinasyonlar \n.Ensık herpes ensefaliti\nSSS Enfeksiyonları\n-\n>Daha çok temporal lob tutuyo.",
+      "teaching": "Slaytın mesajı: Akut ensefalit. Metin ve görselin ana fikri, akut ensefalit başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Ensefalitte beyin parankimi tutulur: davranış/kişilik değişikliği, bellek-konuşma bozukluğu, nöbet ve bilinç değişikliği olur. HSV sık ve tedavi edilebilir nedendir; klinik kuşkuda IV asiklovir gecikmeden başlanır.",
+      "keep": "🎯 Ensefalitte beyin parankimi tutulur: davranış/kişilik değişikliği, bellek-konuşma bozukluğu, nöbet ve bilinç değişikliği olur.",
+      "exam": "⭐ Sınav odağı: nsefalitte beyin parankimi tutulur: davranış/kişilik değişikliği, bellek-konuşma bozukluğu, nöbet ve bilinç değişikliği olur."
+    },
+    {
+      "n": 27,
+      "title": "Ensefalit görüntü örneği",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Ensefalit görüntü örneği. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Görüntü çok kesitli beyin MRG örneğidir; temporal/limbik sinyal değişikliği HSV ensefalitini destekleyebilir fakat görüntü tek başına tanı koymaz. BOS PCR ve klinikle eşleştirilir; tedavi PCR beklenerek ertelenmez. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Görüntü çok kesitli beyin MRG örneğidir; temporal/limbik sinyal değişikliği HSV ensefalitini destekleyebilir fakat görüntü tek başına tanı koymaz.",
+      "exam": "⭐ Sınav odağı: örüntü çok kesitli beyin MRG örneğidir; temporal/limbik sinyal değişikliği HSV ensefalitini destekleyebilir fakat görüntü tek başına tanı koymaz."
+    },
+    {
+      "n": 28,
+      "title": "Epilepsi nöbeti",
+      "slideText": "∗EPİLEPSİ",
+      "teaching": "Slaytın mesajı: Epilepsi nöbeti. Metin ve görselin ana fikri, epilepsi nöbeti başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Nöbeti akut semptomatik nedenlerden ayır; ABC, glukoz ve olay süresi temel. Beş dakikayı aşan konvülzif nöbet status kabul edilip tedavi edilir.",
+      "keep": "🎯 Nöbeti akut semptomatik nedenlerden ayır; ABC, glukoz ve olay süresi temel.",
+      "exam": "⭐ Sınav odağı: öbeti akut semptomatik nedenlerden ayır; ABC, glukoz ve olay süresi temel."
+    },
+    {
+      "n": 29,
+      "title": "Epileptik nöbetin klinik özellikleri",
+      "slideText": "∗Epilepsi nöbeti beyinde bir nöron grubunun \nanormal elektriksel boşalımından kaynaklanır. \n∗Beynin bilinç,  hareket, duygu, davranış ve \nalgılama işlevlerini ilgilendiren çok çeşitli klinik \nbelirtilerle kendini gösterir. \n∗Ani başlar, kısa sürede sonlanır, belirli bir yayılım \npaterni izler.\n2.EPİLEPSİ NÖBETİ",
+      "teaching": "Slaytın mesajı: Epileptik nöbetin klinik özellikleri. Metin ve görselin ana fikri, epileptik nöbetin klinik özellikleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Nöbetin belirtileri deşarjın başladığı ve yayıldığı ağa bağlıdır; motor, duysal, otonom, bilişsel veya davranışsal olabilir. Ani başlangıç, stereotipi ve kısa süre tanıda yardımcıdır.",
+      "keep": "🎯 Nöbetin belirtileri deşarjın başladığı ve yayıldığı ağa bağlıdır; motor, duysal, otonom, bilişsel veya davranışsal olabilir.",
+      "exam": "⭐ Sınav odağı: öbetin belirtileri deşarjın başladığı ve yayıldığı ağa bağlıdır; motor, duysal, otonom, bilişsel veya davranışsal olabilir."
+    },
+    {
+      "n": 30,
+      "title": "Fokal ve jeneralize nöbetler",
+      "slideText": "∗Fokal nöbetler \n∗ Jenaralize  nöbetler \n∗Genellikle ilk başvuru jeneralize konvulziyon ile \nolur.(%90)\nNöbet tipleri",
+      "teaching": "Slaytın mesajı: Fokal ve jeneralize nöbetler. Metin ve görselin ana fikri, fokal ve jeneralize nöbetler başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Fokal nöbet tek hemisfer ağından başlar; farkındalık korunabilir/bozulabilir ve bilateral tonik-kloniye yayılabilir. Jeneralize nöbet iki taraflı ağları başlangıçtan itibaren tutar; türü doğru tanımlamak ilaç seçimini belirler.",
+      "keep": "🎯 Fokal nöbet tek hemisfer ağından başlar; farkındalık korunabilir/bozulabilir ve bilateral tonik-kloniye yayılabilir.",
+      "exam": "⭐ Sınav odağı: okal nöbet tek hemisfer ağından başlar; farkındalık korunabilir/bozulabilir ve bilateral tonik-kloniye yayılabilir."
+    },
+    {
+      "n": 31,
+      "title": "Nöbet bir semptomdur: neden araştırması",
+      "slideText": "∗Epilepsi nöbeti beynin her hastalığı sonucu olabilir. \n∗Sistemik bir çok hastalık ve ek nedenlerle \n(intoksikasyon, metabolik nedenler,  ilaçlar ile) \nolabilir. \n∗Bazen kanda Ca, Na değerleri anormalliğinden \nkaynaklanabilir.\nEpilepsi nöbeti bir semptom",
+      "teaching": "Slaytın mesajı: Nöbet bir semptomdur: neden araştırması. Metin ve görselin ana fikri, nöbet bir semptomdur: neden araştırması başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tek nöbetin nedeni akut inme, hipoglisemi/Na-Ca bozukluğu, enfeksiyon, toksin veya ilaç olabilir. Glukoz, elektrolit, öykü ve muayene epilepsi tanısından önce akut tetikleyicileri araştırır.",
+      "keep": "🎯 Tek nöbetin nedeni akut inme, hipoglisemi/Na-Ca bozukluğu, enfeksiyon, toksin veya ilaç olabilir.",
+      "exam": "⭐ Sınav odağı: ek nöbetin nedeni akut inme, hipoglisemi/Na-Ca bozukluğu, enfeksiyon, toksin veya ilaç olabilir."
+    },
+    {
+      "n": 32,
+      "title": "Normal EEG örneği",
+      "slideText": "Normal EEG",
+      "teaching": "Slaytın mesajı: Normal EEG örneği. Metin ve görselin ana fikri, normal eeg örneği başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Normal EEG’nin görüntüsü normal zemin ritmini gösterir; olay dışında çekilmiş rutin EEG normal olabilir ve epilepsiyi dışlamaz. EEG klinik şüpheye göre istenir.",
+      "keep": "🎯 Normal EEG’nin görüntüsü normal zemin ritmini gösterir; olay dışında çekilmiş rutin EEG normal olabilir ve epilepsiyi dışlamaz.",
+      "exam": "⭐ Sınav odağı: ormal EEG’nin görüntüsü normal zemin ritmini gösterir; olay dışında çekilmiş rutin EEG normal olabilir ve epilepsiyi dışlamaz."
+    },
+    {
+      "n": 33,
+      "title": "Epileptiform EEG örneği",
+      "slideText": "Epileptik EEG",
+      "teaching": "Slaytın mesajı: Epileptiform EEG örneği. Metin ve görselin ana fikri, epileptiform eeg örneği başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Epileptiform diken/keskin dalga deşarjı epilepsi olasılığını artırır; aşırı yorum yanlış tanıya yol açabilir. EEG’de deşarjın yeri, uyku ve klinik olay birlikte okunmalıdır.",
+      "keep": "🎯 Epileptiform diken/keskin dalga deşarjı epilepsi olasılığını artırır; aşırı yorum yanlış tanıya yol açabilir.",
+      "exam": "⭐ Sınav odağı: pileptiform diken/keskin dalga deşarjı epilepsi olasılığını artırır; aşırı yorum yanlış tanıya yol açabilir."
+    },
+    {
+      "n": 34,
+      "title": "Epilepsinin etiyolojik nedenleri",
+      "slideText": "∗Bilinen genetik anomaliler \n∗Perinatal hasarlar \n∗SSS enfeksiyonları \n∗Tmler \n∗SVH \n∗Kafa travması \n∗Dejeneratif beyin hasarları \n∗Metabolik ve hormonal nedenler \n∗İlaçlar, alkol çekilme\nEtiyoloji ,epilepsinin nedenleri",
+      "teaching": "Slaytın mesajı: Epilepsinin etiyolojik nedenleri. Metin ve görselin ana fikri, epilepsinin etiyolojik nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Genetik, perinatal hasar, enfeksiyon, tümör, inme, travma, nörodejenerasyon, metabolik bozukluk ve ilaç/alkol yoksunluğu nöbet oluşturabilir. İlk nöbette nedeni saptamak tedaviyi değiştirir.",
+      "keep": "🎯 Genetik, perinatal hasar, enfeksiyon, tümör, inme, travma, nörodejenerasyon, metabolik bozukluk ve ilaç/alkol yoksunluğu nöbet oluşturabilir.",
+      "exam": "⭐ Sınav odağı: enetik, perinatal hasar, enfeksiyon, tümör, inme, travma, nörodejenerasyon, metabolik bozukluk ve ilaç/alkol yoksunluğu nöbet oluşturabilir."
+    },
+    {
+      "n": 35,
+      "title": "Konvülzif nöbette acil tedavi",
+      "slideText": "∗EPİLEPTİK NÖBET ACİL TEDAVİSİ",
+      "teaching": "Slaytın mesajı: Konvülzif nöbette acil tedavi. Metin ve görselin ana fikri, konvülzif nöbette acil tedavi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Konvülzif nöbet 5 dakikayı aşarsa veya arada bilinç açılmadan yinelerse status kabul edilip derhal tedavi edilir. ABC, glukoz ve IV benzodiazepin; ardından uygun ikinci basamak antinöbet ilaç ve refrakter olguda yoğun bakım.",
+      "keep": "🎯 Konvülzif nöbet 5 dakikayı aşarsa veya arada bilinç açılmadan yinelerse status kabul edilip derhal tedavi edilir.",
+      "exam": "⭐ Sınav odağı: onvülzif nöbet 5 dakikayı aşarsa veya arada bilinç açılmadan yinelerse status kabul edilip derhal tedavi edilir."
+    },
+    {
+      "n": 36,
+      "title": "Nöbet sırasında güvenli ilk yardım",
+      "slideText": "∗Nöbet genelikle 1-2 dk içinde sonlanır. \n∗Postiktal dönem olabilir. \n∗Hastayı güvenli bir alana almalı, düşmesi \nönlenmeli, başını yumuşak bir yere almalı. \n∗Hafif yana doğru yatırmalı. \n∗Çene kaslarını açmaya zorlamamalı, \n∗Kolonya koklatmak, su dökmek, kasılmasını \nönlemek için zor kullanmak.  YAPILMAMALI\nİLK MÜDAHELE\nI Status def!lse.",
+      "teaching": "Slaytın mesajı: Nöbet sırasında güvenli ilk yardım. Metin ve görselin ana fikri, nöbet sırasında güvenli ilk yardım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Çevreyi güvenli hale getirin, başı koruyun, süre tutun ve nöbet bitince yan pozisyon verin. Hastayı tutmayın, ağzına cisim/su/ilaç koymayın; nöbet 5 dk sürerse, tekrarlarsa veya ilk nöbetse acil yardım çağırın.",
+      "keep": "🎯 Çevreyi güvenli hale getirin, başı koruyun, süre tutun ve nöbet bitince yan pozisyon verin.",
+      "exam": "🚨 Acil/sınav odağı: evreyi güvenli hale getirin, başı koruyun, süre tutun ve nöbet bitince yan pozisyon verin."
+    },
+    {
+      "n": 37,
+      "title": "Status epileptikus tedavisi",
+      "slideText": "∗1. basamak tedavide iv sıvı içinde diazepam 5 \ndakika içinde 10 mg olarak verilebilir. \n∗2.basamak tedavide iv yolla fenitoin (epanutin \nampul 250 mg) verilebilir. \n∗Fenitoin 15-20 mg/kg dozunda en fazla 50 mg \nolacak şekilde verilebilir.(30 dk içinde) \n∗Levetirasetam infüzyonu,midazolam(0.2mg/kg) \n∗Entübasyon\nSTATUS EPİLEPTİKUS",
+      "teaching": "Slaytın mesajı: Status epileptikus tedavisi. Metin ve görselin ana fikri, status epileptikus tedavisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Slayttaki benzodiazepin ve fenitoin dozları yerel acil protokole göre doğrulanmalıdır. Güncel status yaklaşımı benzodiazepini geciktirmeden, ardından levetirasetam/fosfenitoin/valproat gibi ikinci basamak tedaviyi ve solunum-kardiyak izlemi kapsar.",
+      "keep": "🎯 Slayttaki benzodiazepin ve fenitoin dozları yerel acil protokole göre doğrulanmalıdır.",
+      "exam": "🚨 Acil/sınav odağı: layttaki benzodiazepin ve fenitoin dozları yerel acil protokole göre doğrulanmalıdır."
+    },
+    {
+      "n": 38,
+      "title": "Bilinç bozuklukları",
+      "slideText": "∗BİLİNÇ BOZUKLUKLARI",
+      "teaching": "Slaytın mesajı: Bilinç bozuklukları. Metin ve görselin ana fikri, bilinç bozuklukları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir. Seri pupilla, göz hareketi, motor yanıt ve solunum örüntüsü beyin sapı/hemisfer tutulumunu izlemeye yardım eder.",
+      "keep": "🎯 Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir.",
+      "exam": "⭐ Sınav odağı: ilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir."
+    },
+    {
+      "n": 39,
+      "title": "Uyanıklık ve bilinç düzeyleri",
+      "slideText": "∗Bilinçlilik :Kişi uyanık, kendisi ve çevresinden \nhaberdar durumdadır. \n∗Somnolans(letarji):Kişi uykuya eğilimli, sesli \nuyaranla uyanıp cevap verir, uyaran kesilince \ntekrar uyur. \n∗Stupor: Ağrılı uyarı ile hasta ile iletişim kurulabilir. \n3.BİLİNÇ BOZUKLUKLARI",
+      "teaching": "Slaytın mesajı: Uyanıklık ve bilinç düzeyleri. Metin ve görselin ana fikri, uyanıklık ve bilinç düzeyleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Somnolans uyarıyla uyanma, stupor yalnız güçlü uyarana kısa yanıt, koma amaçlı yanıtın yokluğudur. Terimler davranışsal tanımlardır; seri nörolojik muayene ve GKS/FOUR ile izlenir.",
+      "keep": "🎯 Somnolans uyarıyla uyanma, stupor yalnız güçlü uyarana kısa yanıt, koma amaçlı yanıtın yokluğudur.",
+      "exam": "⭐ Sınav odağı: omnolans uyarıyla uyanma, stupor yalnız güçlü uyarana kısa yanıt, koma amaçlı yanıtın yokluğudur."
+    },
+    {
+      "n": 40,
+      "title": "Uyanıklık ve yanıtın değerlendirilmesi",
+      "slideText": "UYANIKLIK-BİLİNÇ",
+      "teaching": "Slaytın mesajı: Uyanıklık ve yanıtın değerlendirilmesi. Metin ve görselin ana fikri, uyanıklık ve yanıtın değerlendirilmesi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde uyanıklık ve yanıtın değerlendirilmesi başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde uyanıklık ve yanıtın değerlendirilmesi başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde uyanıklık ve yanıtın değerlendirilmesi başlığını konumlandırır."
+    },
+    {
+      "n": 41,
+      "title": "Koma tanımı ve klinik anlamı",
+      "slideText": "∗Hasta ne sesli ,nede ağrılı uyarana sözlü  yanıt \nverebilir. \n∗Komanın derecesine göre ,ağrılı uyaranı eliyle \nuzaklaştırmaya çalışabilir. \n∗Koma bir hastalık olmayıp bir etiyopatolojik bir \nsüreçtir. \n∗Geri dönüşümlü nedenler düzeltilmezse ağır beyin \nhasarı veya beyin ölümü gelişebilir.\nBİLİNÇ DEĞİŞİKLİKLERİ\nko",
+      "teaching": "Slaytın mesajı: Koma tanımı ve klinik anlamı. Metin ve görselin ana fikri, koma tanımı ve klinik anlamı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Koma bir tanı değil; yaygın hemisfer işlev bozukluğu veya ARAS/beyin sapı hasarı sonucudur. Hipoglisemi, hipoksi, nöbet ve toksin gibi geri döndürülebilir nedenleri ilk dakikalarda araştırın.",
+      "keep": "🎯 Koma bir tanı değil; yaygın hemisfer işlev bozukluğu veya ARAS/beyin sapı hasarı sonucudur.",
+      "exam": "🚨 Acil/sınav odağı: oma bir tanı değil; yaygın hemisfer işlev bozukluğu veya ARAS/beyin sapı hasarı sonucudur."
+    },
+    {
+      "n": 42,
+      "title": "Koma etiyolojisi",
+      "slideText": "∗Yer kaplayıcı lezyon, \n∗Travma, enfeksiyon \n∗Hipoksik  iskemik nedenler \n∗İlaç aşırı kullanımı, ilaç reaksiyonu \n∗SAK \n∗Postiktal dönem \n∗Metabolik (hipoglisemi, hepatik ensefalopati, \nüremi, akc hastalığı, tiroid, elektrolit bozuklukları)\nNedenleri",
+      "teaching": "Slaytın mesajı: Koma etiyolojisi. Metin ve görselin ana fikri, koma etiyolojisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Yapısal, travmatik, enfeksiyöz, hipoksik-iskemik, toksik ve metabolik nedenler komaya yol açar. Glukoz, oksijenasyon, ilaç öyküsü ve pupiller; BT ve uygun laboratuvarla birlikte değerlendirilir.",
+      "keep": "🎯 Yapısal, travmatik, enfeksiyöz, hipoksik-iskemik, toksik ve metabolik nedenler komaya yol açar.",
+      "exam": "🚨 Acil/sınav odağı: apısal, travmatik, enfeksiyöz, hipoksik-iskemik, toksik ve metabolik nedenler komaya yol açar."
+    },
+    {
+      "n": 43,
+      "title": "Glasgow Koma Skalası",
+      "slideText": "KOMA SKORLAMASI\n↓\nBey!n Ölümünde3\n-\n> Myanlk Hastada 15",
+      "teaching": "Slaytın mesajı: Glasgow Koma Skalası. Metin ve görselin ana fikri, glasgow koma skalası başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: GKS göz (E), sözel (V), motor (M) yanıtı toplar; entübasyon, sedasyon, afazi ve işitme engeli puanı etkileyebilir. Tek puandan çok bileşenler ve zaman içindeki değişim kaydedilir.",
+      "keep": "🎯 GKS göz (E), sözel (V), motor (M) yanıtı toplar; entübasyon, sedasyon, afazi ve işitme engeli puanı etkileyebilir.",
+      "exam": "🚨 Acil/sınav odağı: KS göz (E), sözel (V), motor (M) yanıtı toplar; entübasyon, sedasyon, afazi ve işitme engeli puanı etkileyebilir."
+    },
+    {
+      "n": 44,
+      "title": "FOUR koma skoru",
+      "slideText": "FOUR SKORU(Cevapsızlığın tam ana hatları.)  \n∗FOUR skorunun GKS’a göre avantajları şöyle sıralanabilir: \n∗1.Entübe hastalar da skorlanabilir  \n∗2.Beyinsapı reflekslerinin durumunu içerir, böylece acil girişim ve \nprognoz hakkında bilgi verir. \n∗ 3. “Locked-in” ve muhtemelen vejetatif durumu ayırt edebilir \n∗4.Herniasyonun değişik safhalarını tanıyabilir. \n∗5.Hastane içi mortaliteyi daha iyi öngörebilir. \n∗6.Skorlar sonuçla daha iyi korelasyon göstermektedir. \n∗\nÖlüm düşük FOUR skorlu hastalarda, düşük GKS’lu hastalara göre daha fazla \ngörülmektedir \n∗Sonuç olarak komanın tanısında ve izlenmesinde yeni bir yaklaşıma gerek \nvardır, bu amaçla GKS yerine FOUR skor kullanımı yaygınlaşmaktadır. \n \n \n \nFOUR SKORU-Full Outline of UnResponsiveness",
+      "teaching": "Slaytın mesajı: FOUR koma skoru. Metin ve görselin ana fikri, four koma skoru başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: FOUR skoru göz, motor, beyin sapı refleksleri ve solunumu puanlar; entübe hastada sözel yanıt gerektirmez. GKS’nin yerine her ortamda geçtiği söylenemez; ölçek seçimi ve eğitim standardize edilmelidir.",
+      "keep": "🎯 FOUR skoru göz, motor, beyin sapı refleksleri ve solunumu puanlar; entübe hastada sözel yanıt gerektirmez.",
+      "exam": "🚨 Acil/sınav odağı: OUR skoru göz, motor, beyin sapı refleksleri ve solunumu puanlar; entübe hastada sözel yanıt gerektirmez."
+    },
+    {
+      "n": 45,
+      "title": "Koma skorlarının görsel özeti",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Koma skorlarının görsel özeti. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Görsel tablo puanlama/yanıt örneklerini özetler; hastanın en iyi motor yanıtını ve pupiller/kornea reflekslerini doğru kaydetmek seri karşılaştırmayı sağlar. Skor, klinik kararın yerine geçmez. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Görsel tablo puanlama/yanıt örneklerini özetler; hastanın en iyi motor yanıtını ve pupiller/kornea reflekslerini doğru kaydetmek seri karşılaştırmayı sağlar.",
+      "exam": "🚨 Acil/sınav odağı: örsel tablo puanlama/yanıt örneklerini özetler; hastanın en iyi motor yanıtını ve pupiller/kornea reflekslerini doğru kaydetmek seri karşılaştırmayı sağlar."
+    },
+    {
+      "n": 46,
+      "title": "İlk yaklaşım: ABC",
+      "slideText": "∗A(airway) \n∗B(breathing) \n∗C(circulation)\nİLK MÜDAHELE",
+      "teaching": "Slaytın mesajı: İlk yaklaşım: ABC. Metin ve görselin ana fikri, i̇lk yaklaşım: abc başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Acil hastada ABC: hava yolu güvenliği, oksijenasyon/ventilasyon ve dolaşım; paralelde kapiller glukoz, ateş ve travma değerlendirmesi. Boyun travması olasılığında servikal omurga korunur.",
+      "keep": "🎯 Acil hastada ABC: hava yolu güvenliği, oksijenasyon/ventilasyon ve dolaşım; paralelde kapiller glukoz, ateş ve travma değerlendirmesi.",
+      "exam": "⭐ Sınav odağı: cil hastada ABC: hava yolu güvenliği, oksijenasyon/ventilasyon ve dolaşım; paralelde kapiller glukoz, ateş ve travma değerlendirmesi."
+    },
+    {
+      "n": 47,
+      "title": "Stabilizasyon sonrası anamnez",
+      "slideText": "∗Acil durumda anamnez acil girişimler yapılırken \nalınmaya başlanır. \n∗Hasta dahili ve nörolojik açıdan stabilize edildikten \nsonra ayrıntılı anamnez alınabilir.\nİLK DEĞERLENDİRME",
+      "teaching": "Slaytın mesajı: Stabilizasyon sonrası anamnez. Metin ve görselin ana fikri, stabilizasyon sonrası anamnez başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Hayatı tehdit eden instabilite giderilirken kısa odak öykü alınır; stabilizasyondan sonra tanık ve ilaç/antikoagülan öyküsü tamamlanır. Son normal görülme zamanı inme tedavisi için kritik olabilir.",
+      "keep": "🎯 Hayatı tehdit eden instabilite giderilirken kısa odak öykü alınır; stabilizasyondan sonra tanık ve ilaç/antikoagülan öyküsü tamamlanır.",
+      "exam": "⭐ Sınav odağı: ayatı tehdit eden instabilite giderilirken kısa odak öykü alınır; stabilizasyondan sonra tanık ve ilaç/antikoagülan öyküsü tamamlanır."
+    },
+    {
+      "n": 48,
+      "title": "Sistemik ve nörolojik değerlendirme",
+      "slideText": "∗Bulantı, kusma, baş ağrısı, göğüs ağrısı \n∗Hastalık öyküsü, DM, HT, Kalp veya böbrek hastalığı, \nmadde alışkanlığı, kullandığı ilaçlar \n∗Genel görünüm, KB, nabız, ateş, solunum hızı ve tipi, \nuyarana cevabı, pupil genişliği, postüre bakmalı. \n∗Travmalı hastada servikal fraktüre dikkat etmeli!\nÖYKÜ-MUAYENE",
+      "teaching": "Slaytın mesajı: Sistemik ve nörolojik değerlendirme. Metin ve görselin ana fikri, sistemik ve nörolojik değerlendirme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Vital bulgular, pupil, postür, fokal bulgu, travma ve ilaç/madde maruziyetini değerlendirin. Ateş, hipoksi ve hipoglisemi nörolojik belirtiyi taklit edebilir veya kötüleştirebilir.",
+      "keep": "🎯 Vital bulgular, pupil, postür, fokal bulgu, travma ve ilaç/madde maruziyetini değerlendirin.",
+      "exam": "⭐ Sınav odağı: ital bulgular, pupil, postür, fokal bulgu, travma ve ilaç/madde maruziyetini değerlendirin."
+    },
+    {
+      "n": 49,
+      "title": "Komada nörolojik muayenenin amacı",
+      "slideText": "Komalı hastanın nörolojik bir anlayış içinde \nmuayenesi iki konuda yararlı bilgi verir: \n∗1- Komaya yol açan olay primer olarak merkezi \nsinir sisteminden mi kaynaklanmaktadır? \n∗2- Nedeni ne olursa olsun, merkezi sinir sistemi ne \nderece etkilenmiştir?",
+      "teaching": "Slaytın mesajı: Komada nörolojik muayenenin amacı. Metin ve görselin ana fikri, komada nörolojik muayenenin amacı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Nörolojik muayene lezyonun primer MSS kaynaklı olup olmadığını ve beyin sapı/hemisfer etkilenme derecesini gösterir. Asimetri ve beyin sapı bulgusu görüntüleme/yoğun bakım aciliyetini artırır.",
+      "keep": "🎯 Nörolojik muayene lezyonun primer MSS kaynaklı olup olmadığını ve beyin sapı/hemisfer etkilenme derecesini gösterir.",
+      "exam": "🚨 Acil/sınav odağı: örolojik muayene lezyonun primer MSS kaynaklı olup olmadığını ve beyin sapı/hemisfer etkilenme derecesini gösterir."
+    },
+    {
+      "n": 50,
+      "title": "Komada solunum örüntüleri",
+      "slideText": "∗Cheyne-Stokes solunumu \n∗Santral Nörojenik Hiperventilasyon \n∗Apnöstik Solunum \n∗Ataksik solunum\nSolunum",
+      "teaching": "Slaytın mesajı: Komada solunum örüntüleri. Metin ve görselin ana fikri, komada solunum örüntüleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir. Seri pupilla, göz hareketi, motor yanıt ve solunum örüntüsü beyin sapı/hemisfer tutulumunu izlemeye yardım eder.",
+      "keep": "🎯 Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir.",
+      "exam": "🚨 Acil/sınav odağı: ilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir."
+    },
+    {
+      "n": 51,
+      "title": "Cheyne–Stokes solunumu",
+      "slideText": "∗ Başlangıçta derinliği artan inspiryum-ekspiryum \nperiyodları giderek yüzeyselleşir ve kısa bir süre için \nsolunum durur. (Apne).  \n∗Apneyi izleyerek solunum ritmi yavaşça geriye döner, \ngiderek derinleşir ve benzer şekilde yavaşlayarak yeni \nbir apne ortaya çıkar.  \n∗ Bu solunum tipi çeşitli metabolik komalar ve özellikle \nkomaya yol açan sürecin iki yanlı serebral hemisfer \ndüzeyinde olduğu durumlarda görülür.\nCheyne-Stokes solunumu",
+      "teaching": "Slaytın mesajı: Cheyne–Stokes solunumu. Metin ve görselin ana fikri, cheyne–stokes solunumu başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Cheyne–Stokes’ta solunum derinliği artıp azalır ve apne olur; iki taraflı hemisfer/kalp yetmezliği veya metabolik bozuklukla görülebilir. Tek başına anatomik lokalizasyon kesinleştirmez.",
+      "keep": "🎯 Cheyne–Stokes’ta solunum derinliği artıp azalır ve apne olur; iki taraflı hemisfer/kalp yetmezliği veya metabolik bozuklukla görülebilir.",
+      "exam": "🚨 Acil/sınav odağı: heyne–Stokes’ta solunum derinliği artıp azalır ve apne olur; iki taraflı hemisfer/kalp yetmezliği veya metabolik bozuklukla görülebilir."
+    },
+    {
+      "n": 52,
+      "title": "Santral nörojenik hiperventilasyon",
+      "slideText": "∗Birbirini izleyen derin inspiryum ve ekspiryumdan \noluşan ve sıklığı dakikada 40 ile 70 arasında \ndeğişen bir solunum tipidir  \n∗Komaya yol açan patolojik sürecin mezensefalon - \nüst pons seviyesini etkilediğini gösterir.\nSantral Nörojenik Hiperventilasyon",
+      "teaching": "Slaytın mesajı: Santral nörojenik hiperventilasyon. Metin ve görselin ana fikri, santral nörojenik hiperventilasyon başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Santral nörojenik hiperventilasyon hızlı-derin solunumdur ve orta beyin/üst pons etkilenmesini düşündürebilir; önce metabolik asidoz, hipoksi, sepsis gibi sistemik nedenleri dışlayın.",
+      "keep": "🎯 Santral nörojenik hiperventilasyon hızlı-derin solunumdur ve orta beyin/üst pons etkilenmesini düşündürebilir; önce metabolik asidoz, hipoksi, sepsis gibi sistemik nedenleri dışlayın.",
+      "exam": "🚨 Acil/sınav odağı: antral nörojenik hiperventilasyon hızlı-derin solunumdur ve orta beyin/üst pons etkilenmesini düşündürebilir; önce metabolik asidoz, hipoksi, sepsis gibi sistemik nedenleri dışlayın."
+    },
+    {
+      "n": 53,
+      "title": "Apnöstik solunum",
+      "slideText": "∗Apnöstik Solunum: Her inspiryumu izleyen bir apne \nperiyodu vardır . \n∗Orta-alt pons seviyesindeki lezyonlarda ortaya \nçıkar\nApnöstik Solunum",
+      "teaching": "Slaytın mesajı: Apnöstik solunum. Metin ve görselin ana fikri, apnöstik solunum başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Apnöstik solunum uzamış inspiryum ve inspiryum sonu duraklama örüntüsüdür; pontin merkezlerin hasarıyla ilişkili olabilir. Havayolu/ventilasyon desteği önceliklidir.",
+      "keep": "🎯 Apnöstik solunum uzamış inspiryum ve inspiryum sonu duraklama örüntüsüdür; pontin merkezlerin hasarıyla ilişkili olabilir.",
+      "exam": "⭐ Sınav odağı: pnöstik solunum uzamış inspiryum ve inspiryum sonu duraklama örüntüsüdür; pontin merkezlerin hasarıyla ilişkili olabilir."
+    },
+    {
+      "n": 54,
+      "title": "Ataksik solunum",
+      "slideText": "∗Son derece düzensiz bir solunum ritmidir ve aşağı \nbeyinsapı (bulbus) lezyonu, dolayısıyla kötü bir \nprognozu gösterir  \nAtaksik Solunum",
+      "teaching": "Slaytın mesajı: Ataksik solunum. Metin ve görselin ana fikri, ataksik solunum başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Ataksik/biot solunumu düzensiz ve kümelenmiş apnelerle seyreder; medulla/alt beyin sapı hasarı ve kötüleşme olasılığı açısından acildir.",
+      "keep": "🎯 Ataksik/biot solunumu düzensiz ve kümelenmiş apnelerle seyreder; medulla/alt beyin sapı hasarı ve kötüleşme olasılığı açısından acildir.",
+      "exam": "⭐ Sınav odağı: taksik/biot solunumu düzensiz ve kümelenmiş apnelerle seyreder; medulla/alt beyin sapı hasarı ve kötüleşme olasılığı açısından acildir."
+    },
+    {
+      "n": 55,
+      "title": "Solunum paternlerinin beyin sapıyla ilişkisi",
+      "slideText": "KOMADA SOLUNUM",
+      "teaching": "Slaytın mesajı: Solunum paternlerinin beyin sapıyla ilişkisi. Metin ve görselin ana fikri, solunum paternlerinin beyin sapıyla ilişkisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir. Seri pupilla, göz hareketi, motor yanıt ve solunum örüntüsü beyin sapı/hemisfer tutulumunu izlemeye yardım eder.",
+      "keep": "🎯 Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir.",
+      "exam": "🚨 Acil/sınav odağı: ilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir."
+    },
+    {
+      "n": 56,
+      "title": "Komada pupil muayenesi ve herniasyon",
+      "slideText": "∗\n Komalı hastada pupillalar normal büyüklükte, eşit ve ışık refleksi normal  olabilir. \n  \n∗\nİki yanlı ileri derecede dar pupilla (iğne başı pupilla):  \n∗\nMorfin zehirlenmesi, talamus ve pons kanamalarında görülür. Talamus kanamasında ışığa \ncevap yoktur, gözler aşağı ve içe bakar. Pons kanamasında ise ışık refleksi korunmuştur. \n∗\nTek taraflı geniş ve ışığa cevabı azalmış pupilla:  \n∗\n Geniş pupilla tarafındaki beyin hemisferinde kitle etkisi yapan lezyon (tümör-hematom). \nMekanizma: Kitlenin bulunduğu tarafta temporal lobun unkusu tentorium serebelli \naçıklığından aşağıya doğru fıtıklaşarak n. oculomotorius‘u bastırır. Buna temporal, unkal veya \ntranstentoryal herniasyon denir  \n∗\nİki yanlı genişlemiş ve ışık cevabı azalmış/kayıp pupilla:  \n∗\nOrta beyin yapılarının yaygın ve ağır şekilde etkilendiğini gösterir. Pupillalar genellikle 5 \nmilimetreden büyüktür ve ışık refleksi kaybolmuştur \nPupil değerlendirmesi",
+      "teaching": "Slaytın mesajı: Komada pupil muayenesi ve herniasyon. Metin ve görselin ana fikri, komada pupil muayenesi ve herniasyon başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tek taraflı geniş pupil ve bilinç kötüleşmesi unkal herniasyonda III. sinir basısına bağlıdır; iki taraflı sabit geniş pupil ağır orta beyin etkilenmesini düşündürür. Opioid, ilaç ve göz travması da dışlanmalıdır.",
+      "keep": "🎯 Tek taraflı geniş pupil ve bilinç kötüleşmesi unkal herniasyonda III.",
+      "exam": "🚨 Acil/sınav odağı: ek taraflı geniş pupil ve bilinç kötüleşmesi unkal herniasyonda III."
+    },
+    {
+      "n": 57,
+      "title": "Pupil değerlendirmesi — görsel örnek",
+      "slideText": "Pupil değerlendirmesi",
+      "teaching": "Slaytın mesajı: Pupil değerlendirmesi — görsel örnek. Metin ve görselin ana fikri, pupil değerlendirmesi — görsel örnek başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir. Seri pupilla, göz hareketi, motor yanıt ve solunum örüntüsü beyin sapı/hemisfer tutulumunu izlemeye yardım eder.",
+      "keep": "🎯 Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir.",
+      "exam": "⭐ Sınav odağı: ilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir."
+    },
+    {
+      "n": 58,
+      "title": "Gözlerin spontan ve refleks hareketleri",
+      "slideText": "Gözlerin istirahat pozisyonu ile spontan ve refleks göz hareketleri incelenir. \n \n \n1-Gözler kendiliğinden sağa-sola hareket edebilir. \n (Spontan salınım hareketleri). Beyinsapının sağlam olduğu. \n \n \n2- Gözler orta hatta ve hareketsiz olabilir. Bu durumda iki olasılık , \n \n \na. Beyinsapı sağlamdır, fakat o sırada göz hareketi yoktur \n \n \nb. Beyinsapı işlevleri bozulduğundan bu hareketler yapılamamaktadır. \n \n İkisi arasında ayırım iki tür refleks göz hareketi aranarak yapılır:\nGöz Küreleri",
+      "teaching": "Slaytın mesajı: Gözlerin spontan ve refleks hareketleri. Metin ve görselin ana fikri, gözlerin spontan ve refleks hareketleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Spontan göz hareketleri ve bakış deviasyonu beyin sapı ve hemisfer ağlarını değerlendirir. Koma muayenesinde okülosefalik refleks öncesi servikal travma dışlanmalıdır.",
+      "keep": "🎯 Spontan göz hareketleri ve bakış deviasyonu beyin sapı ve hemisfer ağlarını değerlendirir.",
+      "exam": "⭐ Sınav odağı: pontan göz hareketleri ve bakış deviasyonu beyin sapı ve hemisfer ağlarını değerlendirir."
+    },
+    {
+      "n": 59,
+      "title": "Okülosefalik ve okülovestibüler refleksler",
+      "slideText": "İkisi arasında ayırım iki tür refleks göz hareketi aranarak yapılır: \n∗ \nA. Okülosefalik Refleks (Bebek gözü hareketi: “Doll’s head \neye movement”): Gözler açık tutularak hekim hastanın başını \niki eliyle kavrar hızla sağa ve sola çevirir. Beyinsapı sağlamsa \nher iki göz başın çevrildiği yönün karşı tarafına sapar. Komanın \nbeyinsapını etkilediği durumlarda ise bu sapma görülmez, \ngözler ilk pozisyonlarında kalır . \n∗ \nB. Okülovestibüler refleks: Gözler açık tutularak dış kulak \nyoluna yaklaşık 50 ml buzlu su şırınga edilir. Beyinsapı \nsağlamsa gözler yavaşça uyarılan kulağa doğru sapar. Aksi \nhalde gözlerde bir hareket görülmez",
+      "teaching": "Slaytın mesajı: Okülosefalik ve okülovestibüler refleksler. Metin ve görselin ana fikri, okülosefalik ve okülovestibüler refleksler başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Okülosefalik refleks baş hareketiyle vestibülo-oküler cevabı, okülovestibüler refleks soğuk kalorik uyarıyla beyin sapı yolunu sınar. Yöntemler eğitimli klinisyen ve uygun koşullarda uygulanır; servikal yaralanmada baş çevrilmez.",
+      "keep": "🎯 Okülosefalik refleks baş hareketiyle vestibülo-oküler cevabı, okülovestibüler refleks soğuk kalorik uyarıyla beyin sapı yolunu sınar.",
+      "exam": "🚨 Acil/sınav odağı: külosefalik refleks baş hareketiyle vestibülo-oküler cevabı, okülovestibüler refleks soğuk kalorik uyarıyla beyin sapı yolunu sınar."
+    },
+    {
+      "n": 60,
+      "title": "Göz pozisyonu ve beyin sapı bulguları",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Göz pozisyonu ve beyin sapı bulguları. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde göz pozisyonu ve beyin sapı bulguları başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde göz pozisyonu ve beyin sapı bulguları başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde göz pozisyonu ve beyin sapı bulguları başlığını konumlandırır."
+    },
+    {
+      "n": 61,
+      "title": "Komada motor sistem muayenesi",
+      "slideText": "∗KOMADA MOTOR SİSTEM MUAYENESİ",
+      "teaching": "Slaytın mesajı: Komada motor sistem muayenesi. Metin ve görselin ana fikri, komada motor sistem muayenesi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir. Seri pupilla, göz hareketi, motor yanıt ve solunum örüntüsü beyin sapı/hemisfer tutulumunu izlemeye yardım eder.",
+      "keep": "🎯 Bilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir.",
+      "exam": "🚨 Acil/sınav odağı: ilinç değişikliği havayolu/ventilasyon, glukoz ve geri döndürülebilir nedenler açısından acildir."
+    },
+    {
+      "n": 62,
+      "title": "Dekortike postür",
+      "slideText": "∗Dekortikasyon rigiditesi/postürü:üst ekstremitede \nfleksiyon, bacaklar ekstansiyon \n∗Anlamı: Beyin korteksinin veya serebral \nhemisferlerin ağır hasar gördüğünü gösterir. Beyin \nsapı işlevleri korunmuştur ancak üst merkezlerle \nbağlantı kopmuştur.\nKomalı hastada kendiliğinden veya \nağrılı uyaranla ortaya çıkan",
+      "teaching": "Slaytın mesajı: Dekortike postür. Metin ve görselin ana fikri, dekortike postür başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Dekortike postürde kollar fleksiyonda, bacaklar ekstansiyondadır; üst merkez yollarının beyin sapına göre daha yukarı düzeyde etkilenmesine işaret eder. Seri değişim kötüleşme göstergesi olabilir.",
+      "keep": "🎯 Dekortike postürde kollar fleksiyonda, bacaklar ekstansiyondadır; üst merkez yollarının beyin sapına göre daha yukarı düzeyde etkilenmesine işaret eder.",
+      "exam": "🚨 Acil/sınav odağı: ekortike postürde kollar fleksiyonda, bacaklar ekstansiyondadır; üst merkez yollarının beyin sapına göre daha yukarı düzeyde etkilenmesine işaret eder."
+    },
+    {
+      "n": 63,
+      "title": "Deserebre postür",
+      "slideText": "∗Deserebrasyon rigiditesi/postürü: Kollar ve \nbacaklar ekstansiyondadır. \n∗Anlamı: Orta beyin veya beyin sapı düzeyinde çok \ndaha derin ve şiddetli bir hasara işaret eder. \nDekortike postüre göre tablonun daha ağır \nolduğunu gösterir. \n~\nDaha eğ\"rb\"rtable.",
+      "teaching": "Slaytın mesajı: Deserebre postür. Metin ve görselin ana fikri, deserebre postür başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Deserebre ekstansör postür, orta beyin/üst beyin sapı hasarı veya ağır hemisfer etkilenmesiyle görülebilir. Dekortikasyona göre daha kötü seyirle ilişkilendirilebilir ancak tek başına prognoz belirlemez.",
+      "keep": "🎯 Deserebre ekstansör postür, orta beyin/üst beyin sapı hasarı veya ağır hemisfer etkilenmesiyle görülebilir.",
+      "exam": "⭐ Sınav odağı: eserebre ekstansör postür, orta beyin/üst beyin sapı hasarı veya ağır hemisfer etkilenmesiyle görülebilir."
+    },
+    {
+      "n": 64,
+      "title": "Nörolojik muayene",
+      "slideText": "Muayene",
+      "teaching": "Slaytın mesajı: Nörolojik muayene. Metin ve görselin ana fikri, nörolojik muayene başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde nörolojik muayene başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde nörolojik muayene başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde nörolojik muayene başlığını konumlandırır."
+    },
+    {
+      "n": 65,
+      "title": "Metabolik/toksikolojik koma incelemesi",
+      "slideText": "∗Komadaki hastada metabolik ve toksikolojik açıdan \ntüm kan incelemeleri yapılmalı. \n∗Bilinç düzeyine ek olarak ajitasyon, konfüzyon, \nmotor fenomen(aksiyon tremoru, miyokloni) \ngörülebilir.\nKOMA",
+      "teaching": "Slaytın mesajı: Metabolik/toksikolojik koma incelemesi. Metin ve görselin ana fikri, metabolik/toksikolojik koma incelemesi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Metabolik/toksik koma için kan şekeri, elektrolit, böbrek/karaciğer, kan gazı ve toksikoloji öyküye göre değerlendirilir. Miyokloni/tremor görülebilir; EEG nonkonvülzif statusu araştırmada yararlıdır.",
+      "keep": "🎯 Metabolik/toksik koma için kan şekeri, elektrolit, böbrek/karaciğer, kan gazı ve toksikoloji öyküye göre değerlendirilir.",
+      "exam": "🚨 Acil/sınav odağı: etabolik/toksik koma için kan şekeri, elektrolit, böbrek/karaciğer, kan gazı ve toksikoloji öyküye göre değerlendirilir."
+    },
+    {
+      "n": 66,
+      "title": "Koma tedavisi",
+      "slideText": "∗Altta yatan nedene yönelik tedavi, \n∗Antiödem tedavisi(Mannitol,deksametazon..) \n∗Destek tedaviler\nKOMA TEDAVİSİ",
+      "teaching": "Slaytın mesajı: Koma tedavisi. Metin ve görselin ana fikri, koma tedavisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tedavi nedeni düzeltmek, havayolu/dolaşımı korumak ve komplikasyonları önlemektir. Mannitol/hipertonik salin yalnız uygun kitle etkisi/ICP endikasyonunda; kortikosteroid her komada rutin değildir.",
+      "keep": "🎯 Tedavi nedeni düzeltmek, havayolu/dolaşımı korumak ve komplikasyonları önlemektir.",
+      "exam": "🚨 Acil/sınav odağı: edavi nedeni düzeltmek, havayolu/dolaşımı korumak ve komplikasyonları önlemektir."
+    },
+    {
+      "n": 67,
+      "title": "İnme",
+      "slideText": "∗İNME",
+      "teaching": "Slaytın mesajı: İnme. Metin ve görselin ana fikri, i̇nme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde i̇nme başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde i̇nme başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde i̇nme başlığını konumlandırır."
+    },
+    {
+      "n": 68,
+      "title": "İnme türleri",
+      "slideText": "4.İNME\n∗1.İskemik inme: \n.aterotrombotik, \n.kardiyoembolik \n∗2.Hemorajik inme: \n.SAK, \n.İntrakranyal hemoraji, \n.Subduralhemoraji, \n.Epiduralhemoraji",
+      "teaching": "Slaytın mesajı: İnme türleri. Metin ve görselin ana fikri, i̇nme türleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: İskemik tıkanma ile kanama klinik olarak ayırt edilemez; antitrombotik vermeden önce BT gerekir. Epidural/subdural kanama çoğunlukla travma bağlamında değerlendirilir.",
+      "keep": "🎯 İskemik tıkanma ile kanama klinik olarak ayırt edilemez; antitrombotik vermeden önce BT gerekir.",
+      "exam": "⭐ Sınav odağı: skemik tıkanma ile kanama klinik olarak ayırt edilemez; antitrombotik vermeden önce BT gerekir."
+    },
+    {
+      "n": 69,
+      "title": "İskemik inme",
+      "slideText": "∗İSKEMİK İNME",
+      "teaching": "Slaytın mesajı: İskemik inme. Metin ve görselin ana fikri, i̇skemik inme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla. Reperfüzyon uygunluğunu inme ekibi hızla değerlendirir.",
+      "keep": "🎯 Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla.",
+      "exam": "⭐ Sınav odağı: kut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla."
+    },
+    {
+      "n": 70,
+      "title": "İskemik inme nedenleri",
+      "slideText": "∗Büyük damar hastalığı \n∗Kardiyoembolik \n∗Ateroskleroz \n∗Diğer nedenler\nİSKEMİK İNME",
+      "teaching": "Slaytın mesajı: İskemik inme nedenleri. Metin ve görselin ana fikri, i̇skemik inme nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla. Reperfüzyon uygunluğunu inme ekibi hızla değerlendirir.",
+      "keep": "🎯 Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla.",
+      "exam": "⭐ Sınav odağı: kut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla."
+    },
+    {
+      "n": 71,
+      "title": "Hiperkoagülabilite nedenleri",
+      "slideText": "∗Faktör V leiden mutasyonu \n∗Protrombin gen mutasyonu \n∗Protein S ve C hastalıkları \n∗Antitrombin ııı  \n∗Kalıtsal homosisteinemi\nEdinsel hiperkoagülopatiler",
+      "teaching": "Slaytın mesajı: Hiperkoagülabilite nedenleri. Metin ve görselin ana fikri, hiperkoagülabilite nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde hiperkoagülabilite nedenleri başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde hiperkoagülabilite nedenleri başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde hiperkoagülabilite nedenleri başlığını konumlandırır."
+    },
+    {
+      "n": 72,
+      "title": "İnmenin klinik bulguları",
+      "slideText": "Klinik Bulgular\n∗Ani gelişen güçsüzlük, hissizlik.(genellikle bir \nyarıda olan felç durumu) \n∗Konfüzyon, konuşma ve anlama güçlüğü \n∗Ani şiddetli görme bulanıklığı \n∗Sersemlik, denge kaybı \n∗Ani başlayan nedeni bilinmeyen baş ağrısı",
+      "teaching": "Slaytın mesajı: İnmenin klinik bulguları. Metin ve görselin ana fikri, i̇nmenin klinik bulguları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: BE-FAST: denge, görme, yüz-kol güçsüzlüğü ve konuşma; ani başlangıç, son iyi görülme zamanı ve antikoagülan kullanımı kaydedilir. Posterior dolaşım inmesi baş dönmesi/ataksiyle gelebilir.",
+      "keep": "🎯 BE-FAST: denge, görme, yüz-kol güçsüzlüğü ve konuşma; ani başlangıç, son iyi görülme zamanı ve antikoagülan kullanımı kaydedilir.",
+      "exam": "⭐ Sınav odağı: E-FAST: denge, görme, yüz-kol güçsüzlüğü ve konuşma; ani başlangıç, son iyi görülme zamanı ve antikoagülan kullanımı kaydedilir."
+    },
+    {
+      "n": 73,
+      "title": "Geçici iskemik atak ve doku temelli tanım",
+      "slideText": "Geçici İskemik Atak(TIA)\n∗24 saatten kısa geçici, ani başlangıçlı, ilerleyici \nolmayan  beyin, retina veya kohlea fokal iskemisine \nbağlı bulgular. \n∗Çoğu 5-20 dk içinde sonlanır. \n∗1 saatten uzun süren ataklar küçük infarktlarla sonlanır. \n∗Süreye bakılmaksızın BT veya MR da lezyon varsa inme \nolarak değerlendirilmeli. \n∗TIA demek için klinik tamamen düzelmeli \n∗BT ve MR tamamen normal olmalı.",
+      "teaching": "Slaytın mesajı: Geçici iskemik atak ve doku temelli tanım. Metin ve görselin ana fikri, geçici iskemik atak ve doku temelli tanım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Güncel GİA tanımı doku temellidir: akut infarkt olmadan geçici fokal nörolojik iskemi. Süre 24 saatten kısa diye tanı konmaz; DWI infarktı varsa belirtiler geçse de iskemik inmedir.",
+      "keep": "🎯 Güncel GİA tanımı doku temellidir: akut infarkt olmadan geçici fokal nörolojik iskemi.",
+      "exam": "⭐ Sınav odağı: üncel GİA tanımı doku temellidir: akut infarkt olmadan geçici fokal nörolojik iskemi."
+    },
+    {
+      "n": 74,
+      "title": "GİA: erken inme riski ve acil korunma",
+      "slideText": "Geçici İskemik Atak\n∗Kaynaklar TIA nın inmenin en önemli habercisi \nolduğunu gösterir. TIA ların 1/3 ü 90 gün sonra \ninme atağına dönüşebilir. \n∗İskemik inmede yapılan önleyici tedaviler TIA \niçinde uygulanır.  \n∗Etiyoloji taranır, acil tedaviye ihtiyaç vardır.",
+      "teaching": "Slaytın mesajı: GİA: erken inme riski ve acil korunma. Metin ve görselin ana fikri, gi̇a: erken inme riski ve acil korunma başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: GİA erken inme uyarısıdır; aynı gün etiyoloji araştırması, damar/kalp incelemesi ve risk temelli antitrombotik/statin/karotis yaklaşımı gerekir. Slayttaki “üçte biri” oranı bireysel risk olarak kullanılmamalı; güncel risk tedaviyle değişir.",
+      "keep": "🎯 GİA erken inme uyarısıdır; aynı gün etiyoloji araştırması, damar/kalp incelemesi ve risk temelli antitrombotik/statin/karotis yaklaşımı gerekir.",
+      "exam": "⭐ Sınav odağı: İA erken inme uyarısıdır; aynı gün etiyoloji araştırması, damar/kalp incelemesi ve risk temelli antitrombotik/statin/karotis yaklaşımı gerekir."
+    },
+    {
+      "n": 75,
+      "title": "Vertebrobaziler GİA belirtileri",
+      "slideText": "Vertebrobasiler geçici iskemik atak \nbelirtileri\n∗Unilateral veya bilateral güçsüzlük,beceriksizlik \n∗Çapraz duyu kaybı ve parestezi \n∗Homonim görme alanı değişiklikleri veya binoküler \ngörme kaybı. \n∗Vertigo, disfaji, diplopi,dizartri ve ataksi gibi \nsemptomların en az ikisi.",
+      "teaching": "Slaytın mesajı: Vertebrobaziler GİA belirtileri. Metin ve görselin ana fikri, vertebrobaziler gi̇a belirtileri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Çift görme, dizartri, disfaji, ataksi, çapraz duyu kaybı ve bilateral bulgular vertebrobaziler iskemi düşündürür. Tek başına vertigo özgül değildir; akut dengesizlik ve vasküler riskte posterior inme dışlanır.",
+      "keep": "🎯 Çift görme, dizartri, disfaji, ataksi, çapraz duyu kaybı ve bilateral bulgular vertebrobaziler iskemi düşündürür.",
+      "exam": "⭐ Sınav odağı: ift görme, dizartri, disfaji, ataksi, çapraz duyu kaybı ve bilateral bulgular vertebrobaziler iskemi düşündürür."
+    },
+    {
+      "n": 76,
+      "title": "Amaurosis fugax",
+      "slideText": "Amorozis Fugax\n∗Ani başlangıçlı,sisli puslu, perde inmiş gibi bulanık \ngörme. \n∗Görme paterninin aşağıdan yukarıya doğru perde \nşeklinde bozulması(%15-20) \n∗Daha az merkezi görme kaybı.(Retinanın azalmış \nkan akımına bağlıdır.) \n∗Görme kaybı, ani ağrısız,genelde 1-5 dk arası, \nnadiren 30 dkdan uzun sürer.",
+      "teaching": "Slaytın mesajı: Amaurosis fugax. Metin ve görselin ana fikri, amaurosis fugax başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Amaurosis fugax retinal geçici iskemi olup çoğu kez ipsilateral karotis embolisini düşündürür. Ani ağrısız monoküler perde görme inme eşdeğeridir; acil damar/kalp değerlendirmesi ve sekonder korunma gerekir.",
+      "keep": "🎯 Amaurosis fugax retinal geçici iskemi olup çoğu kez ipsilateral karotis embolisini düşündürür.",
+      "exam": "⭐ Sınav odağı: maurosis fugax retinal geçici iskemi olup çoğu kez ipsilateral karotis embolisini düşündürür."
+    },
+    {
+      "n": 77,
+      "title": "İnmede tanı",
+      "slideText": "∗İNMEDE TANI",
+      "teaching": "Slaytın mesajı: İnmede tanı. Metin ve görselin ana fikri, i̇nmede tanı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde i̇nmede tanı başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde i̇nmede tanı başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde i̇nmede tanı başlığını konumlandırır."
+    },
+    {
+      "n": 78,
+      "title": "İnme görüntüleme yöntemleri",
+      "slideText": "∗Bilgisayarlı Beyin tomografisi \n∗Difüzyon MR  \n∗Beyin MR \n∗Mr Anjıo \n∗BT Anjıo\nİNMEDE TANI",
+      "teaching": "Slaytın mesajı: İnme görüntüleme yöntemleri. Metin ve görselin ana fikri, i̇nme görüntüleme yöntemleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Kontrastsız BT kanamayı dışlar; CTA büyük damar oklüzyonunu, DWI-MR küçük/erken infarktı gösterir. Görüntüleme seçimi tedaviyi geciktirmeyecek şekilde yapılır.",
+      "keep": "🎯 Kontrastsız BT kanamayı dışlar; CTA büyük damar oklüzyonunu, DWI-MR küçük/erken infarktı gösterir.",
+      "exam": "⭐ Sınav odağı: ontrastsız BT kanamayı dışlar; CTA büyük damar oklüzyonunu, DWI-MR küçük/erken infarktı gösterir."
+    },
+    {
+      "n": 79,
+      "title": "Sol MCA infarktı görüntüsü",
+      "slideText": "Solda total MCA infarktı\n#",
+      "teaching": "Slaytın mesajı: Sol MCA infarktı görüntüsü. Metin ve görselin ana fikri, sol mca infarktı görüntüsü başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: MCA alanının geniş infarktı karşı tarafta yüz-kol baskın kuvvetsizlik, duyu kaybı, bakış deviasyonu ve dominant hemisferde afazi yapabilir. Görsel alan dağılımını klinik defisitle eşleyin.",
+      "keep": "🎯 MCA alanının geniş infarktı karşı tarafta yüz-kol baskın kuvvetsizlik, duyu kaybı, bakış deviasyonu ve dominant hemisferde afazi yapabilir.",
+      "exam": "⭐ Sınav odağı: CA alanının geniş infarktı karşı tarafta yüz-kol baskın kuvvetsizlik, duyu kaybı, bakış deviasyonu ve dominant hemisferde afazi yapabilir."
+    },
+    {
+      "n": 80,
+      "title": "Sağ MCA infarktı görüntüsü",
+      "slideText": "Sağda MCA alanına uyan infarkt\n刜",
+      "teaching": "Slaytın mesajı: Sağ MCA infarktı görüntüsü. Metin ve görselin ana fikri, sağ mca infarktı görüntüsü başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Sağ MCA infarktı sol taraflı defisit ve dominant olmayan hemisfer tutulumunda ihmal/uzaysal dikkatsizlik yapabilir. Görüntülenen taraf değil, hastanın tarafına göre defisit tarif edilir.",
+      "keep": "🎯 Sağ MCA infarktı sol taraflı defisit ve dominant olmayan hemisfer tutulumunda ihmal/uzaysal dikkatsizlik yapabilir.",
+      "exam": "⭐ Sınav odağı: ağ MCA infarktı sol taraflı defisit ve dominant olmayan hemisfer tutulumunda ihmal/uzaysal dikkatsizlik yapabilir."
+    },
+    {
+      "n": 81,
+      "title": "İnmenin ikincil korunması",
+      "slideText": "TEDAVİ\n∗Kan basıncı kontrolü \n∗Diyabet yönetimi \n∗Lipit yönetimi \n∗Sigarayı bırakma \n∗Alkolü sınırlama. \n∗Kilo verme,fiziksel aktivite \n∗Karotid arter müdaheleleri \n∗Antiagregan ilaçlar \n∗Statinler.",
+      "teaching": "Slaytın mesajı: İnmenin ikincil korunması. Metin ve görselin ana fikri, i̇nmenin ikincil korunması başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Sekonder korunma nedeni belirlemeye bağlıdır: antiplatelet çoğu nonkardiyoembolik inmede, antikoagülan AF’de, statin/HT-diyabet kontrolü ve sigara bırakma uygun hastada. Akut fazla uzun dönem korunmayı ayırın.",
+      "keep": "🎯 Sekonder korunma nedeni belirlemeye bağlıdır: antiplatelet çoğu nonkardiyoembolik inmede, antikoagülan AF’de, statin/HT-diyabet kontrolü ve sigara bırakma uygun hastada.",
+      "exam": "⭐ Sınav odağı: ekonder korunma nedeni belirlemeye bağlıdır: antiplatelet çoğu nonkardiyoembolik inmede, antikoagülan AF’de, statin/HT-diyabet kontrolü ve sigara bırakma uygun hastada."
+    },
+    {
+      "n": 82,
+      "title": "Akut iskemik inmede IV tromboliz",
+      "slideText": "Akut İskemik İnmede\nTrombolitik tedavi: \n∗İskemik inmenin ilk4.5 saatinde iv verilen doku plasminojen \naktivatörü verilir. Parezi ve prognozda oldukça etkilidir. \n∗Ancak bu tedavi erken dönemde beyin kanama riskini ve \nbuna bağlı ölümleri artırabilmektedir. \n∗Bu nedenle inme konusunda uzman ve iyi organize edilmiş \nkurumlarda endike ve kontendike durumlar ayrıntılı \nincelendikten sonra verilmeli. \n∗Tedavinin ilk 4.5 saatte olması, hızlıca hastaneye varış \naçısından önemli.",
+      "teaching": "Slaytın mesajı: Akut iskemik inmede IV tromboliz. Metin ve görselin ana fikri, akut iskemik inmede iv tromboliz başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: IV tromboliz seçilmiş iskemik inmede son iyi görülmeden itibaren genellikle 4,5 saat içinde verilir; başlangıcı bilinmeyen/uzamış pencerede görüntüleme temelli seçilmiş hastalar olabilir. Kanama riski ve kontrendikasyonlar ekipçe değerlendirilir.",
+      "keep": "🎯 IV tromboliz seçilmiş iskemik inmede son iyi görülmeden itibaren genellikle 4,5 saat içinde verilir; başlangıcı bilinmeyen/uzamış pencerede görüntüleme temelli seçilmiş hastalar olabilir.",
+      "exam": "🚨 Acil/sınav odağı: V tromboliz seçilmiş iskemik inmede son iyi görülmeden itibaren genellikle 4,5 saat içinde verilir; başlangıcı bilinmeyen/uzamış pencerede görüntüleme temelli seçilmiş hastalar olabilir."
+    },
+    {
+      "n": 83,
+      "title": "Mekanik trombektomi",
+      "slideText": "Akut İskemik İnmede\nMekanik tromboliz veya trombektomi : \n∗İlaçla tromboliz veya tek başına uygulanabilir. \n∗Mekanik pıhtı tedavisi, trombüsün parçalanması, \nçıkarılması şeklinde uygulanır. \n∗Farklı cihazlarla, trombüsün kavranarak \nçıkarılması, aspire edilmesi veya stentle damar \narasına sıkıştırıldıktan sonra çıkarılması yöntemleri \nkullanılır.",
+      "teaching": "Slaytın mesajı: Mekanik trombektomi. Metin ve görselin ana fikri, mekanik trombektomi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Mekanik trombektomi, seçilmiş büyük damar oklüzyonunda kateterle pıhtı çıkarır; IV tromboliz uygunsa trombektomiyi beklerken uygulanabilir. İşlem sonrası reperfüzyon/kanama ve ödem izlenir.",
+      "keep": "🎯 Mekanik trombektomi, seçilmiş büyük damar oklüzyonunda kateterle pıhtı çıkarır; IV tromboliz uygunsa trombektomiyi beklerken uygulanabilir.",
+      "exam": "🚨 Acil/sınav odağı: ekanik trombektomi, seçilmiş büyük damar oklüzyonunda kateterle pıhtı çıkarır; IV tromboliz uygunsa trombektomiyi beklerken uygulanabilir."
+    },
+    {
+      "n": 84,
+      "title": "Hemorajik inme",
+      "slideText": "∗HEMORAJİK İNME",
+      "teaching": "Slaytın mesajı: Hemorajik inme. Metin ve görselin ana fikri, hemorajik inme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla. Reperfüzyon uygunluğunu inme ekibi hızla değerlendirir.",
+      "keep": "🎯 Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla.",
+      "exam": "⭐ Sınav odağı: kut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla."
+    },
+    {
+      "n": 85,
+      "title": "Hemorajik inme — görüntüleme/örnek",
+      "slideText": "HEMORAJİK İNME",
+      "teaching": "Slaytın mesajı: Hemorajik inme — görüntüleme/örnek. Metin ve görselin ana fikri, hemorajik inme — görüntüleme/örnek başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla. Reperfüzyon uygunluğunu inme ekibi hızla değerlendirir.",
+      "keep": "🎯 Akut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla.",
+      "exam": "⭐ Sınav odağı: kut defisitte son iyi görülme zamanını belirle, glukozu ölç ve kanamayı görüntülemeyle dışla."
+    },
+    {
+      "n": 86,
+      "title": "Talamik kanama",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Talamik kanama. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Talamik hematomda derin küçük damar ve hipertansiyon sık; talamusun duyusal/uyanıklık ağları nedeniyle duyu kaybı, göz hareketi ve bilinç bozukluğu gelişebilir. Ventriküle açılırsa hidrosefali riski vardır. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Talamik hematomda derin küçük damar ve hipertansiyon sık; talamusun duyusal/uyanıklık ağları nedeniyle duyu kaybı, göz hareketi ve bilinç bozukluğu gelişebilir.",
+      "exam": "⭐ Sınav odağı: alamik hematomda derin küçük damar ve hipertansiyon sık; talamusun duyusal/uyanıklık ağları nedeniyle duyu kaybı, göz hareketi ve bilinç bozukluğu gelişebilir."
+    },
+    {
+      "n": 87,
+      "title": "Pontin kanama",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Pontin kanama. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Pontin kanama beyin sapı çekirdek ve uzun yollarını etkileyerek koma, kuadriparezi, göz hareketi/pupil ve solunum bozukluğu yapabilir. Görsel BT’de pons düzeyindeki hematom acil nöroyoğun bakım gerektirir. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Pontin kanama beyin sapı çekirdek ve uzun yollarını etkileyerek koma, kuadriparezi, göz hareketi/pupil ve solunum bozukluğu yapabilir.",
+      "exam": "⭐ Sınav odağı: ontin kanama beyin sapı çekirdek ve uzun yollarını etkileyerek koma, kuadriparezi, göz hareketi/pupil ve solunum bozukluğu yapabilir."
+    },
+    {
+      "n": 88,
+      "title": "Serebellar kanama",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Serebellar kanama. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Serebellar hematom dördüncü ventrikülü sıkıştırıp akut obstrüktif hidrosefali ve beyin sapı basısı yapabilir. Baş ağrısı, kusma ve ataksiyle gelen hastada hızlı nöroşirürji değerlendirmesi gerekir. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Serebellar hematom dördüncü ventrikülü sıkıştırıp akut obstrüktif hidrosefali ve beyin sapı basısı yapabilir.",
+      "exam": "⭐ Sınav odağı: erebellar hematom dördüncü ventrikülü sıkıştırıp akut obstrüktif hidrosefali ve beyin sapı basısı yapabilir."
+    },
+    {
+      "n": 89,
+      "title": "Kanama etiyolojisi: hipertansiyon ve travma",
+      "slideText": "# Travma ve HT reden Olab!l!yo",
+      "teaching": "Slaytın mesajı: Kanama etiyolojisi: hipertansiyon ve travma. Metin ve görselin ana fikri, kanama etiyolojisi: hipertansiyon ve travma başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Hipertansiyon spontan derin ICH; travma epidural/subdural/SAK dahil farklı kanama örüntüleri yapabilir. Yaş, antikoagülan, ilaç ve başlangıç hızı mekanizma ayrımında önemlidir.",
+      "keep": "🎯 Hipertansiyon spontan derin ICH; travma epidural/subdural/SAK dahil farklı kanama örüntüleri yapabilir.",
+      "exam": "⭐ Sınav odağı: ipertansiyon spontan derin ICH; travma epidural/subdural/SAK dahil farklı kanama örüntüleri yapabilir."
+    },
+    {
+      "n": 90,
+      "title": "Kanama sonrası BOS dolaşımı ve hidrosefali",
+      "slideText": "# Yapışıklık H!kan!kl!k yaparak h!drocophal!ye neden olab!l!r.",
+      "teaching": "Slaytın mesajı: Kanama sonrası BOS dolaşımı ve hidrosefali. Metin ve görselin ana fikri, kanama sonrası bos dolaşımı ve hidrosefali başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Kan BOS yollarına açılırsa pıhtı/meningeal inflamasyon akımı tıkayıp hidrosefaliye yol açabilir. Bilinç kötüleşmesi ve ventrikül genişlemesi acil beyin cerrahisi/drenaj değerlendirmesidir.",
+      "keep": "🎯 Kan BOS yollarına açılırsa pıhtı/meningeal inflamasyon akımı tıkayıp hidrosefaliye yol açabilir.",
+      "exam": "⭐ Sınav odağı: an BOS yollarına açılırsa pıhtı/meningeal inflamasyon akımı tıkayıp hidrosefaliye yol açabilir."
+    },
+    {
+      "n": 91,
+      "title": "Hemorajik inme tedavisi",
+      "slideText": "∗Antiödem (Mannitol, deksametazon) \n∗Antihipertansif tedavi \n∗Destek tedavi \n∗Cerrahi tedavi\nHemorajik inme tedavisi",
+      "teaching": "Slaytın mesajı: Hemorajik inme tedavisi. Metin ve görselin ana fikri, hemorajik inme tedavisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Spontan ICH’de hızlı BT, antikoagülanın geri çevrilmesi, uygun kontrollü tansiyon düşürme, nöbet/ICP izlemi ve cerrahi seçimi önemlidir. Mannitol seçilmiş artmış ICP’de düşünülebilir; kortikosteroidler rutin ICH tedavisi değildir.",
+      "keep": "🎯 Spontan ICH’de hızlı BT, antikoagülanın geri çevrilmesi, uygun kontrollü tansiyon düşürme, nöbet/ICP izlemi ve cerrahi seçimi önemlidir.",
+      "exam": "⭐ Sınav odağı: pontan ICH’de hızlı BT, antikoagülanın geri çevrilmesi, uygun kontrollü tansiyon düşürme, nöbet/ICP izlemi ve cerrahi seçimi önemlidir."
+    },
+    {
+      "n": 92,
+      "title": "Periferik vertigo nedenleri",
+      "slideText": "∗\nBPPV (Benign Paroksismal Pozisyonel Vertigo): Başın ani hareketleriyle \n(yatağa uzanırken veya dönerken) ortaya çıkan, saniyeler süren şiddetli \ndönme hissidir. İç kulaktaki minik kristallerin yerinden oynamasıyla oluşur. \n∗\n Meniere Hastalığı: İç kulaktaki sıvı basıncının artmasıyla gelişir. Baş \ndönmesine kulakta çınlama, dolgunluk hissi ve ilerleyici işitme kaybı eşlik \neder.  \n∗\nVestibüler Nörinit: Denge sinirinin viral bir enfeksiyon nedeniyle \niltihaplanmasıdır. Ani başlar, günlerce süren şiddetli bulantı ve dengesizlik \nyapar. \n∗\nLabirentit: İç kulaktaki denge ve işitme organının (labirent) \niltihaplanmasıdır. Baş dönmesinin yanı sıra ani işitme kaybı veya kulak \nçınlaması görülebilir. \n∗\nPerilenf Fistülü: İç kulak ile orta kulak arasındaki zarın yırtılmasıdır. \nGenellikle ağır kaldırma, kafaya alınan darbe veya ani basınç değişimleri \nsonrasında ortaya çıkar. \n∗\nOtotoksik İlaçlar: Bazı antibiyotikler veya yüksek dozda kullanılan bazı \nilaçlar iç kulak yapısına zarar vererek denge kaybı yapabilir\n5.BAŞ DÖNMESİ \nPeriferik nedenler\n~Hoca Santal nedenle! atema ded!\n)-\n>Per!fer!knedenler KBBKaynah!dr",
+      "teaching": "Slaytın mesajı: Periferik vertigo nedenleri. Metin ve görselin ana fikri, periferik vertigo nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Periferik nedenlerde BPPV saniyeler süren pozisyonel vertigo (Epley manevrası), vestibüler nörit günler süren akut vertigo yapabilir; işitme bulgusu labirent/işitme sistemine işaret eder. Semptom baskılayıcı ilaç kısa süreli kullanılmalıdır.",
+      "keep": "🎯 Periferik nedenlerde BPPV saniyeler süren pozisyonel vertigo (Epley manevrası), vestibüler nörit günler süren akut vertigo yapabilir; işitme bulgusu labirent/işitme sistemine işaret eder.",
+      "exam": "⭐ Sınav odağı: eriferik nedenlerde BPPV saniyeler süren pozisyonel vertigo (Epley manevrası), vestibüler nörit günler süren akut vertigo yapabilir; işitme bulgusu labirent/işitme sistemine işaret eder."
+    },
+    {
+      "n": 93,
+      "title": "Santral vertigo nedenleri",
+      "slideText": "∗İnme ve Geçici İskemik Atak: Beyinciğe veya beyin sapına giden \nkan akışının ani kesilmesi ya da pıhtı atması nedeniyle oluşur. \nAcil tıbbi müdahale gerektirir. \n∗Vestibüler Migren: Şiddetli baş ağrısı ataklarına eşlik eden, \nbazen ağrısız da seyredebilen ve saatler sürebilen santral \nkaynaklı baş dönmesidir. \n∗Multipl Skleroz (MS): Merkezi sinir sisteminde denge sinyallerini \ntaşıyan miyelin kılıflarının hasar görmesi sonucu tetiklenir. \n∗Beyin Sapı ve Beyincik Tümörleri: Bu bölgelerde büyüyen \nkitlelerin sinir dokularına baskı yapmasıyla yavaş yavaş ilerleyen \ndengesizlik yaratır. \n∗Kafa Travmaları: Beyin sarsıntısı veya kafa tabanı kırıkları \nsonrası merkezi denge merkezlerinin hasar görmesiyle ortaya \nçıkar. \n∗Kanser Kemoterapileri ve Toksinler: Merkezi sinir sistemini \netkileyen bazı ağır ilaçlar veya alkol kullanımı beyincik \nfonksiyonlarını bozabilir.\n5.BAŞ DÖNMESİ \nSantral Nedenler\nepluett!g\nta!n",
+      "teaching": "Slaytın mesajı: Santral vertigo nedenleri. Metin ve görselin ana fikri, santral vertigo nedenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Posterior dolaşım inmesi, demiyelinizasyon, tümör ve vestibüler migren santral nedenlerdir. Yeni nörolojik bulgu, şiddetli ataksi, diplopi/dizartri veya baş ağrısı merkezi neden olasılığını artırır.",
+      "keep": "🎯 Posterior dolaşım inmesi, demiyelinizasyon, tümör ve vestibüler migren santral nedenlerdir.",
+      "exam": "⭐ Sınav odağı: osterior dolaşım inmesi, demiyelinizasyon, tümör ve vestibüler migren santral nedenlerdir."
+    },
+    {
+      "n": 94,
+      "title": "Vertigoda santral alarm bulguları",
+      "slideText": "∗Hastanın yaşının ileri (özellikle >60 yaş) olması ve \ntansiyon, şeker, ritim bozukluğu (AF) gibi inme risk \nfaktörlerinin bulunması \n∗Baş dönmesine yeni başlayan, hayatının en şiddetli \nbaş ağrısının eşlik etmesi \n∗Hastanın yatakta tek başına dik dahi oturamayacak \nkadar ağır denge kaybı yaşaması\n5.BAŞ DÖNMESİ \n#Hastay! muagne\nederken-\nHor!zontal N!stagmus => Per!fer!nt!r.\n-\n>vent!kal N!stegmus -\n> Santrald!r.\n!\nBu durumlarda Santral düşün.",
+      "teaching": "Slaytın mesajı: Vertigoda santral alarm bulguları. Metin ve görselin ana fikri, vertigoda santral alarm bulguları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: İleri yaş/vasküler risk, yeni şiddetli baş ağrısı ve desteksiz oturamama santral alarmdır. HINTS yalnız devamlı akut vestibüler sendromda ve eğitimli uygulayıcıyla anlamlıdır; tek başına her vertigoya uygulanmaz.",
+      "keep": "🎯 İleri yaş/vasküler risk, yeni şiddetli baş ağrısı ve desteksiz oturamama santral alarmdır.",
+      "exam": "⭐ Sınav odağı: leri yaş/vasküler risk, yeni şiddetli baş ağrısı ve desteksiz oturamama santral alarmdır."
+    },
+    {
+      "n": 95,
+      "title": "Periferik ve santral vertigo karşılaştırması",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Periferik ve santral vertigo karşılaştırması. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Tablo periferik-sentral ayrımını karşılaştırır; dikey veya yön değiştiren nistagmus, skew, ağır gövde ataksisi santral lehinedir. Yatay nistagmus tek başına periferik tanısını kanıtlamaz; göz hareketi muayenesi bağlamlıdır. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Tablo periferik-sentral ayrımını karşılaştırır; dikey veya yön değiştiren nistagmus, skew, ağır gövde ataksisi santral lehinedir.",
+      "exam": "⭐ Sınav odağı: ablo periferik-sentral ayrımını karşılaştırır; dikey veya yön değiştiren nistagmus, skew, ağır gövde ataksisi santral lehinedir."
+    },
+    {
+      "n": 96,
+      "title": "Vertigo tedavisi: neden odaklı yaklaşım",
+      "slideText": "∗Antiemetikler \n∗Pirasetam infüzyonları \n∗Vitamin b12 takviyeleri\nBAŞ DÖNMESİ TEDAVİSİ",
+      "teaching": "Slaytın mesajı: Vertigo tedavisi: neden odaklı yaklaşım. Metin ve görselin ana fikri, vertigo tedavisi: neden odaklı yaklaşım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Güncel yaklaşım nedene yöneliktir: BPPV’de kanalit repozisyonu; akut vestibüler sendromda inme dışlama ve erken mobilizasyon. Piracetam/B12 tüm vertigo hastalarında standart kanıta dayalı tedavi değildir.",
+      "keep": "🎯 Güncel yaklaşım nedene yöneliktir: BPPV’de kanalit repozisyonu; akut vestibüler sendromda inme dışlama ve erken mobilizasyon.",
+      "exam": "⭐ Sınav odağı: üncel yaklaşım nedene yöneliktir: BPPV’de kanalit repozisyonu; akut vestibüler sendromda inme dışlama ve erken mobilizasyon."
+    },
+    {
+      "n": 97,
+      "title": "Metabolik ensefalopatiler",
+      "slideText": "∗Ensefalopatilerde kognitif disfonksiyon görülür. \n∗Birçok neden olmakla beraber üremi ve hepatik \nensefalopatilerin tipik eeg bulguları vardır. \n∗EEG değişikliklerinin spesifik değeri yoktur. \n∗Prognostik amaçlı EEG yapılabilir.\nMetabolik ensefalopatiler",
+      "teaching": "Slaytın mesajı: Metabolik ensefalopatiler. Metin ve görselin ana fikri, metabolik ensefalopatiler başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Üremik/hepatik/metabolik toksinler ağ yaygın işlevini bozarak dalgalanan dikkat ve bilinç değişikliği yapar; EEG’de yaygın yavaşlama görülebilir ama çoğu bulgu özgül değildir. Nedeni düzeltmek esastır.",
+      "keep": "🎯 Üremik/hepatik/metabolik toksinler ağ yaygın işlevini bozarak dalgalanan dikkat ve bilinç değişikliği yapar; EEG’de yaygın yavaşlama görülebilir ama çoğu bulgu özgül değildir.",
+      "exam": "⭐ Sınav odağı: remik/hepatik/metabolik toksinler ağ yaygın işlevini bozarak dalgalanan dikkat ve bilinç değişikliği yapar; EEG’de yaygın yavaşlama görülebilir ama çoğu bulgu özgül değildir."
+    },
+    {
+      "n": 98,
+      "title": "Akut güçsüzlük ve kas hastalıkları",
+      "slideText": "∗KAS HASTALIKLARI",
+      "teaching": "Slaytın mesajı: Akut güçsüzlük ve kas hastalıkları. Metin ve görselin ana fikri, akut güçsüzlük ve kas hastalıkları başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde akut güçsüzlük ve kas hastalıkları başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde akut güçsüzlük ve kas hastalıkları başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde akut güçsüzlük ve kas hastalıkları başlığını konumlandırır."
+    },
+    {
+      "n": 99,
+      "title": "Akut jeneralize kuvvetsizlikte anatomik yerelleştirme",
+      "slideText": "∗1.Ön boynuz : \n∗Poliomiyelit, \n∗Motor nöron hastalığı \n∗2.Periferik sinir :. \n∗Guillian Barre sendromu. \n∗Ağır metal zehirlenmesi \n∗3.Nöromuskuler Bileşke:. \n∗MG. \n∗Botılısmus \n∗4.Kas:. \n∗Poliomiyozit.periyodik paralizi. \n∗Toksik miyopati. \n∗Nöroleptik malign sendrom\nAkut jeneralize kuvvet kaybı",
+      "teaching": "Slaytın mesajı: Akut jeneralize kuvvetsizlikte anatomik yerelleştirme. Metin ve görselin ana fikri, akut jeneralize kuvvetsizlikte anatomik yerelleştirme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Akut kuvvetsizlikte anatomik yer: ön boynuz/periferik sinir/NMJ/kas. Refleks, duyu, göz-kapak, bulber ve CK bulgusu bu lokalizasyonu daraltır; solunum ve otonom tutulum ilk anda değerlendirilir.",
+      "keep": "🎯 Akut kuvvetsizlikte anatomik yer: ön boynuz/periferik sinir/NMJ/kas.",
+      "exam": "⭐ Sınav odağı: kut kuvvetsizlikte anatomik yer: ön boynuz/periferik sinir/NMJ/kas."
+    },
+    {
+      "n": 100,
+      "title": "Guillain–Barré sendromu (AIDP)",
+      "slideText": "∗Arrefleksi \n∗Progresif simetrik kuvvetsizlik \n∗Minimal duyu kusuru \n∗Normal mental bulgular \n∗Lab:Bos proteini yüksek, hücre olmaz. \n∗EMG:uzamış F dalgası, sinir ileti hızı düşmüş, \n∗Tedavi:Hastaneye yatırmak, solunum takibi, gerekirse \nyb \n∗IVIG vermek,destek tedavi.\nAIDP(Guillian Barre sendromu)\n· ônces!nde !TE,ÜSYE dall. shal\n# An! başlayan Güçsüzlük\n( Solumum kase tutmast fehl!kel!",
+      "teaching": "Slaytın mesajı: Guillain–Barré sendromu (AIDP). Metin ve görselin ana fikri, guillain–barré sendromu (aidp) başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: AIDP’de bağışıklık aracılı periferik sinir kökleri hasarı simetrik ilerleyici güçsüzlük ve arefleksi yapar; solunum/otonom tutulum ölümcül olabilir. Seri FVC/NIF, kardiyak izlem, IVIG veya plazma değişimi gerekir; steroid etkili değildir.",
+      "keep": "🎯 AIDP’de bağışıklık aracılı periferik sinir kökleri hasarı simetrik ilerleyici güçsüzlük ve arefleksi yapar; solunum/otonom tutulum ölümcül olabilir.",
+      "exam": "🚨 Acil/sınav odağı: IDP’de bağışıklık aracılı periferik sinir kökleri hasarı simetrik ilerleyici güçsüzlük ve arefleksi yapar; solunum/otonom tutulum ölümcül olabilir."
+    },
+    {
+      "n": 101,
+      "title": "Miyastenia gravis",
+      "slideText": "∗En kuvvetsiz kaslar muayene ile belirlenir. \n∗Asetil kolin esteraz inhibitörü kısa etkili ilaçlar \nverilir. \n∗Endrofonıum 0,2 ml hızla yapılır, \n∗İyileşme için seçilen kaslar tekrar değerlendirilir, \n∗M.gravisi kötüleştiren ilaçlar(ab,d \npenisilamin,kinin) akla gelmeli.\nMiyastenia gravis\n{\nBu !k gelen kasgüçsüzlüğü\ndan hastada kullandığı ant!b!yot!k sorgula.",
+      "teaching": "Slaytın mesajı: Miyastenia gravis. Metin ve görselin ana fikri, miyastenia gravis başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: MG’de postsinaptik AChR/MuSK işlevi bozulur; eforla artan pitoz, diplopi, bulber ve solunum güçsüzlüğü tipiktir. Krizde FVC izlenip havayolu yönetilir; edrofonyum testi tarihsel, güncel tanı AChR/MuSK antikoru ve EMG ile.",
+      "keep": "🎯 MG’de postsinaptik AChR/MuSK işlevi bozulur; eforla artan pitoz, diplopi, bulber ve solunum güçsüzlüğü tipiktir.",
+      "exam": "⭐ Sınav odağı: G’de postsinaptik AChR/MuSK işlevi bozulur; eforla artan pitoz, diplopi, bulber ve solunum güçsüzlüğü tipiktir."
+    },
+    {
+      "n": 102,
+      "title": "Acil nörolojide bütüncül yaklaşım",
+      "slideText": "∗Her hasta kendi özelinde ele alınmalıdır. \n∗Her aşamada hasta yakınları ile paylaşılmalı \n∗Tanıdan olası komplikasyonlara kadar geniş bir \nçerçevede hasta ele alınmalı \n∗Kayıtlar eksiksiz tutulmalı \n∗İlgili uzmanlık alanı ile temasa geçilmesi önemlidir.\nSONUÇ",
+      "teaching": "Slaytın mesajı: Acil nörolojide bütüncül yaklaşım. Metin ve görselin ana fikri, acil nörolojide bütüncül yaklaşım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde acil nörolojide bütüncül yaklaşım başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde acil nörolojide bütüncül yaklaşım başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde acil nörolojide bütüncül yaklaşım başlığını konumlandırır."
+    },
+    {
+      "n": 103,
+      "title": "Kapanış görseli",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Kapanış görseli. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Bu slayt acil nörolojik değerlendirme zincirinde kapanış görseli başlığını konumlandırır. Stabilizasyon sürerken etiyoloji ve geri dönüşümlü nedenler eşzamanlı araştırılır. Sayfa metin içermeyen/görsel ağırlıklı olduğundan açıklama başlık ve komşu slayt bağlamına dayalıdır; okunamayan görsel ayrıntı kesinleştirilmemiştir.",
+      "keep": "🎯 Bu slayt acil nörolojik değerlendirme zincirinde kapanış görseli başlığını konumlandırır.",
+      "exam": "⭐ Sınav odağı: u slayt acil nörolojik değerlendirme zincirinde kapanış görseli başlığını konumlandırır."
+    }
+  ],
+  "diseaseSummaries": [
+    {
+      "title": "Akut bakteriyel menenjit",
+      "sections": {
+        "tanım": "Leptomeninks ve BOS’un bakteriyel enfeksiyonu; hızla sepsis, nörolojik hasar ve ölüme yol açabilen acildir.",
+        "etiyoloji": "Yaş ve bağışıklığa göre meningokok, pnömokok, Listeria ve diğer etkenler; kafa tabanı defekti/immünsüpresyon riski artırır.",
+        "patofizyoloji": "Bakteriyel çoğalma ve inflamasyon meninks ödemi, BOS akım bozukluğu, vaskülopati ve intrakraniyal basınç artışı yapar.",
+        "hasta": "Ateş, baş ağrısı, ense sertliği, fotofobi, mental durum değişikliği; klasik triad her zaman bulunmaz.",
+        "bulgular": "İrritabilite, ense sertliği, bilinç bozukluğu, nöbet, kraniyal sinir veya işitme etkilenmesi; peteşi meningokoksemiyi düşündürür.",
+        "tanı": "Kan kültürü ve uygun hastada lomber ponksiyon/BOS; bilinç düşüklüğü, fokal defisit, yeni nöbet veya papilödem varsa LP öncesi BT düşünülebilir.",
+        "ayirici": "Viral menenjit, ensefalit, SAK, sepsis ilişkili ensefalopati ve metabolik ensefalopati.",
+        "tedavi": "Ampirik IV antibiyotik ve uygun olguda deksametazon gecikmeden başlanır; kültür/PCR sonucuna göre daraltılır. LP/BT antibiyotiği geciktirmemelidir.",
+        "komplikasyon": "Sepsis, nöbet, hidrosefali, işitme kaybı, kraniyal sinir hasarı, bilişsel sekel ve ölüm.",
+        "sinav": "🚨 Menenjit kuşkusu varsa antibiyotiği LP/BT uğruna geciktirme. Ateş-ense sertliği-bilinç değişikliği uyarıcıdır; triadın tamamı şart değildir."
+      }
+    },
+    {
+      "title": "HSV ensefaliti",
+      "sections": {
+        "tanım": "Beyin parankiminin akut enfeksiyöz/inflamatuvar tutulumu; HSV-1 erişkinlerde önemli ve tedavi edilebilir nedenlerden biridir.",
+        "etiyoloji": "En sık HSV-1; diğer virüsler/otoimmün ensefalit ayırıcı tanıdadır.",
+        "patofizyoloji": "Temporal ve limbik ağ tutulumu bellek, davranış, dil ve nöbet bulguları doğurur; ödem/hemorajik nekroz gelişebilir.",
+        "hasta": "Ateş, saatler-günler içinde kişilik/bilinç değişimi, afazi, halüsinasyon veya nöbet.",
+        "bulgular": "Bellek/konuşma bozukluğu, temporal nöbet, fokal defisit ve bilinç değişikliği.",
+        "tanı": "BOS HSV PCR, MRG (temporal/limbik sinyal), EEG ve diğer nedenlerin incelemesi; erken PCR negatifliğinde kuşku sürerse tekrarlanabilir.",
+        "ayirici": "Bakteriyel menenjit, otoimmün ensefalit, nöbet sonrası durum, metabolik ensefalopati ve inme.",
+        "tedavi": "Klinik kuşkuda IV asiklovir hemen başlanır; PCR sonucu beklenerek ertelenmez. Destek/ nöbet ve ICP yönetimi.",
+        "komplikasyon": "Kalıcı bellek/biliş bozukluğu, nöbet, beyin ödemi, koma ve ölüm.",
+        "sinav": "🎯 Davranış/bellek değişikliği + ateş/nöbet = ensefalit düşün; temporal lob tutulumunu ara. 🚨 Asikloviri kuşkuda geciktirme."
+      }
+    },
+    {
+      "title": "Koma ve bilinç değişikliği",
+      "sections": {
+        "tanım": "Koma, amaçlı uyanıklık/yanıtın bulunmadığı klinik durumdur; bağımsız hastalık değil, yapısal veya yaygın beyin işlev bozukluğu belirtisidir.",
+        "etiyoloji": "İnme/kanama, travma, enfeksiyon, hipoksi, epileptik status, ilaç/toksin ve metabolik bozukluklar (glukoz, elektrolit, karaciğer/böbrek).",
+        "patofizyoloji": "Her iki hemisferin yaygın işlev bozukluğu veya retiküler aktive edici sistem/beyin sapı tutulumu uyanıklığı bozar.",
+        "hasta": "Önce ABC, glukoz ve travma; sonra ilaç/antikoagülan, ateş, nöbet ve son normal zamanı içeren odak anamnez.",
+        "bulgular": "GKS/FOUR değişimi, pupilla ve ışık refleksi, göz hareketi, postür, solunum örüntüsü ve fokal asimetri.",
+        "tanı": "Seri muayene; glukoz, kan gazı, elektrolit/böbrek-karaciğer ve toksikoloji bağlama göre; BT/MR ve nonkonvülzif status şüphesinde EEG.",
+        "ayirici": "Locked-in sendromu, vejetatif/minimal bilinç, sedasyon, afazi, psikojenik yanıtsızlık ve ağır işitme/görme engeli.",
+        "tedavi": "ABC, hipoglisemi/hipoksi/hipotansiyonun düzeltilmesi, özgül antidot/antimikrobiyal/antiepileptik tedavi ve ICP yönetimi nedene göre.",
+        "komplikasyon": "Aspirasyon, bası yarası, enfeksiyon, venöz tromboz, herniasyon, beyin ölümü ve ölüm.",
+        "sinav": "🚨 Koma değerlendirmesinde ABC + glukoz ilk sırada. Tek GKS puanı değil E/V/M bileşenleri ve seri değişim kaydedilir; FOUR beyin sapı/solunumu ekler."
+      }
+    },
+    {
+      "title": "Akut iskemik inme",
+      "sections": {
+        "tanım": "Vasküler tıkanmaya bağlı akut beyin/retina/omurilik infarktı ve fokal nörolojik defisit.",
+        "etiyoloji": "Büyük damar aterotrombozu, kardiyoemboli, küçük damar hastalığı, diseksiyon ve hiperkoagülabilite.",
+        "patofizyoloji": "Akım kesilmesi ATP tükenmesi, iyon dengesizliği ve infarkt çekirdeği/penumbra gelişimi yapar; reperfüzyon zaman bağımlıdır.",
+        "hasta": "Ani yüz-kol güçsüzlüğü, afazi, görme/denge kaybı; son iyi görülme zamanı, antikoagülan ve defisit engelleyiciliği kaydedilir.",
+        "bulgular": "BE-FAST bulguları; posterior inmede diplopi, disartri, disfaji ve ataksi.",
+        "tanı": "Acil glukoz, BT, CTA; uygun olguda MR/perfüzyon ve inme ekibi değerlendirmesi.",
+        "ayirici": "İntraserebral kanama, hipoglisemi, nöbet sonrası parezi, migren ve fonksiyonel belirti.",
+        "tedavi": "Uygun olguda IV tromboliz ve/veya mekanik trombektomi; reperfüzyon sonrası kanama izlemi ve nedene özgü sekonder korunma.",
+        "komplikasyon": "Hemorajik dönüşüm, ödem, aspirasyon, nöbet, engellilik.",
+        "sinav": "⏱️ Son iyi görülme zamanı altın bilgi. Önce BT ile kanamayı dışla; CTA’da LVO varsa trombektomi uygunluğunu hızla değerlendir."
+      }
+    },
+    {
+      "title": "Vertigo ve akut vestibüler sendrom",
+      "sections": {
+        "tanım": "Hareket/denge yanılsaması; periferik vestibüler sistem veya beyin sapı-beyincik kaynaklı olabilir.",
+        "etiyoloji": "Periferik: BPPV, vestibüler nörit, labirentit, Ménière. Santral: posterior dolaşım inmesi, migren, MS, tümör/ilaç.",
+        "patofizyoloji": "Vestibüler sinyal asimetrisi nistagmus ve vertigo oluşturur; serebellar/beyin sapı işlev bozukluğu gövde ataksisi ve diğer kraniyal belirtileri ekleyebilir.",
+        "hasta": "Atak süresi/tetikleyici, işitme, yeni nörolojik bulgu, vasküler risk, yürüyebilme ve baş ağrısı sorgulanır.",
+        "bulgular": "BPPV saniyeler ve pozisyonla; nörit saatler-günler ve sürekli; santral nedenlerde diplopi, dizartri, ağır ataksi veya dikey/yön değiştiren nistagmus olabilir.",
+        "tanı": "Göz hareketi/nistagmus, yürüyüş ve nörolojik muayene; uygun klinik bağlamda eğitimli hekim HINTS; inme kuşkusunda MR/CTA.",
+        "ayirici": "Presenkop, nöbet, ilaç yan etkisi, metabolik durum ve kardiyak neden.",
+        "tedavi": "BPPV’de Epley/kanalit repozisyonu; vestibüler rehabilitasyon; santral neden varsa inme/etiyoloji tedavisi. Semptom baskılayıcılar kısa süreli ve seçilmiş hastada.",
+        "komplikasyon": "Düşme, dehidratasyon, inme tanısının gecikmesi, kronik dengesizlik.",
+        "sinav": "⚠️ Dikey/yön değiştiren nistagmus, ağır gövde ataksisi ve nörolojik bulgu santral alarmdır. Yatay nistagmus tek başına periferik tanı koydurmaz; HINTS eğitimli uygulayıcı içindir."
+      }
+    },
+    {
+      "title": "Guillain–Barré sendromu (AIDP)",
+      "sections": {
+        "tanım": "Periferik sinir köklerini etkileyen akut immün aracılı poliradikülonöropati; AIDP en sık alt tiplerdendir.",
+        "etiyoloji": "Sıklıkla enfeksiyon (Campylobacter jejuni, solunum yolu/viral enfeksiyon) sonrası otoimmün yanıt.",
+        "patofizyoloji": "Miyelin/akson hedefli immün hasar motor iletimi yavaşlatır ve refleks arkını bozar; otonom sinirler ve solunum kasları tutulabilir.",
+        "hasta": "Günler içinde ilerleyen simetrik, sıklıkla yükselen güçsüzlük; öncesinde ishal/ÜSYE olabilir.",
+        "bulgular": "Arefleksi, distal parestezi/ağrı, yüz-bulber güçsüzlük, otonom dalgalanma; bilinç genellikle normal.",
+        "tanı": "Klinik; BOS albuminositolojik dissosiasyon ve EMG/iletim çalışmaları destekler, erken dönemde normal olabilir. FVC/NIF ve kalp ritmi seri izlenir.",
+        "ayirici": "Miyastenik kriz, botulizm, spinal kord hastalığı, metabolik paralizi ve akut miyopati.",
+        "tedavi": "Solunum/otonom izlem ve hastaneye yatırma; IVIG veya plazma değişimi. Kortikosteroid tek başına etkili değildir.",
+        "komplikasyon": "Solunum yetmezliği, aritmi/kan basıncı dalgalanması, aspirasyon, tromboz ve kalıcı güçsüzlük.",
+        "sinav": "🚨 Arefleksi + ilerleyici simetrik güçsüzlükte GBS düşün; solunum izlemi şart. BOS protein yüksek/hücre normal olabilir fakat ilk günlerde BOS normal çıkabilir."
+      }
+    },
+    {
+      "title": "Miyastenia gravis",
+      "sections": {
+        "tanım": "Nöromüsküler kavşak postsinaptik işlevinin otoimmün bozukluğu; dalgalanan, yorulmakla artan güçsüzlük yapar.",
+        "etiyoloji": "Asetilkolin reseptörü veya MuSK/LRP4 gibi hedeflere karşı otoantikorlar; timus patolojisiyle ilişkili olabilir.",
+        "patofizyoloji": "Sinaptik güvenlik faktörü düşer; tekrarlayan kas kullanımıyla nöromüsküler iletim başarısızlığı ve fatigabilite gelişir.",
+        "hasta": "Pitoz/diplopi, çiğneme-yutma-konuşma güçlüğü, gün içinde artan ekstremite güçsüzlüğü; duyusal kayıp beklenmez.",
+        "bulgular": "Dalgalanan göz, bulber ve proksimal güçsüzlük; solunum kası tutulumu miyastenik krizdir.",
+        "tanı": "AChR/MuSK antikoru, tekrarlayıcı sinir uyarımı/single-fiber EMG, klinik; toraks BT/MR ile timoma incelemesi.",
+        "ayirici": "GBS, botulizm, beyin sapı inmesi, miyopati ve Lambert–Eaton.",
+        "tedavi": "Pyridostigmin ve immün tedavi, timoma varsa değerlendirme; kriz halinde yoğun bakım, ventilasyon ve IVIG/plazma değişimi. Edrofonyum testi tarihsel olup rutin modern tanı aracı değildir.",
+        "komplikasyon": "Miyastenik kriz, aspirasyon, solunum yetmezliği; bazı antibiyotikler ve magnezyum gibi ilaçlar kötüleştirebilir.",
+        "sinav": "🎯 Fatigabilite + pitoz/diplopi; duyu korunur. 🚨 Bulber/solunum güçsüzlüğü krizdir. Edrofonyum testi slaytta geçse de güncel tanı çoğunlukla antikor/EMG ile."
+      }
+    }
+  ]
+}

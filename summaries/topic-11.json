@@ -1,0 +1,1098 @@
+{
+  "topic": "Polinöropatiler",
+  "totalPages": 70,
+  "pages": [
+    {
+      "n": 1,
+      "title": "Polinöropatiler",
+      "slideText": "POLİNÖROPATİLER\nD R . FÜ G EN S Ö N M EZ Ç ET İN K A Y A",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİLER D R . FÜ G EN S Ö N M EZ Ç ET İN K A Y A",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 2,
+      "title": "İçerik",
+      "slideText": "POLİNÖROPATİ\nPolinöropati tanımı\nPolinöropati tipleri\nAkut PNP\nSubakut PNP\nKronik PNP\nTedavi yaklaşımları.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Polinöropati tanımı Polinöropati tipleri Akut PNP Subakut PNP Kronik PNP Tedavi yaklaşımları.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 3,
+      "title": "Polinöropatinin yaygınlığı ve tanısal yaklaşım",
+      "slideText": "POLİNÖROPATİ\nPeriferik nöropatilerin toplumdaki prevalansı %2 ile\n3 arasındadır.\nİlerleyen yaşla birlikte bu oran artar ve 55 yaşın\nüzerinde %8’e, 65’in üzerinde ise %24’e kadar\nyükselir.\nPolinöropati gibi yaygın periferik nöropatilerin\nortaya koydukları klinik bulguların çeşitliliği\n. Ancak neden!n! sokt!p!ut!n Tannda çokkalykauluyo ↓W!n!kbulgular genellikle oldukça kısıtlıdır. bulmak b!rat zer\nBuna karşılık, bu tabloların nedenleri çok büyük\nçeşitlilik gösterir",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Periferik nöropatilerin toplumdaki prevalansı %2 ile 3 arasındadır. İlerleyen yaşla birlikte bu oran artar ve 55 yaşın üzerinde %8’e, 65’in üzerinde ise %24’e kadar yükselir. Polinöropati gibi yaygın periferik nöropatilerin ",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 4,
+      "title": "Polinöropatiyi saptama ve nedenini bulma",
+      "slideText": "POLİNÖROPATİ\nHastanın yaygın periferik nöropatisinin var\nolduğunu saptamak EMG ile genellikle oldukça\nkolay, nedenini belirlemek ise daha zordur (eğer\nhastanın süregelen ağır diyabeti veya almakta olduğu\nnörotoksik ilaç gibi açıkça ortada bulunan bir neden\nyoksa).\nKlinik tablodaki küçük farklılıklar yaygın periferik\nnöropatide ayırıcı tanıya götüren ilk özelliklerdir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Hastanın yaygın periferik nöropatisinin var olduğunu saptamak EMG ile genellikle oldukça kolay, nedenini belirlemek ise daha zordur (eğer hastanın süregelen ağır diyabeti veya almakta olduğu nörotoksik ilaç gibi açıkça ortada ",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 5,
+      "title": "Polinöropati ve patolojik alt tipler",
+      "slideText": "POLİNÖROPATİ\nPolinöropati(pnp)değişik nedenlere bağlı olarak periferik\nsinirlerin yaygın şekilde hastalanması ile ortaya çıkan\nklinik tablodur.\nPolinöropatileri oluşturan hastalık sürecinde özellikle\nhücre gövdesi etkilenirse nöronopati,\nAkson hasarı oluşursa aksonopati\nSinir liflerinin miyelin kılıfı primer olarak hasara uğrarsa\nmiyelinopati olarak adlandırılır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Polinöropati(pnp)değişik nedenlere bağlı olarak periferik sinirlerin yaygın şekilde hastalanması ile ortaya çıkan klinik tablodur. Polinöropatileri oluşturan hastalık sürecinde özellikle hücre gövdesi etkilenirse nöronopati, ",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Hücre gövdesi, akson ve miyelin düzeylerini kavramsal ayırın.",
+      "exam": "Hücre gövdesi, akson ve miyelin düzeylerini kavramsal ayırın."
+    },
+    {
+      "n": 6,
+      "title": "Nöronopati ve miyelinopati örnekleri",
+      "slideText": "POLİNÖROPATİ\nEn iyi nöronopati örneklerini spinal ön boynuz hücrelerini etkileyen\nve sadece motor belirti ve bulgularla seyreden motor nöron\nhastalığı ile spinal arka kök gangliyonlarını haraplayarak başlıca\nduyusal belirtilere neden olan inflamatuvar duyusal\npoligangliyonopatiler (arka kök gangliyoniti) oluşturur.\nBirer polinöropati tablosu olmamakla birlikte, ilgili virüsün primer\nolarak etkilediği yerler, sırasıyla, spinal ön boynuz ve arka kök\ngangliyonu olan poliomiyelit ve varisella-zoster virüs infeksiyonları\nda nöronopati kavramı içinde ele alınabilir.\n Miyelin kılıfının ön planda hasara uğradığı başlıca polinöropatiler\nakut ve kronik inflamatuvar demiyelinizan polinöropatiler,\nherediter motor ve duyusal nöropatilerin bazı formları ve difteriye\nbağlı polinöropatidir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ En iyi nöronopati örneklerini spinal ön boynuz hücrelerini etkileyen ve sadece motor belirti ve bulgularla seyreden motor nöron hastalığı ile spinal arka kök gangliyonlarını haraplayarak başlıca duyusal belirtilere neden olan ",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 7,
+      "title": "Mononöropati multipleks",
+      "slideText": "Mononöropati multipleks\nMononöropati multiplekste ise aynı hastalık süreci periferik\nsinirleri genellikle birbirinden ayrı zamanlarda yerleşen\nmultipl odaklar halinde etkiler.\nHastanın öyküsünden klinik tablonun zaman içinde farklı\nsinirlerin tutulmasıyla geliştiği anlaşılabilir, muayenede\nasimetrik multifokal periferik sinir harabiyetine ait bulgular\nsaptanabilir.\nBuna karşılık, bazen multifokal lezyon odakları çok hızlı bir\nyayılma gösterir veya klinik belirti ve bulgular birbirleri ile\nbirleşerek polinöropatiden ayrılamaz hale gelir.\nMononöropati multipleks için en tipik örnekleri poliarteritis\nnodoza (PAN) ve eozinofilik granülomatöz polianjitis gibi\nvaskülitlere bağlı periferik nöropatiler oluşturur.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Mononöropati multipleks Mononöropati multiplekste ise aynı hastalık süreci periferik sinirleri genellikle birbirinden ayrı zamanlarda yerleşen multipl odaklar halinde etkiler. Hastanın öyküsünden klinik tablonun zaman içinde farklı sinirl",
+        "dersKitabi": "Birden çok, ayrı sinir alanını etkileyen ağrılı asimetrik kayıp mononöritis multipleks lehinedir; vaskülit başta olmak üzere sistemik nedenleri araştırın. Doğru etiyoloji, immün tedavinin uygun olup olmadığını değiştirir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Ağrılı, asimetrik ve farklı sinirleri tutan tablo mononöritis multipleks; vaskülit sık sınav nedenidir.",
+      "exam": "Ağrılı, asimetrik ve farklı sinirleri tutan tablo mononöritis multipleks; vaskülit sık sınav nedenidir."
+    },
+    {
+      "n": 8,
+      "title": "Motor, duyusal, otonom ve mikst PNP",
+      "slideText": "POLİNÖROPATİ\nPolinöropatilerde sadece aksonların tutulumu söz\nkonusu ise Motor PNP\nDuyusal sinir spinal ganglionlar ve çevresel aksonal\nuzantılar seçici olarak zedelenmişse Duyusal PNP\nÇevresel otonomik efferent sinir lifleri ve visseral\norganların sinirleri selektif olarak tutulmuşsa\nOtonomik PNP\nÇoğu kez tüm lifler birlikte tutulduğunda Mikst Tip\nPNP veya sensorimotor tipte PNP olarak\nisimlendirilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Polinöropatilerde sadece aksonların tutulumu söz konusu ise Motor PNP Duyusal sinir spinal ganglionlar ve çevresel aksonal uzantılar seçici olarak zedelenmişse Duyusal PNP Çevresel otonomik efferent sinir lifleri ve visseral",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 9,
+      "title": "Epidemiyoloji",
+      "slideText": "Epidemiyoloji\nPolinöropatilerde epidemiyolojik çalışma verileri\nsınırlıdır. Çünkü polinöropatinin ciddiyeti,etyolojisi\nve hatta popülasyonlarda patolojisi değişkenlik\ngösterir.\nİtalya’nın iki bölgesinde 4192 kişiden oluşan 55 yaş\nüstü popülasyon taramasında 307 (%7)kişi pnp\ntanısı almış. En sık neden DM bulunmuş.\nHindistan’da toplum tabanlı çalışmada %2 oranında\nPNP saptanmıştır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Epidemiyoloji Polinöropatilerde epidemiyolojik çalışma verileri sınırlıdır. Çünkü polinöropatinin ciddiyeti,etyolojisi ve hatta popülasyonlarda patolojisi değişkenlik gösterir. İtalya’nın iki bölgesinde 4192 kişiden oluşan 55 yaş üstü pop",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 10,
+      "title": "Polinöropati etiyolojisi",
+      "slideText": "Etiyoloji\nMetabolik\nNutrisyonel\nParaneoplastik\nHerediter\nToksik\nEnfeksiyöz\nGranülomatöz\nSistemik inflamatuar romatizmal hastalıklar\nİdiyopatik",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Etiyoloji Metabolik Nutrisyonel Paraneoplastik Herediter Toksik Enfeksiyöz Granülomatöz Sistemik inflamatuar romatizmal hastalıklar İdiyopatik",
+        "dersKitabi": "Uzun aksonlar metabolik/toksik hasara duyarlı olduğundan belirtiler sıklıkla ayaklardan başlar. Doz-süre-maruz kalma ve düzeltilebilir eksikliği sorgulayın; tedavide fail ajanı güvenle kesme ve eksikliği ölçüp yerine koyma esastır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 11,
+      "title": "Fizyoloji ve progresyon",
+      "slideText": "POLİNÖROPATİ\nPolinöropatinin karakteri(aksonal,demiyelinizan) ve\nprogresyon hızı etiyoloji hakkında bilgi verebilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ Polinöropatinin karakteri(aksonal,demiyelinizan) ve progresyon hızı etiyoloji hakkında bilgi verebilir.",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 12,
+      "title": "Sistemik hastalıkların nöropati paterni tablosu",
+      "slideText": "",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. PDF sayfasında seçilebilir metin yok; görsel/ara slayt olduğu için aşağıdaki açıklama görsel incelemesine dayanır.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Görsel tablo sistemik nedenleri aksonal/demiyelinizan, akut-subakut-kronik ve motor-duyusal özelliklerle eşleştiriyor. Sütun işaretlerini ezberlemek yerine klinik patern/iletim çalışmasıyla ilişkilendirin; tablo eski kaynaklara dayanır.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Görsel tablo sistemik nedenleri aksonal/demiyelinizan, akut-subakut-kronik ve motor-duyusal özelliklerle eşleştiriyor.",
+      "exam": "Görsel tablo sistemik nedenleri aksonal/demiyelinizan, akut-subakut-kronik ve motor-duyusal özelliklerle eşleştiriyor. Sütun işaretlerini ezberlemek yerine klinik patern/iletim çalışmasıyla ilişkilendirin; tablo eski kaynaklara dayanır."
+    },
+    {
+      "n": 13,
+      "title": "Polinöropati bulguları",
+      "slideText": "POLİNÖROPATİ BULGULARI\n1.Motor fonksiyon kaybı\n2.Tendon reflekslerinde etkilenme\n3.Duyu kaybı\n4.Parestezi,ağrı,dizestezi\n5.Duyusal ataksi, tremor\n6.Deformite ve trofik değişiklikler.\n7.Otonomik disfonksiyon",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ BULGULARI 1.Motor fonksiyon kaybı 2.Tendon reflekslerinde etkilenme 3.Duyu kaybı 4.Parestezi,ağrı,dizestezi 5.Duyusal ataksi, tremor 6.Deformite ve trofik değişiklikler. 7.Otonomik disfonksiyon",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 14,
+      "title": "Motor işlev kaybı",
+      "slideText": "1.Motor Fonksiyon Kaybı\nPolinöropatiler genellikle simetrik dağılımlı\nkuvvetsizlik ve paralizi ile karakterizedir.\nDiffüz aksonal hasarda, ayak ve bacak kasları, el ve\nön kol kaslarına göre daha erken ve daha şiddetli\netkilenir.\nAkut ve kronik demiyelinizan enflamatuar\nnöropatilerde lezyonlar multifokaldir ,iletim blokajı\nnedeniyle proksimal ekstremitelerde ve yüz\nkaslarında ,distal kısımlarla aynı anda başlar.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 1.Motor Fonksiyon Kaybı Polinöropatiler genellikle simetrik dağılımlı kuvvetsizlik ve paralizi ile karakterizedir. Diffüz aksonal hasarda, ayak ve bacak kasları, el ve ön kol kaslarına göre daha erken ve daha şiddetli etkilenir. Akut ve ",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Uzunluk bağımlı aksonopati önce ayakları, demiyelinizan iletim bozukluğu proksimal ve distal alanları etkileyebilir.",
+      "exam": "Uzunluk bağımlı aksonopati önce ayakları, demiyelinizan iletim bozukluğu proksimal ve distal alanları etkileyebilir."
+    },
+    {
+      "n": 15,
+      "title": "Motor ve solunum kası tutulumu",
+      "slideText": "1.Motor Fonksiyon Kaybı\nEkstremite gövde ve boyun kaslarını tutabilir,\nsıklıkla solunum paralizisininde bulunduğu\nnöropatik kuvvetsizlik paternine en iyi örnek\nGuillian Barre sendromudur.(Daha nadir difteri,kene\nparalizisi ve bazı toksik nöropatiler.)\nKas atrofisi, maksimum denervasyon atrofisi 90-120\ngünde olur ve kas hacmi %75-80 azalır.Atrofi\nkullanılmamaya bağlı olarakda ortaya çıkabilir.\nHaftalar içinde oluşur,kas hacminin %25-30undan\nfazlasını azaltmaz.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 1.Motor Fonksiyon Kaybı Ekstremite gövde ve boyun kaslarını tutabilir, sıklıkla solunum paralizisininde bulunduğu nöropatik kuvvetsizlik paternine en iyi örnek Guillian Barre sendromudur.(Daha nadir difteri,kene paralizisi ve bazı toksik n",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 16,
+      "title": "Tendon refleksleri",
+      "slideText": "2.Tendon Refleksleri\nTendon reflekslerinin azalması genellikle distalden\nbaşlar. Aşil refleksinin kaybının zaman içinde diğer\nreflekslerde izler.\nBüyük çaplı miyelinli lifleri etkileyen nöropatilerde,\nkuvvet kaybından bağımsız erken evrede tendon\nrefleksleri azalır.\nKüçük lif nöropatilerinde ise belirgin ağrı, ısı duyu ve\notonomik fonksiyon kaybın gelişmesine rağmen\ntendon refleksleri korunmuş olabilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 2.Tendon Refleksleri Tendon reflekslerinin azalması genellikle distalden başlar. Aşil refleksinin kaybının zaman içinde diğer reflekslerde izler. Büyük çaplı miyelinli lifleri etkileyen nöropatilerde, kuvvet kaybından bağımsız erken evred",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Aşil refleksinin erken kaybı büyük lif nöropatisini destekler; küçük lif nöropatisinde refleks korunabilir.",
+      "exam": "Aşil refleksinin erken kaybı büyük lif nöropatisini destekler; küçük lif nöropatisinde refleks korunabilir."
+    },
+    {
+      "n": 17,
+      "title": "Duyu kaybı",
+      "slideText": "3.Duyu Kaybı\nPolinöropatilerin çoğu hem motor,hemde duyu kaybına yol\naçar,ama biri diğerine göre daha fazla etkilenebilir.\nToksik ve metabolik nöropatilerin çoğunda duyu kaybı\nkuvvetsizlikten daha sıktır.\n&Gull!a bane\nGBS_ de paralizi, duyu kaybından daha baskındır.\n>Pol!nöropat!lerde-\nPNP de duyu, ekstremitelerin distallinde simetrik olarak ve\nbacaklarda kollardan daha fazla etkilenir.\nPNP lerin çoğunda bütün duyular (dokunma,basınç,ağrı-\nısı,vibrasyon ve eklem pozizyonu)bozulmuştur.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 3.Duyu Kaybı Polinöropatilerin çoğu hem motor,hemde duyu kaybına yol açar,ama biri diğerine göre daha fazla etkilenebilir. Toksik ve metabolik nöropatilerin çoğunda duyu kaybı kuvvetsizlikten daha sıktır. &Gull!a bane GBS_ de paralizi, d",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 18,
+      "title": "Parestezi, dizestezi ve ağrı",
+      "slideText": "4.Parestezi,dizeztezi,ağrı\nBelirgin olarak el ve ayaklarda\nBazı duyusal nöropatilerde duyu kaybın olmadığı\nsadece pareztezi ve uyuşma bulguları vardır.\nAğrılı parezteziler ve dizesteziler özellikle diyabetik,\nalkolik-nutrisyonel ve amiloid nöropatilerde sık.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 4.Parestezi,dizeztezi,ağrı Belirgin olarak el ve ayaklarda Bazı duyusal nöropatilerde duyu kaybın olmadığı sadece pareztezi ve uyuşma bulguları vardır. Ağrılı parezteziler ve dizesteziler özellikle diyabetik, alkolik-nutrisyonel ve amilo",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 19,
+      "title": "Duyusal ataksi ve tremor",
+      "slideText": "5.Duyusal ataksi,tremor\nKuvvet kaybı olmadan ataksinin görülmesi,tabes\ndorsalis için tipiktir. Burada sadece posterior kökler\netkilenir.\nHızlı ve yavaş frekanslı tremor bazı polinöropatilerin\nbelli evrelerinde görülebilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 5.Duyusal ataksi,tremor Kuvvet kaybı olmadan ataksinin görülmesi,tabes dorsalis için tipiktir. Burada sadece posterior kökler etkilenir. Hızlı ve yavaş frekanslı tremor bazı polinöropatilerin belli evrelerinde görülebilir.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 20,
+      "title": "Otonomik değişiklikler",
+      "slideText": "6.Otonomik değişiklikler\nOtonomik disfonksiyonun sık göstergesi, anhidrozis\nve ortostatik hipotansiyon\nGözyaşı ve tükürükte azalma, empotans,idrar\nretansiyonu veya taşma, özefagus ve kolon\nkuvvetsizliği ve dilatasyonu ile ilgili bulgular.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 6.Otonomik değişiklikler Otonomik disfonksiyonun sık göstergesi, anhidrozis ve ortostatik hipotansiyon Gözyaşı ve tükürükte azalma, empotans,idrar retansiyonu veya taşma, özefagus ve kolon kuvvetsizliği ve dilatasyonu ile ilgili bulgular.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 21,
+      "title": "Deformite ve trofik değişiklikler",
+      "slideText": "7.Deformite ve trofik değişiklikler\nBazı polinöropatilerde el,ayak ve omurga deformitesi\ngelişebilir.\nAyaklarda plantar deviasyon,pes kavus,pençe\nel,kifoskolyoz gibi,\nHareketsiz ve anestezik uzuvda cilt gergin ve parlak\nolmakta, tırnaklarda bükülme ve üzerinde\nçizgilenmeler, subkutan doku kalınlaşması gibi trofik\ndeğişikliklergörülür.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 7.Deformite ve trofik değişiklikler Bazı polinöropatilerde el,ayak ve omurga deformitesi gelişebilir. Ayaklarda plantar deviasyon,pes kavus,pençe el,kifoskolyoz gibi, Hareketsiz ve anestezik uzuvda cilt gergin ve parlak olmakta, tırnakla",
+        "dersKitabi": "Yavaş seyir, aile öyküsü, pes kavus ve distal kas atrofisi kalıtsal nöropatiyi düşündürür. İletim hızı/amplitüd ve genetik test alt tipi ayırır; edinsel CIDP ile karışırsa immünoterapi gereksiz zarar verebilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 22,
+      "title": "Polinöropatide EMG ve iletim çalışmaları",
+      "slideText": "POLİNÖROPATİLERDE TANI\nNörolojik muayene önemli ve yönlendirici olmakla\nbirlikte,sinir iletim çalışmaları ve kasların iğne EMG\nincelemesi kesin bir sonuca ulaşmakta faydalı.\nEMG anormallikleri karakteristiktir ve EMG ile\nbelirli bir tip nöropatisi tanısı konulabilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİLERDE TANI Nörolojik muayene önemli ve yönlendirici olmakla birlikte,sinir iletim çalışmaları ve kasların iğne EMG incelemesi kesin bir sonuca ulaşmakta faydalı. EMG anormallikleri karakteristiktir ve EMG ile belirli bir tip n",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 23,
+      "title": "Tanıya yardımcı incelemeler",
+      "slideText": "POLİNÖROPATİLERDE TANI\nTanıya yardımcı incelemeler\nMetabolik, nutrisyonel veya toksik durumları\ngöstermek için biyokimyasal testler\nBOS inceelemeleri\nSinir kas biyopsisi\nİmmun araclı nöropatilerle ilişkili\nımmunglobunlerin ve antinöral antikorların ölçümü\nBazı kalıtımsal nöropatiler açısından genetik\nincelemeler.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİLERDE TANI Tanıya yardımcı incelemeler Metabolik, nutrisyonel veya toksik durumları göstermek için biyokimyasal testler BOS inceelemeleri Sinir kas biyopsisi İmmun araclı nöropatilerle ilişkili ımmunglobunlerin ve antinöral ",
+        "dersKitabi": "Uzun aksonlar metabolik/toksik hasara duyarlı olduğundan belirtiler sıklıkla ayaklardan başlar. Doz-süre-maruz kalma ve düzeltilebilir eksikliği sorgulayın; tedavide fail ajanı güvenle kesme ve eksikliği ölçüp yerine koyma esastır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 24,
+      "title": "Polinöropatide laboratuvar ve biyopsi algoritması",
+      "slideText": "",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. PDF sayfasında seçilebilir metin yok; görsel/ara slayt olduğu için aşağıdaki açıklama görsel incelemesine dayanır.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Görsel, aksonal ve demiyelinizan paternlerde başlangıç laboratuvarını ve seçilmiş ek testleri özetliyor; sinir biyopsisini özellikle vaskülit/ayrımın tanıyı değiştireceği olgulara saklayın. Güncel klinikte testler öykü-fenotipe göre seçilir.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Görsel, aksonal ve demiyelinizan paternlerde başlangıç laboratuvarını ve seçilmiş ek testleri özetliyor; sinir biyopsisini özellikle vaskülit/ayrımın tanıyı değiştireceği olgulara saklayın.",
+      "exam": "Görsel, aksonal ve demiyelinizan paternlerde başlangıç laboratuvarını ve seçilmiş ek testleri özetliyor; sinir biyopsisini özellikle vaskülit/ayrımın tanıyı değiştireceği olgulara saklayın. Güncel klinikte testler öykü-fenotipe göre seçilir."
+    },
+    {
+      "n": 25,
+      "title": "Seyre göre sınıflama",
+      "slideText": "POLİNÖROPATİ\nPNP ler seyrine görede akut, subakut ve kronik\nolarak isimlendirilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: POLİNÖROPATİ PNP ler seyrine görede akut, subakut ve kronik olarak isimlendirilir.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 26,
+      "title": "Akut polinöropatiler",
+      "slideText": "1.AKUT POLİNÖROPATİLER\nGuillain Barre sendromu\nAkut aksonal form GBS\nAkut duyusal ve otonomik PNP\nPorfirik polinöropati\nKritik hastalık nöropatisi\nAkut üremik polinöropati\nAkut toksik polinöropati\nDifteri polinöropatisi\nDiğer hastalıklar(SLE,PAN ile ilişkili vaskülitik\npnp,alkolizm,",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 1.AKUT POLİNÖROPATİLER Guillain Barre sendromu Akut aksonal form GBS Akut duyusal ve otonomik PNP Porfirik polinöropati Kritik hastalık nöropatisi Akut üremik polinöropati Akut toksik polinöropati Difteri polinöropatisi Diğer hasta",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 27,
+      "title": "Guillain–Barré sendromu",
+      "slideText": "GUİLLAİN BARRE SENDROMU\n. ve # Önces!nde Solunumyolu enf gastroentr!t!t nedenolab!l!yo.\nAkut ve subakut jeneralize paralizinin en sık nedenidir.\nMixt periferik sinirler tutulur.\nİnsidens hızı yılda 0.4-1.7/1000.000 kişi.\nGenellikle mevsimden bağımsızdır ve epidemik değildir.\nAtak hızı en sık 50-74 yaşları arasındadır.\nGBS,çocuk ve erişkinde hızla ortaya çıkan,simetrik\nasendan güçsüzlük ve flask paralizi,solunum kaslarınıda\niçeren tüm vücut paralizisine dönüşebilir.-Landry’nin\nyukarı tırmanan paralizisi-\n%20 hastada solunum desteğine ihtiyaç duyulur.\n# Bacaklardan başlayan !ley!c! güçsüzlük -h!skayb!.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: GUİLLAİN BARRE SENDROMU . ve # Önces!nde Solunumyolu enf gastroentr!t!t nedenolab!l!yo. Akut ve subakut jeneralize paralizinin en sık nedenidir. Mixt periferik sinirler tutulur. İnsidens hızı yılda 0.4-1.7/1000.000 kişi. Genellikle mevs",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "GBS'de hızlı yükselen güçsüzlük/arefleksi solunum ve otonom izlem gerektirir.",
+      "exam": "GBS'de hızlı yükselen güçsüzlük/arefleksi solunum ve otonom izlem gerektirir."
+    },
+    {
+      "n": 28,
+      "title": "GBS tanısı",
+      "slideText": "GBSde tanı\nArrefleksi ve ekstremitelerin ilerleyici güçsüzlüğü ile\nkonur.\nBOSta artmış protein konsantrasyonu,\nalbüminositolojik disosiasyon tipik özellik.\nve /VIG > A Tedav!s!nde- pregnol",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: GBSde tanı Arrefleksi ve ekstremitelerin ilerleyici güçsüzlüğü ile konur. BOSta artmış protein konsantrasyonu, albüminositolojik disosiasyon tipik özellik. ve /VIG > A Tedav!s!nde- pregnol",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "BOS protein yüksekliği erken GBS'de henüz olmayabilir; normal erken LP dışlatmaz.",
+      "exam": "BOS protein yüksekliği erken GBS'de henüz olmayabilir; normal erken LP dışlatmaz."
+    },
+    {
+      "n": 29,
+      "title": "Kritik hastalık nöropatisi",
+      "slideText": "Kritik Hastalık Nöropatisi\nAkullan!lmanaya begl! olup.\nÖzellikle yoğun bakım ünitelerinde yatan multipl organ\nyetmezliği olan hastalarda akut veya subakut simetrik\npolinöropati sık gelişir.\nNöropatinin şiddeti, sadece elektrofizyolojik anormallik\nolmasından solunum yetmezliği ile beraber tetrapleji kliniğine\nkadar değişebilir.\nDuyusal semptom ve bulgular hafiftir.\nGenelde kranial sinirler korunmuştur ve otonomik bulgular\ngörülmez.\nGBS demiyelinizan formundan farkı BOS normal ve akut\ndenervasyon bulgusu vardır.\nİlaçların toksik etkileri ve nutrisyonel eksiklikler gözönünde\nbulundurulmalıdır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Kritik Hastalık Nöropatisi Akullan!lmanaya begl! olup. Özellikle yoğun bakım ünitelerinde yatan multipl organ yetmezliği olan hastalarda akut veya subakut simetrik polinöropati sık gelişir. Nöropatinin şiddeti, sadece elektrofizyolojik an",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Yoğun bakım-sepsis bağlamı + akut zayıflık kritik hastalık nöromiyopatisini düşündürür.",
+      "exam": "Yoğun bakım-sepsis bağlamı + akut zayıflık kritik hastalık nöromiyopatisini düşündürür."
+    },
+    {
+      "n": 30,
+      "title": "Üremik nöropati",
+      "slideText": "Üremik polinöropati\nKBY ile beraber görülen akut ve hızlı gelişen kas zayıflığı\nolan kronik duyusal nöropatidir.\nÜremik nöropati distal paralizi ile başlar, distal kaslarda\ngüçsüzlük,paralizi görülebilir.\nElektrofizyolojik incelemelerde sinir iletim hızlarında\ngenel yavaşlama, distal latanslarda uzama izlenir.\nSinir iletim yavaşlamasının olmadığı erken aşamalarda\ngeç yanıtları (H refleksi ve F yanıtları)latansı uzamış\nbulunur.\nMedikal tedavide amaç altta yatan hastalığı tedavi\netmektir.\nÜremik polinöropati, böbrek nakli ve diyaliz şeklinde\ntedavi edilmeli.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Üremik polinöropati KBY ile beraber görülen akut ve hızlı gelişen kas zayıflığı olan kronik duyusal nöropatidir. Üremik nöropati distal paralizi ile başlar, distal kaslarda güçsüzlük,paralizi görülebilir. Elektrofizyolojik incelemelerde ",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 31,
+      "title": "Akut duyusal ganglionopati",
+      "slideText": "Akut Duyusal Nöropati(Duyusal\ngangliopati)\nHızla gelişen yüzde başlayan ve tüm vücuda yayılan\nağrı,hissizlik, arrefleksi ve duyusal ataksi bulguları\nolan nöropatidir.\nPropriosepsiyon ileri derecede azalır.\nGüçsüzlük ve kas atrofisi görülmez.\nElektrofizyolojik çalışmalarda duyusal iletimde\nyavaşlama veya kaybolma gösterilmiştir.오\nHon Kaulup-Bu şeh\"lde",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Akut Duyusal Nöropati(Duyusal gangliopati) Hızla gelişen yüzde başlayan ve tüm vücuda yayılan ağrı,hissizlik, arrefleksi ve duyusal ataksi bulguları olan nöropatidir. Propriosepsiyon ileri derecede azalır. Güçsüzlük ve kas atrofisi görül",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 32,
+      "title": "Difteri nöropatisi",
+      "slideText": "Difteri Polinöropatisi\nNöropati parestezi , distal vibrasyon ve pozisyon\nkaybının eşlik ettiği akut veya subakut kuvvetsizlik\nşeklindedir.\nTipik olarak kuvvetsizlik aynı anda tüm\nekstremiteleri etkileyebilir yada kollardan bacaklara\ninebilir.\nHasta birkaç gün içinde yürüyemez hale gelebilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Difteri Polinöropatisi Nöropati parestezi , distal vibrasyon ve pozisyon kaybının eşlik ettiği akut veya subakut kuvvetsizlik şeklindedir. Tipik olarak kuvvetsizlik aynı anda tüm ekstremiteleri etkileyebilir yada kollardan bacaklara inebi",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 33,
+      "title": "Porfirik nöropati",
+      "slideText": "Porfirik Polinöropati\nŞiddetli karın ağrısı ,\nPsikoz\nKonvulziyonla seyreden,\nŞiddetli, hızlı ilerleyen,\nAz yada çok simetrik tutulum gösteren özellikle\nmotor nöropati tarzında klinik tablo akut intermittan\nporfiri belirtileridir.\nGenellikle patella refleksi kaybolurken,aşil refleksi\nkorunur.\n!lekonuluyo. # Tanısı ekhastalık ve EMG bulguları",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Porfirik Polinöropati Şiddetli karın ağrısı , Psikoz Konvulziyonla seyreden, Şiddetli, hızlı ilerleyen, Az yada çok simetrik tutulum gösteren özellikle motor nöropati tarzında klinik tablo akut intermittan porfiri belirtileridir. Gene",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Akut karın ağrısı-psikiyatrik bulgu-nöropati birlikteliğinde akut porfiri için idrar porfobilinojeni araştırın.",
+      "exam": "Akut karın ağrısı-psikiyatrik bulgu-nöropati birlikteliğinde akut porfiri için idrar porfobilinojeni araştırın."
+    },
+    {
+      "n": 34,
+      "title": "Subakut polinöropatiler",
+      "slideText": "2.SUBAKUT POLİNÖROPATİLER\nNutrisyonel eksiklik nöropatisi\nParaneoplastik PNP ve duyusal ganglionopati\nSubakut toksik nöropatiler\nİlaca bağlı nöropatiler\nDiyabetik nöropati\nMononöritis multippleks",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 2.SUBAKUT POLİNÖROPATİLER Nutrisyonel eksiklik nöropatisi Paraneoplastik PNP ve duyusal ganglionopati Subakut toksik nöropatiler İlaca bağlı nöropatiler Diyabetik nöropati Mononöritis multippleks",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 35,
+      "title": "Subakut nöropatinin zaman seyri",
+      "slideText": "SUBAKUT NÖROPATİLER\nHaftalar ve aylar içinde gelişen ve en ağır noktaya\nulaştığında değişik sürelerle devam etme eğiliminde\nolan nöropatilerdir.\nAkut polinöropatilerin aksine çoğu belirgin duyusal\nözellikte ve aksonal tiptedir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: SUBAKUT NÖROPATİLER Haftalar ve aylar içinde gelişen ve en ağır noktaya ulaştığında değişik sürelerle devam etme eğiliminde olan nöropatilerdir. Akut polinöropatilerin aksine çoğu belirgin duyusal özellikte ve aksonal tiptedir.",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 36,
+      "title": "Beslenme eksikliği nöropatisi",
+      "slideText": "Nutrisyonel eksiklik nöropatisi\nBatı ülkelerinde sıklıkla alkole bağlı olarak ortaya\nçıkar.\nEksikliğin tiamin,nikotinik asit,pridoksin,pantoneik\nasit,folik asit veya bu vitaminlerin kombine\neksikliğine mi bağlı olduğu net değildir.\ndüzeleb!l!yo. # Tedav!s! v!tam!n tahv!vel! !le",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Nutrisyonel eksiklik nöropatisi Batı ülkelerinde sıklıkla alkole bağlı olarak ortaya çıkar. Eksikliğin tiamin,nikotinik asit,pridoksin,pantoneik asit,folik asit veya bu vitaminlerin kombine eksikliğine mi bağlı olduğu net değildir. düzele",
+        "dersKitabi": "Uzun aksonlar metabolik/toksik hasara duyarlı olduğundan belirtiler sıklıkla ayaklardan başlar. Doz-süre-maruz kalma ve düzeltilebilir eksikliği sorgulayın; tedavide fail ajanı güvenle kesme ve eksikliği ölçüp yerine koyma esastır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 37,
+      "title": "Paraneoplastik nöropati",
+      "slideText": "Paraneoplastik PNP ve duyusal\nganglionopati\nGenellikle distallerde daha baskın,simetrik duyusal\nveya sensorimotor polinöropati şeklindedir.\nKas güçsüzlüğü, atrofi, ataksi, ekstremitelerde\nduyusal kayıp, haftalar veya aylar boyu ilerleyerek\nhastanın tekerlekli sandalye veya yatağa bağımlı hale\ngelmesine neden olabilir.\nGenellikle BOS proteni yükselir.\nSemptomlar malign tm ortaya çıkmadan aylar\nöncesinde başlayabilir. Genelde tm belirgindir ve akc\nca.\nMixt tipte pnp duyusal pnpden 4-5 kat daha sıktır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Paraneoplastik PNP ve duyusal ganglionopati Genellikle distallerde daha baskın,simetrik duyusal veya sensorimotor polinöropati şeklindedir. Kas güçsüzlüğü, atrofi, ataksi, ekstremitelerde duyusal kayıp, haftalar veya aylar boyu ilerleyere",
+        "dersKitabi": "Subakut, ağrılı/asimetrik veya ağır duyusal ataksi paterninde neoplazi/paraprotein olasılığını düşünün. Antikor testi klinik bağlamda yorumlanır; tümör araştırması ve izlem uygun risk temelli yapılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 38,
+      "title": "Duyusal ganglionopati",
+      "slideText": "Duyusal Ganglionopati\nDuyusal nöropati sıklıkla ekstremite distalinden\nbaşlayıp,proksimale doğru ilerleyen duyu fonksiyon\nbozukluğu gövde ve yüzede ilerler.\nÇok şiddetli ataksi ve tendon kaybı görülürken motor\ngüç korunur.\nBOSta yüksek miktarda anti Hu antikoru bulunur.\nGenel olarak paraneoplastik pnpnin prognozu\nTümör tedav! ed!l!rse nöropat!de tedav! ed!leb!l!yo. kötüdür. =>\nSaf duyusal nöropatiler dışında tm etkili şekilde\ntedavi edilirse nöropati iyileşebilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Duyusal Ganglionopati Duyusal nöropati sıklıkla ekstremite distalinden başlayıp,proksimale doğru ilerleyen duyu fonksiyon bozukluğu gövde ve yüzede ilerler. Çok şiddetli ataksi ve tendon kaybı görülürken motor güç korunur. BOSta yüksek m",
+        "dersKitabi": "Subakut, ağrılı/asimetrik veya ağır duyusal ataksi paterninde neoplazi/paraprotein olasılığını düşünün. Antikor testi klinik bağlamda yorumlanır; tümör araştırması ve izlem uygun risk temelli yapılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 39,
+      "title": "Subakut toksik nöropatiler",
+      "slideText": "Subakut toksik nöropatiler\nArsenik polinöropatisi,aksonal dejenerasyonla\nkarakterizedir.\nKurşun nöropatisi,en sık bulgusu radyal sinir\nboyunca meydana gelen motor nöropatidir.\nBazı hastalarda duyuda da azalma vardır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Subakut toksik nöropatiler Arsenik polinöropatisi,aksonal dejenerasyonla karakterizedir. Kurşun nöropatisi,en sık bulgusu radyal sinir boyunca meydana gelen motor nöropatidir. Bazı hastalarda duyuda da azalma vardır.",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 40,
+      "title": "İlaca bağlı nöropatiler",
+      "slideText": "İlaca Bağlı Nöropatiler\nÇoğu ilaç sıklıkla duyusal tipte polinöropatiye neden\nolur.\nNöropati doz bağımlıdır ve bu nedenle ilaç yüksek\ndozlarda ve uzun süreli verildiğinde görülür.\nAntineoplastik ajanlar,sisplatin,vinkristin,\nAntimikrobiyal ilaçlar,izoniazid(pridoksin\nmetabolizma etkileri)kloramfenikol,metronidazol,\nKardiyak ilaçlar,amiodaron,perheksinil maleat\nDisülfiram,metaboliti karbon disülfite bağlı.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: İlaca Bağlı Nöropatiler Çoğu ilaç sıklıkla duyusal tipte polinöropatiye neden olur. Nöropati doz bağımlıdır ve bu nedenle ilaç yüksek dozlarda ve uzun süreli verildiğinde görülür. Antineoplastik ajanlar,sisplatin,vinkristin, Antimikrobi",
+        "dersKitabi": "Uzun aksonlar metabolik/toksik hasara duyarlı olduğundan belirtiler sıklıkla ayaklardan başlar. Doz-süre-maruz kalma ve düzeltilebilir eksikliği sorgulayın; tedavide fail ajanı güvenle kesme ve eksikliği ölçüp yerine koyma esastır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "İlaç maruziyeti ve doz/süre ilişkisi; antineoplastik nöropatilerde kümülatif nörotoksisite.",
+      "exam": "İlaç maruziyeti ve doz/süre ilişkisi; antineoplastik nöropatilerde kümülatif nörotoksisite."
+    },
+    {
+      "n": 41,
+      "title": "Diyabetik nöropati",
+      "slideText": "DİYABETİK NÖROPATİ\nneden dab!l!r(Aht-Subalt-tran!k) ↳en s!n dan bu her fürlü nöropat!ye\nDiyabetik hastaların yaklaşık %50 sinde nöropati\ngelişir.\nPolinöropati gelişiminde en önemli etken diyabetin\nsüresidir.\n50 yaş üstü kişilerde nöropati en sık diyabetik\nhastalarda görülür.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: DİYABETİK NÖROPATİ neden dab!l!r(Aht-Subalt-tran!k) ↳en s!n dan bu her fürlü nöropat!ye Diyabetik hastaların yaklaşık %50 sinde nöropati gelişir. Polinöropati gelişiminde en önemli etken diyabetin süresidir. 50 yaş üstü kişilerde nöropat",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 42,
+      "title": "Diyabetik nöropati tipleri",
+      "slideText": "DİYABETİK NÖROPATİ TİPLERİ\nDistal simetrik polinöropati\nOtonomik polinöropati\nEn sık 3.ve 6. kranial sinirleri tutan akut diyabetik\noftalmopleji.\nDiyabetik multipl mononöropatiler ve\nradikülopatiler\nTorakoabdominal radikülopati",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: DİYABETİK NÖROPATİ TİPLERİ Distal simetrik polinöropati Otonomik polinöropati En sık 3.ve 6. kranial sinirleri tutan akut diyabetik oftalmopleji. Diyabetik multipl mononöropatiler ve radikülopatiler Torakoabdominal radikülopati",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 43,
+      "title": "Distal simetrik diyabetik polinöropati",
+      "slideText": "Distal Simetrik Polinöropati\nDistal ,simetrik ,primer olarak duyusal nöropati en sık\ngörülen tiptir.\nGenellikle diz altına lokalize,geceleri daha fazla olan\nuyuşukluk, yanma,kaşınma,iğnelenme,ağrı mevcuttur.\nZamanla proksimale ilerler.\nEldiven, çorap tarzı tutulum görülür.\nAşil ve patella tendon reflekslerinde kayıp olur.\nDerin ülserasyonlar ve eklemlerin dejenerasyonuna\n(caharcot eklemi)en şiddetli ve uzun süreli vakalarda\nrastlanır.\nKas güçsüzlüğü genelde hafiftir,ileri evrelerde görülür.\nDistalden proksimale ilerler.\n+Hastalar d!sabet!k ayakla geleb!l!yo.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Distal Simetrik Polinöropati Distal ,simetrik ,primer olarak duyusal nöropati en sık görülen tiptir. Genellikle diz altına lokalize,geceleri daha fazla olan uyuşukluk, yanma,kaşınma,iğnelenme,ağrı mevcuttur. Zamanla proksimale ilerler. E",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Diyabetik ayakta koruyucu duyu kaybı ülser/Charcot riskini artırır; monofilament ve ayak bakımı önemlidir.",
+      "exam": "Diyabetik ayakta koruyucu duyu kaybı ülser/Charcot riskini artırır; monofilament ve ayak bakımı önemlidir."
+    },
+    {
+      "n": 44,
+      "title": "Diyabetik III. sinir palsisi",
+      "slideText": "Akut Diyabetik Oftalmopleji.\nUzun süreli diyabeti olanlarda en sıktır.\nGenellikle pupil fonksiyonunun\nkorunduğu,izole,ağrılı,3.kranial sinir\npalsisi(ptozis,diplopi)şeklinde- ortaya çıkar.\n>G!ftgörme\nDaha az sıklıkta 6.kranial sinirde tutulabilir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Akut Diyabetik Oftalmopleji. Uzun süreli diyabeti olanlarda en sıktır. Genellikle pupil fonksiyonunun korunduğu,izole,ağrılı,3.kranial sinir palsisi(ptozis,diplopi)şeklinde- ortaya çıkar. >G!ftgörme Daha az sıklıkta 6.kranial sinirde tut",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Pupil korunan ağrılı III. sinir palsisi diyabetik mikrovasküler olabilir; pupilla tutulumu/ani baş ağrısında anevrizma acilen dışlanır.",
+      "exam": "Pupil korunan ağrılı III. sinir palsisi diyabetik mikrovasküler olabilir; pupilla tutulumu/ani baş ağrısında anevrizma acilen dışlanır."
+    },
+    {
+      "n": 45,
+      "title": "Diyabetik mononöropati ve radikülopleksus nöropatisi",
+      "slideText": "Diyabetik Multipl Mononöropatler ve\nRadikülopatiler\nSinir tutulumu rastgele bir yayılımla oluşur ve mononöritis\nmultiplekse neden olur.\nEn sık lomber kökler etkilenir.\nSırtın alt kısmında veya kalçada şiddetli ağrı ile başlar ve tek\ntaraflı bacağa ve dize yayılır.\nAğrı geceleri daha şiddetlidir.\nKuvvetsizlik ve atrofi pelvik kuşakta ve baldır kaslarında\nbelirgindir.\nEtkilenen tarafta patellar refleksler kaybolmuştur.\nDerin ve yüzeyel duyu korunmuş veya hafif bozulmuş olabilir.\nEMG de L2-L3 ve bazen komşu miyotomlarda denervasyonu\ngösterir.BU DİYABETİK AMYOTROFİ olarak isimlenir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Diyabetik Multipl Mononöropatler ve Radikülopatiler Sinir tutulumu rastgele bir yayılımla oluşur ve mononöritis multiplekse neden olur. En sık lomber kökler etkilenir. Sırtın alt kısmında veya kalçada şiddetli ağrı ile başlar ve tek tara",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Ağrılı tek taraflı uyluk güçsüzlüğü ve atrofi diyabetik radikülopleksus nöropatisi olabilir; yalnız lomber disk diye varsaymayın.",
+      "exam": "Ağrılı tek taraflı uyluk güçsüzlüğü ve atrofi diyabetik radikülopleksus nöropatisi olabilir; yalnız lomber disk diye varsaymayın."
+    },
+    {
+      "n": 46,
+      "title": "Torakoabdominal radikülopati",
+      "slideText": "Torakoabdominal Radikülopati\nŞiddetli ağrı ve dizestezi ile karakterizedir.\nHemen hemen her zaman uzun süreli diyabette\ngörülür.\nAğrı bir veya birkaç komşu göğüs ve abdomen\nsegmentine yayılır,sıklıkla unilateraldir.\nÇoğu hastada tutulan alanda yüzeyel duyu kaybı\nizlenir.\nEMG parasipinal ve abdominal kaslarda fibrilasyonu\ngösterir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Torakoabdominal Radikülopati Şiddetli ağrı ve dizestezi ile karakterizedir. Hemen hemen her zaman uzun süreli diyabette görülür. Ağrı bir veya birkaç komşu göğüs ve abdomen segmentine yayılır,sıklıkla unilateraldir. Çoğu hastada tutulan",
+        "dersKitabi": "Hiperglisemi ve mikrovasküler/metabolik stres distal aksonları zedeler; ayak muayenesi, duyu kaybı ve ülser riski düzenli taranmalıdır. Ağrı tedavisi ile glisemik/risk faktörü yönetimi farklı amaçlara hizmet eder.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 47,
+      "title": "Diyabetik otonom nöropati",
+      "slideText": "Otonom Polinöropati\nPupiller ve lakrimal disfonksiyon,\nTerleme ve vasküler reflekslerin bozulması,\nNokturnal diyare,GIS tonus kaybı,mesane\ndilatasyonu,\nİmpotans ve postural hipotansiyon belirtileri\ngörülür.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Otonom Polinöropati Pupiller ve lakrimal disfonksiyon, Terleme ve vasküler reflekslerin bozulması, Nokturnal diyare,GIS tonus kaybı,mesane dilatasyonu, İmpotans ve postural hipotansiyon belirtileri görülür.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 48,
+      "title": "Diyabetik nöropatide semptom yönetimi",
+      "slideText": "DİYABETİK NÖROPATİDE TEDAVİ\nKan şeker regülasyonu\nThioctacid asit,alfa lipoik asit,amitriptilin,duloksetin\nPregabalin,gabapentin\nTopikal kapsaisin,TENS\nUygun ayakkabı ve ortez seçimi",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: DİYABETİK NÖROPATİDE TEDAVİ Kan şeker regülasyonu Thioctacid asit,alfa lipoik asit,amitriptilin,duloksetin Pregabalin,gabapentin Topikal kapsaisin,TENS Uygun ayakkabı ve ortez seçimi",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: Nöropatik ağrı tedavisinde duloksetin, gabapentinoidler, trisiklikler ve topikal kapsaisin gibi seçenekler bireysel risk/yarara göre seçilir; alfa-lipoik asit/TENS desteği kılavuzlar arasında değişir."
+      },
+      "keep": "Nöropatik ağrı ilacı semptomu azaltır; nedeni ve ülser riskini tedavi etmez.",
+      "exam": "Nöropatik ağrı ilacı semptomu azaltır; nedeni ve ülser riskini tedavi etmez."
+    },
+    {
+      "n": 49,
+      "title": "Mononöritis multipleks",
+      "slideText": "MONONÖRİTİS MULTİPLEKS\nDiğer adıyla asimetrik ve fokal nöropatiler\nBirden çok sinirin ard arda akut veya subakut\ntutulumuyla oluşur.\nPeriferik sinirde sensorimotor tutulumun akut veya\nsubakut şekilde proksimal veya distal kısımlara\nuymayan ,asimetrik bir dağılımla gelişmesi\nözelliklerinden.\nVaskülite bağlı gelişmişse doğru teşhis önemli,\nçünkü streoide cevap vermektedir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: MONONÖRİTİS MULTİPLEKS Diğer adıyla asimetrik ve fokal nöropatiler Birden çok sinirin ard arda akut veya subakut tutulumuyla oluşur. Periferik sinirde sensorimotor tutulumun akut veya subakut şekilde proksimal veya distal kısımlara uymay",
+        "dersKitabi": "Birden çok, ayrı sinir alanını etkileyen ağrılı asimetrik kayıp mononöritis multipleks lehinedir; vaskülit başta olmak üzere sistemik nedenleri araştırın. Doğru etiyoloji, immün tedavinin uygun olup olmadığını değiştirir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Asimetrik multifokal sinir kaybı vaskülit/mononöritis multipleks için uyarıdır.",
+      "exam": "Asimetrik multifokal sinir kaybı vaskülit/mononöritis multipleks için uyarıdır."
+    },
+    {
+      "n": 50,
+      "title": "Multifokal nöropati görseli",
+      "slideText": "Multifokal Nöropatiler",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Multifokal Nöropatiler",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Multifokal/asimetrik nöropati başlığı. Şemada birden çok ayrı sinirin farklı zamanda tutulmasını arayın; vaskülit, lepröz/enfeksiyöz ve infiltratif nedenler araştırılır.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 51,
+      "title": "Kronik polinöropatiler",
+      "slideText": "3.KRONİK POLİNÖROPATİLER\nKronik polinöropatilerde duyu ve motor\nbozukluk,kas atrofisi ve derin tendon reflekslerinin\nkaybı aylar ve yıllar içerisinde gelişir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: 3.KRONİK POLİNÖROPATİLER Kronik polinöropatilerde duyu ve motor bozukluk,kas atrofisi ve derin tendon reflekslerinin kaybı aylar ve yıllar içerisinde gelişir.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 52,
+      "title": "Kronik polinöropati: görsel",
+      "slideText": "KRONİK POLİNÖROPATİLER\nA\n☆",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: KRONİK POLİNÖROPATİLER A ☆",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Tablo kronik polinöropati nedenlerini CIDP, paraproteinemi (MGUS, miyelom, Waldenström, kriyoglobulinemi/POEMS), multifokal motor nöropati, üremi, alkol-beslenme, lepra ve kalıtsal nedenler olarak listeliyor. Güncel CIDP ölçütleriyle her maddeyi otomatik CIDP saymayın; klinik ve EMG ile ayırın.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 53,
+      "title": "Paraproteinemik ve amiloid nöropati",
+      "slideText": "Paraproteinemilerle ilişkili polinöropati\nKronik sensorimotor polinöropatinin serum\nimmunglobulinlerinin anormalliği ile birlikte\ngörülmesidir.\nAntimiyelin assosiye glikoprotein (Anti-MAG) antikorları\nsaptanabilir.\n. dab!l!goBeningn monoklonal gamapati\n☆☆POEMS SENDROMU (Polinöropati, organomegali,\nendokrinopati, M protein, cilt değişikliği)%90 antinerve\nantikor\nWaldenstrom makroglobulinemisi dab!l!ye bu sch!l nöropat!ler konulab!l!ye. kan testle! !t tanKriyoglobulinemi ->\nPrimer (ailevi olmayan)/amiloid nöropati",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Paraproteinemilerle ilişkili polinöropati Kronik sensorimotor polinöropatinin serum immunglobulinlerinin anormalliği ile birlikte görülmesidir. Antimiyelin assosiye glikoprotein (Anti-MAG) antikorları saptanabilir. . dab!l!goBeningn mono",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 54,
+      "title": "CIDP",
+      "slideText": "Kronik İnflamatuar Demiyelinizan\nPoliradikülonöropati(CIDP)\n↳Kron!k en sk den pol!nropat!k!n\nCIDP,periferik sinir ve köklerinin edinilmiş\nbozukluğudur.\nDemiyelinizasyon temel özelliğidir.\nPrevelans %0,8-0,9\nHer yaşta görülebilir.(ing,Avustralya,Japonya,İtalya)\nYaşlı erkeklerde sık.\nİleri yaşta progresif seyir,genç yaşlarda relaps-\nremisyon şeklinde seyreder.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Kronik İnflamatuar Demiyelinizan Poliradikülonöropati(CIDP) ↳Kron!k en sk den pol!nropat!k!n CIDP,periferik sinir ve köklerinin edinilmiş bozukluğudur. Demiyelinizasyon temel özelliğidir. Prevelans %0,8-0,9 Her yaşta görülebilir.(ing,Av",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 55,
+      "title": "CIDP klinik bulguları",
+      "slideText": "CIDP\nSimetrik tutulum.\nMotor duyudan ön planda.\nDistal ve proksimal kaslarda güçsüzlük.\n%10-20 hastada kranial sinir ve bulber tutulum görülür.\nRefleksler azalmış/yok.\nVibrasyon ve pozisyon duyusu, ağrı ve ısıdan daha fazla\netkilenir.\nDuyusal bulgular distalden proksimale ilerleyen\ntarzdadır.\nSinir kökü hipertirofisi varlığında bel ağrısı, spinal stenoz\nsemptomları ve kauda equinia sendromu gelişir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CIDP Simetrik tutulum. Motor duyudan ön planda. Distal ve proksimal kaslarda güçsüzlük. %10-20 hastada kranial sinir ve bulber tutulum görülür. Refleksler azalmış/yok. Vibrasyon ve pozisyon duyusu, ağrı ve ısıdan daha fazla etkilenir.",
+        "dersKitabi": "CIDP'de klinik ve elektrofizyolojik ölçütler birlikte gerekir; tek başına BOS protein yüksekliği yeterli değildir. Sekiz haftayı aşan gidiş GBS'den ayırmada önemlidir; güncel EAN/PNS sınıflaması ve alt tip adları eski sunum terminolojisinden farklı olabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 56,
+      "title": "CIDP tanısı",
+      "slideText": "CIDP TANI\nEMGde\nDemiyelinizasyonu düşündüren ,iletim hızında azalma,distal\nmotor latansında uzama,F dalgasında kayıp ve gecikme.\n->çünk gul!anbarre'!n\ndarakBOS ,albüminositolojik disosiasyon görülür.Lökosit Wan!k formu\nHamleryo. >10hücre/mm3ise CIDP dışında hastalık düşünülmeli.\nSinir biyopsisi,EMGde demiyelinizasyon olmayan hastalar\ntercih edilmeli.\nPatoloji,segmental demiyelinizasyon,remiyelinizasyon,soğan\ngörünümü(onion bulb),ödem.\nMRI,spinal kökler,cauda equnia,brakiyal pleksus,lumbosakral\npleksusta büyümüş ve genişlemiş sinirler.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CIDP TANI EMGde Demiyelinizasyonu düşündüren ,iletim hızında azalma,distal motor latansında uzama,F dalgasında kayıp ve gecikme. ->çünk gul!anbarre'!n darakBOS ,albüminositolojik disosiasyon görülür.Lökosit Wan!k formu Hamleryo. >10hücre",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "CIDP tanısı EMG demiyelinizasyon ölçütleri + klinik fenotipe dayanır; BOS tek başına yeterli değildir.",
+      "exam": "CIDP tanısı EMG demiyelinizasyon ölçütleri + klinik fenotipe dayanır; BOS tek başına yeterli değildir."
+    },
+    {
+      "n": 57,
+      "title": "CIDP tedavisi",
+      "slideText": "TEDAVİ\nIVIG,Plazma değişimi\nEn az 3 ayda bir tedavi yanıtı değerlendirilmeli.\nCiddi ve fulminan CIDP de IVIG,plazmaferez ve\npulse yüksek doz steroid\nHafif vakalarda sadece düşük doz steroid\nMeteotreksat,siklosporin,mikofenolat,aazatiopurin,\nRituximab.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: TEDAVİ IVIG,Plazma değişimi En az 3 ayda bir tedavi yanıtı değerlendirilmeli. Ciddi ve fulminan CIDP de IVIG,plazmaferez ve pulse yüksek doz steroid Hafif vakalarda sadece düşük doz steroid Meteotreksat,siklosporin,mikofenolat,aazatiop",
+        "dersKitabi": "CIDP'de klinik ve elektrofizyolojik ölçütler birlikte gerekir; tek başına BOS protein yüksekliği yeterli değildir. Sekiz haftayı aşan gidiş GBS'den ayırmada önemlidir; güncel EAN/PNS sınıflaması ve alt tip adları eski sunum terminolojisinden farklı olabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "CIDP'de steroid/IVIG/plazma değişimi ilk seçeneklerdir; GBS'de steroid etkili değildir.",
+      "exam": "CIDP'de steroid/IVIG/plazma değişimi ilk seçeneklerdir; GBS'de steroid etkili değildir."
+    },
+    {
+      "n": 58,
+      "title": "CIDP sınıflaması",
+      "slideText": "CIDP Sınıflandırması",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CIDP Sınıflandırması",
+        "dersKitabi": "CIDP'de klinik ve elektrofizyolojik ölçütler birlikte gerekir; tek başına BOS protein yüksekliği yeterli değildir. Sekiz haftayı aşan gidiş GBS'den ayırmada önemlidir; güncel EAN/PNS sınıflaması ve alt tip adları eski sunum terminolojisinden farklı olabilir.",
+        "gorsel": "Sınıflama görseli CIDP yanında multifokal motor nöropati/Lewis–Sumner, anti-MAG IgM ilişkili distal demiyelinizan nöropati, POEMS ve sistemik hastalık ilişkili paternleri listeliyor. Bunların hepsi güncel ölçütlerde CIDP değildir; fenotip ve elektrofizyolojiyle ayrılır.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 59,
+      "title": "CIDP sınıflaması: geçiş",
+      "slideText": "SON CIDP SINIFLAMASI",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: SON CIDP SINIFLAMASI",
+        "dersKitabi": "CIDP'de klinik ve elektrofizyolojik ölçütler birlikte gerekir; tek başına BOS protein yüksekliği yeterli değildir. Sekiz haftayı aşan gidiş GBS'den ayırmada önemlidir; güncel EAN/PNS sınıflaması ve alt tip adları eski sunum terminolojisinden farklı olabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 60,
+      "title": "Tipik CIDP",
+      "slideText": "CIDP SINIFLANDIRMASI\n1. Tipik CIDP (Klasik Form)\nTüm vakaların yarısından fazlasını oluşturan ana\ngruptur. Sınıflama kriteri şudur.\nEn az 8 hafta boyunca ilerleyen veya ataklar\nhalinde seyreden tablo.\nHem kollar hem bacaklarda, hem gövdeye yakın\n(proksimal) hem de uç (distal) kaslarda simetrik\ngüçsüzlük.\nBelirgin derin tendon refleks kaybı ve duyu\nkusurlarının eşlik etmesi.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CIDP SINIFLANDIRMASI 1. Tipik CIDP (Klasik Form) Tüm vakaların yarısından fazlasını oluşturan ana gruptur. Sınıflama kriteri şudur. En az 8 hafta boyunca ilerleyen veya ataklar halinde seyreden tablo. Hem kollar hem bacaklarda, hem gövde",
+        "dersKitabi": "CIDP'de klinik ve elektrofizyolojik ölçütler birlikte gerekir; tek başına BOS protein yüksekliği yeterli değildir. Sekiz haftayı aşan gidiş GBS'den ayırmada önemlidir; güncel EAN/PNS sınıflaması ve alt tip adları eski sunum terminolojisinden farklı olabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 61,
+      "title": "CIDP varyantları",
+      "slideText": "CIDP SINIFLANDIRMASI\n2. CIDP Varyantları\n Yeni sınıflamada \"Atipik CIDP\" terimi tamamen terk edilmiş, bunun yerine \"CIDP\nVaryantları\" tanımı getirilmiştir. Resmi kılavuzda tam olarak şu 5 alt tip tanımlanmıştır.\n Distal CIDP (DADS): Belirtilerin daha çok ellerde ve ayak bileklerinde (uzuv uçlarında)\nyoğunlaştığı simetrik varyant.\n Multifokal / Fokal CIDP (Lewis-Sumner Sendromu dahil): Sinir tutulumunun simetrik\nolmadığı, asimetrik ve çok odaklı ilerlediği tip.\n Saf Motor CIDP (veya Motor Baskın CIDP): Hiç duyu kaybı olmadan veya çok az duyu\nkaybıyla sadece kas güçsüzlüğü yaratan form.\n Saf Duyusal CIDP (veya Duyu Baskın CIDP): Kas gücü tamamen normalken, sadece\ndenge kaybı (ataksi) ve uyuşmalarla seyreden form.\n Akut Başlangıçlı CIDP (A-CIDP): İlk 4-8 hafta içinde hızla başlayıp Guillain-Barré\nSendromu'nu (GBS) taklit eden ancak 8 haftadan sonra da ilerlemeye devam eden ya da\ntekrarlayan varyant.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CIDP SINIFLANDIRMASI 2. CIDP Varyantları  Yeni sınıflamada \"Atipik CIDP\" terimi tamamen terk edilmiş, bunun yerine \"CIDP Varyantları\" tanımı getirilmiştir. Resmi kılavuzda tam olarak şu 5 alt tip tanımlanmıştır.  Distal CIDP (DADS): Belir",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Varyant adı dağılıma göre verilir; 'atipik CIDP' eski ve belirsiz terimdir.",
+      "exam": "Varyant adı dağılıma göre verilir; 'atipik CIDP' eski ve belirsiz terimdir."
+    },
+    {
+      "n": 62,
+      "title": "GBS ve CIDP: zaman ölçütü",
+      "slideText": "GBS VE CIDP FARKLARI\nAIDP, 3-4 haftada gerileyen subakut monofazik bir\nnöropati\nCIDP, 8 haftadan uzun süren süreçte progresyon ve\nrelapslarla seyreder.\nCIDP, zamansal tanımlanmasının uygulamada kesin\nolarak tespit etmek zor olabilir.\nSadece hastanın zamanla gözlemlenmesi ile klinik\nseyrin AIDP veya CIDP olup olmadığı netleşir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: GBS VE CIDP FARKLARI AIDP, 3-4 haftada gerileyen subakut monofazik bir nöropati CIDP, 8 haftadan uzun süren süreçte progresyon ve relapslarla seyreder. CIDP, zamansal tanımlanmasının uygulamada kesin olarak tespit etmek zor olabilir. Sa",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "8 haftayı aşan progresyon/relaps CIDP yönünde; GBS çoğunlukla akut tek fazlıdır.",
+      "exam": "8 haftayı aşan progresyon/relaps CIDP yönünde; GBS çoğunlukla akut tek fazlıdır."
+    },
+    {
+      "n": 63,
+      "title": "GBS ve CIDP klinik farkları",
+      "slideText": "GBS VE CIDP FARKLARI\n. Won!k olanda yoktur. + Gull!on Barre'de >ÜSYE- veG!senfeks!yonu öncülü verken\nGBS başlangıcı kolay belirlenebilir, CIDP kesin\nbaşlangıcı tipik olarak daha az net.\nGBS öncül olaylar CIDP dan daha sıktır.\nAIDP %70 hastada klinik başlamadan önce\nenfeksiyon, aşılama ve cerrahi öyküsü vardır.\nCIDP da öncü öykü %30dan daha az saptanmıştır.\nDuyusal bulguların (duyusal ataksi, vibrasyon duyu\nkaybı)belirgin olması CIDP destekler.\nVentilatör desteği GBS lehinedir.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: GBS VE CIDP FARKLARI . Won!k olanda yoktur. + Gull!on Barre'de >ÜSYE- veG!senfeks!yonu öncülü verken GBS başlangıcı kolay belirlenebilir, CIDP kesin başlangıcı tipik olarak daha az net. GBS öncül olaylar CIDP dan daha sıktır. AIDP %70 ha",
+        "dersKitabi": "GBS akut immün poliradikülonöropatidir. Solunum kapasitesi ve otonomik instabilite seri izlenir; BOS protein artışı erken dönemde çıkmayabilir. Kortikosteroid tek başına etkili tedavi değildir; IVIG veya plazma değişimi kullanılır.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Güncel not: CIDP için EAN/PNS 2021 ölçütleri ve tipik CIDP/varyant terminolojisi kullanılır. 8 hafta klinik çerçevedir; tek başına zaman veya BOS proteini tanı koydurmaz."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 64,
+      "title": "Alkolik/nutrisyonel nöropati",
+      "slideText": "Alkolik Nutrisyonel Polinöropati\nAyaklarda ve daha az kollarda güçsüzlük ve atrofi\nAğrı ve allodini belirgin.\nEMG de duyusal aksiyon potansiyel düşme.\nMotor iletimde yavaşlama,distal latansda uzama.\nTedavide, alkol bırakılmalı, vitamin ve Mg almalı.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Alkolik Nutrisyonel Polinöropati Ayaklarda ve daha az kollarda güçsüzlük ve atrofi Ağrı ve allodini belirgin. EMG de duyusal aksiyon potansiyel düşme. Motor iletimde yavaşlama,distal latansda uzama. Tedavide, alkol bırakılmalı, vitamin",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 65,
+      "title": "Yaşlılıkta kronik hafif duyusal nöropati",
+      "slideText": "YAŞLILIK KRONİK HAFİF DUYUSAL\nPOLİNÖROPATİSİ\nYanan ayak sendromu,kronik duyusal nöropati\nşeklinde,daha çok kadınlarda.\nAyak ve alt bacakta sızlayıcı paresteziler,duyu kaybı\ngörülür.\nEMG,normal.\nTedavi,gabapentin ve antidepresanlar.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: YAŞLILIK KRONİK HAFİF DUYUSAL POLİNÖROPATİSİ Yanan ayak sendromu,kronik duyusal nöropati şeklinde,daha çok kadınlarda. Ayak ve alt bacakta sızlayıcı paresteziler,duyu kaybı görülür. EMG,normal. Tedavi,gabapentin ve antidepresanlar.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 66,
+      "title": "Charcot–Marie–Tooth hastalığı",
+      "slideText": "Peroneal Muskuler Atrofi(Charcot-Marie-\nTooth)\nKalıtsal nöropatilerin en sık ve kronik formudur.\nCMT sıklıkla otozomal dominat.\nPeriferik sinir ve köklerdeki kronik dejenerasyon\nsonucu ayak ve bacaklarda başlayan, sonra ellere\ngeçen distal kas atrofisi.\nEn ciddi tutulum ayak kaslarında.\nDuyusal ataksi ve güçsüzlüğü bağlı yürüme güçlüğü.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: Peroneal Muskuler Atrofi(Charcot-Marie- Tooth) Kalıtsal nöropatilerin en sık ve kronik formudur. CMT sıklıkla otozomal dominat. Periferik sinir ve köklerdeki kronik dejenerasyon sonucu ayak ve bacaklarda başlayan, sonra ellere geçen dist",
+        "dersKitabi": "Yavaş seyir, aile öyküsü, pes kavus ve distal kas atrofisi kalıtsal nöropatiyi düşündürür. İletim hızı/amplitüd ve genetik test alt tipi ayırır; edinsel CIDP ile karışırsa immünoterapi gereksiz zarar verebilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 67,
+      "title": "CMT klinik görünümü",
+      "slideText": "CMT\nSimetrik Kas Güçsüzlüğü ve Erimesi: Genellikle bacakların alt kısmı\n(baldırlar) ve ayak kaslarında başlar. Kas erimesi nedeniyle bacaklar\naşağıya doğru incelir ve ters çevrilmiş bir şampanya şişesine benzer (leylek\nbacağı görünümü).\nTipik Ayak Deformiteleri: En karakteristik bulgularından biri, ayak\ntabanının aşırı çukurlaşması (pes kavus) ve parmakların pençe şeklini\nalmasıdır (pençe parmak).\nDüşük Ayak ve Yürüme Bozukluğu: Ayak bileği kasları zayıfladığı için\nhasta yürürken ayağını kaldıramaz (düşük ayak). Yürürken ayakların yere\ntakılmasını önlemek için dizlerini normalden daha yukarı kaldırarak\nyürürler (stepaj yürüyüşü).\nDuyu Kaybı ve Karıncalanma: Sadece hareket sinirleri değil, duyu\nsinirleri de etkilendiği için el ve ayaklarda uyuşma, karıncalanma, sıcak-\nsoğuk hissi kaybı veya iğnelenmeler görülür.\nEllerin Etkilenmesi: Hastalık ilerledikçe el kaslarında da zayıflama\nbaşlar; düğme ilikleme, anahtar çevirme veya yazı yazma gibi ince motor\nbeceriler zorlaşır.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CMT Simetrik Kas Güçsüzlüğü ve Erimesi: Genellikle bacakların alt kısmı (baldırlar) ve ayak kaslarında başlar. Kas erimesi nedeniyle bacaklar aşağıya doğru incelir ve ters çevrilmiş bir şampanya şişesine benzer (leylek bacağı görünümü). T",
+        "dersKitabi": "Yavaş seyir, aile öyküsü, pes kavus ve distal kas atrofisi kalıtsal nöropatiyi düşündürür. İletim hızı/amplitüd ve genetik test alt tipi ayırır; edinsel CIDP ile karışırsa immünoterapi gereksiz zarar verebilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Pes kavus, leylek bacağı ve aile öyküsü CMT; edinilmiş CIDP'den ayırın.",
+      "exam": "Pes kavus, leylek bacağı ve aile öyküsü CMT; edinilmiş CIDP'den ayırın."
+    },
+    {
+      "n": 68,
+      "title": "CMT: aksonal ve demiyelinizan tip",
+      "slideText": "CMT\nCMT, periferik sinirlerin yapısını oluşturan\ngenlerdeki mutasyonlardan kaynaklanır. İki ana tipe\n↓EM6'de bu 2'n!n ayrılır: ayrımı yapılab!l!r.\nCMT Tip 1 (Demiyelinizan): Sinirin etrafındaki\nkoruyucu miyelin kılıfı hasarlıdır. Elektrik\nsinyalleri yavaş iletilir.\nCMT Tip 2 (Aksonal): Sinirin merkezindeki iletici\nhat olan akson doğrudan hasarlıdır. Sinyal hızı\nnormale yakın olabilir ancak sinyalin gücü\n(amplitüdü) düşüktür.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: CMT CMT, periferik sinirlerin yapısını oluşturan genlerdeki mutasyonlardan kaynaklanır. İki ana tipe ↓EM6'de bu 2'n!n ayrılır: ayrımı yapılab!l!r. CMT Tip 1 (Demiyelinizan): Sinirin etrafındaki koruyucu miyelin kılıfı hasarlıdır. Elektrik",
+        "dersKitabi": "Akson hasarında CMAP/SNAP amplitüd düşüklüğü; demiyelinizasyonda hız yavaşlaması, distal latans ve F dalgası uzaması, temporal dispersiyon veya iletim bloğu beklenir. Soğuk ekstremite, tuzaklanma ve teknik etmenler yalancı yavaşlama yaratabilir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "CMT1 demiyelinizan yavaş iletim; CMT2 aksonal düşük amplitüd.",
+      "exam": "CMT1 demiyelinizan yavaş iletim; CMT2 aksonal düşük amplitüd."
+    },
+    {
+      "n": 69,
+      "title": "Kronik nöropatide rehabilitasyon",
+      "slideText": "KRONİK POLİNÖROPATİLERDE TEDAVİ\n>- daha çok buFTR\nElektrostimülasyon.\nMasaj.\nEgzersiz.\nOrtezler.\n->Gereh!rseCerrahi.",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: KRONİK POLİNÖROPATİLERDE TEDAVİ >- daha çok buFTR Elektrostimülasyon. Masaj. Egzersiz. Ortezler. ->Gereh!rseCerrahi.",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Bu sayfada gömülü görsel saptanmadı.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    },
+    {
+      "n": 70,
+      "title": "Kapanış",
+      "slideText": "TEŞEKKÜRLER",
+      "teaching": {
+        "slayt": "Bu sayfadaki çıkarılabilen sunum metni, aynen `slideText` alanında korunmuştur. Slaytın ana fikri: TEŞEKKÜRLER",
+        "dersKitabi": "Polinöropati yaklaşımında zaman çizelgesi (akut/subakut/kronik), simetri, lif tipi ve uzunluğa bağlı dağılımı tanımlayın; EMG sınıflandırır ama neden için klinik bağlam ve hedefli test gerekir.",
+        "gorsel": "Kapanış görseli; klinik içerik yok.",
+        "guncelUyari": "Slayttaki sınıflama, sıklık, tedavi dozu/ruhsatı veya prognoz tarihli olabilir; klinik kullanımda güncel yerel kılavuz ve ürün bilgisi esas alınır."
+      },
+      "keep": "Nöropatide zaman, simetri, lif tipi ve aksonal/demiyelinizan fizyolojiyi birlikte sınıflayın.",
+      "exam": "Önce patern (akut-kronik, simetrik-asimetrik, motor-duyusal-otonom), ardından EMG fizyolojisi ve etiyolojiye yönelik test/tedaviyi söyleyin."
+    }
+  ],
+  "diseaseSummaries": [
+    {
+      "title": "Polinöropatiye klinik yaklaşım",
+      "sections": {
+        "tanım": "Birden çok periferik sinirin yaygın etkilenmesidir. Aksonal, demiyelinizan veya hücre gövdesi (nöronopati/ganglionopati) ağırlıklı; motor, duyusal, otonom ya da mikst fenotip olabilir.",
+        "etiyoloji": "Diyabet, alkol/beslenme eksikliği, böbrek yetmezliği, toksin/ilaç, paraprotein-amiloid, otoimmün/vaskülit, enfeksiyon, kalıtsal ve idiyopatik nedenler.",
+        "patofizyoloji": "Akson kaybında amplitüd azalır ve uzun aksonlar nedeniyle uzunluğa bağlı distal ('çorap-eldiven') bulgu gelişir. Demiyelinizasyonda iletim yavaşlar, distal latans/F yanıtı uzar ve blok/temporal dispersiyon olabilir. Küçük lif hasarı ağrı/ısı-otonom işlevi etkiler; büyük lif hasarı vibrasyon/propriosepsiyon ve refleksi bozar.",
+        "hasta": "Öyküde zaman (akut/subakut/kronik), dağılım (simetrik/asimetrik, distal/proksimal), duyu-motor-otonom baskınlık, aile, alkol, ilaç, toksin, diyabet ve sistemik belirtiler sorgulanır.",
+        "bulgular": "Distal güçsüzlük/atrofi, aşil refleksinden başlayan refleks kaybı, duyu kaybı, yanma/parestezi, duysal ataksi, ayak deformitesi ve ortostatik/terleme, barsak-mesane-cinsel işlev bozukluğu görülebilir.",
+        "tanı": "Nörolojik muayene ve sinir iletim çalışmaları/iğne EMG ile dağılım ve fizyoloji belirlenir. İlk laboratuvarlar fenotipe göre glukoz/HbA1c, B12, TSH, böbrek-karaciğer, serum protein elektroforezi/immünfiksasyon vb.; BOS, antikor, genetik ve biyopsi seçilmiş olgulara ayrılır.",
+        "ayirici": "Radikülopati/pleksopati, mononöropati multipleks, motor nöron hastalığı, miyopati, nöromusküler kavşak hastalığı, santral duyu yolları hastalığı ve küçük lif nöropatisi.",
+        "tedavi": "Altta yatan nedenin tedavisi/toksinin kesilmesi, glisemik ve beslenme düzeni, ağrı tedavisi, ayak bakımı, düşme önleme ve ortez/rehabilitasyon. İmmün tedavi yalnız uygun immün aracılı tanıda verilir.",
+        "komplikasyon": "Düşme/ülser, Charcot eklemi, kronik nöropatik ağrı, otonomik hipotansiyon, aspirasyon/solunum zayıflığı (özellikle akut yaygın nöropati).",
+        "sinav": "Önce patern ve hız, sonra EMG'de aksonal-demiyelinizan ayrımı, ardından olasılığa dayalı etiyoloji araştırması. Aksonal tabloda amplitüd; demiyelinizasyonda hız, latans, F yanıtı ve iletim bloğu önemlidir."
+      }
+    },
+    {
+      "title": "Guillain–Barré sendromu (GBS)",
+      "sections": {
+        "tanım": "Akut, çoğunlukla immün aracılı, periferik sinir ve kökleri etkileyen poliradikülonöropati spektrumudur; AIDP yanında motor/duyusal aksonal alt tipleri vardır.",
+        "etiyoloji": "Çoğu kez Campylobacter jejuni ishali, solunum yolu enfeksiyonu veya başka enfeksiyondan günler-haftalar sonra; gangliozid benzerliği ile moleküler taklit immün saldırıyı tetikleyebilir. Her olguda tetikleyici saptanmaz.",
+        "patofizyoloji": "Antikor/T-hücre yanıtı periferik miyelin veya aksonu zedeler; sinir kökü tutulumu ve iletim yetmezliği ilerleyici güçsüzlük, arefleksi ve bazen otonomik/kraniyal etkilenme oluşturur.",
+        "hasta": "Günler içinde hızla ilerleyen, tipik olarak bacaklardan başlayan simetrik güçsüzlük ve refleks kaybı; nörolojik kötüleşme genellikle 4 hafta içinde en ağır düzeye ulaşır.",
+        "bulgular": "Arefleksi/hiporefleksi, parestezi veya ağrı, yüz/bulber zaaf, otonomik dalgalanma; solunum kası zayıflığı gelişebilir. Duyusal yakınma olsa da belirgin duyu kaybı motor paraliziden daha hafif olabilir.",
+        "tanı": "Klinik değerlendirme ve seri solunum/otonom izlemi; sinir iletim/EMG demiyelinizan ya da aksonal alt tipi destekler. BOS'ta albüminositolojik dissosiasyon (yüksek protein, hücre sayısının düşük olması) ilk günlerde henüz oluşmayabilir; normal erken BOS GBS'yi dışlamaz. Belirgin pleositoz alternatif tanı aratır.",
+        "ayirici": "Akut miyelit/kompresyon, botulizm, miyastenik kriz, kritik hastalık nöropatisi, porfiri, toksik nöropati ve hipokalemi.",
+        "tedavi": "Hızla ilerleme, yürüme kaybı veya bulber/solunum tutulumunda hastane/yoğun bakım değerlendirmesi. IVIG veya plazma değişimi etkili; kortikosteroid tek başına GBS tedavisi değildir. Solunum, ritim/tansiyon, tromboz ve rehabilitasyon yönetilir.",
+        "komplikasyon": "Solunum yetmezliği, aritmi/kan basıncı dalgalanması, aspirasyon, ağrı, otonomik instabilite, immobilizasyona bağlı tromboz ve uzun süreli yorgunluk.",
+        "sinav": "Hızlı ilerleyen simetrik güçsüzlük + arefleksi + solunum/otonom risk. BOS dissosiasyonu destekleyicidir, şart değildir; GBS ile CIDP ayrımında 8 haftayı aşan progresyon/tekrarlama CIDP'yi düşündürür."
+      }
+    },
+    {
+      "title": "Kritik hastalık polinöropatisi / miyopatisi",
+      "sections": {
+        "tanım": "Yoğun bakımda sepsis ve çoklu organ yetmezliği bağlamında gelişen yaygın nöromusküler zayıflık tablosudur; nöropati, miyopati veya birlikte olabilir.",
+        "etiyoloji": "Sepsis, çoklu organ yetmezliği, uzun yoğun bakım yatışı, hiperglisemi ve immobilizasyonla ilişkilidir; ilaçlar ve nutrisyonel eksikler ayrıca değerlendirilir.",
+        "patofizyoloji": "Sistemik inflamasyon ve mikrodolaşım/metabolik bozukluk motor-duyusal aksonları veya kas lifini zedeler; ventilatörden ayrılamama ve yaygın zayıflık oluşur.",
+        "hasta": "Ağır hastada sedasyon azaltılınca ekstremite güçsüzlüğü ya da ventilatörden ayrılamama fark edilir.",
+        "bulgular": "Simetrik flasid güçsüzlük, refleks azalması; nöropatide duyusal amplitüdler düşebilir, kraniyal sinirler çoğu kez korunur. Miyopati ile ayrımda CK ve EMG yardımcıdır.",
+        "tanı": "Klinik bağlam, sinir iletim/EMG; GBS'den farklı olarak BOS sıklıkla normaldir ve yoğun bakım sepsis/organ yetmezliği eşlik eder. Sedatif, nöromüsküler bloke edici ilaç ve elektrolitleri gözden geçir.",
+        "ayirici": "GBS, ağır miyastenia, ilaç etkisi, metabolik bozukluk, servikal miyelopati ve primer miyopati.",
+        "tedavi": "Sepsis/organ yetmezliğinin yönetimi, gereksiz sedasyon/nöromüsküler blokajın azaltılması, erken güvenli mobilizasyon, yeterli beslenme ve solunum rehabilitasyonu.",
+        "komplikasyon": "Ventilatöre bağımlılık, yoğun bakımda kalışın uzaması, düşme/kontraktür, işlev kaybı ve uzun süreli güçsüzlük.",
+        "sinav": "Yoğun bakım/sepsis bağlamı, simetrik zayıflık ve EMG akut denervasyonu düşündürür; ayırıcıda GBS'nin BOS ve klinik bağlamını karşılaştır."
+      }
+    },
+    {
+      "title": "Diyabetik nöropati",
+      "sections": {
+        "tanım": "Diyabetle ilişkili, farklı sinir paternlerini kapsayan nöropati grubudur; en sık form distal simetrik, uzunluğa bağlı sensorimotor polinöropatidir.",
+        "etiyoloji": "Tip 1/2 diyabet süresi ve kronik glisemik yük başlıca risklerdir; yaş, böbrek hastalığı, dislipidemi, hipertansiyon ve sigara ek risk taşır.",
+        "patofizyoloji": "Hiperglisemiye bağlı poliol/oksidatif stres, ileri glikasyon ürünleri, mikrovasküler iskemi ve metabolik akson hasarı birlikte işler. Küçük lifler ağrı/ısıyı, büyük lifler vibrasyon/pozisyonu ve refleksi etkiler.",
+        "hasta": "Yanma, gece artan uyuşma, iğnelenme, ayak yarası veya düşmeyle gelebilir. Diyabet tanısı olsa bile başka tedavi edilebilir nöropati nedeni (B12, alkol, ilaç, paraprotein vb.) gözden kaçırılmamalıdır.",
+        "bulgular": "Distal simetrik duyu kaybı, çorap-eldiven paterni, aşil refleksi kaybı; ileride düşük ayak/atrofi. Otonomik: ortostatik hipotansiyon, gastroparezi, ishal, mesane ve erektil disfonksiyon. Diyabetik radikülopleksus nöropatisi ağrılı, asimetrik proksimal uyluk güçsüzlüğü yapabilir; kraniyal mononöropatide pupil korunan III. sinir felci görülebilir.",
+        "tanı": "Klinik muayene, monofilament/vibrasyon ve ayak değerlendirmesi; tipik tabloda EMG şart değildir, atipik/asimetrik/motor ağırlıklı veya hızlı tabloda EMG ve laboratuvarla alternatifler araştırılır. Ağrılı III. sinir palsisinde pupil tutulumu varsa kompresif/anevrizmal neden için acil görüntüleme gerekir.",
+        "ayirici": "B12 eksikliği (özellikle metformin kullanımı), alkol, böbrek/tiroid, kemoterapi, vaskülitik nöropati, lomber radikülopati ve paraproteinemi.",
+        "tedavi": "Glisemik kontrol ve vasküler risk yönetimi, ayak bakımı/yara önleme, egzersiz; ağrı için duloksetin, pregabalin/gabapentin veya uygun hastada trisiklik antidepresan gibi seçenekler yan etki ve eş hastalığa göre seçilir. Topikal kapsaisin kullanılabilir. Alfa-lipoik asit/TENS için kanıt ve kılavuz desteği farklıdır; sinir yenileyen kesin tedavi değildir.",
+        "komplikasyon": "Duyusuz ayak ülseri, enfeksiyon/amputasyon, Charcot nöroartropatisi, düşme, nöropatik ağrı ve otonomik komplikasyonlar.",
+        "sinav": "En sık distal simetrik formdur. Ağrılı gece parestezisi ve aşil refleksi kaybı; ağır vakada ülser/Charcot. Otonomik belirtiler ve fokal diyabetik amyotrofi ayrı paternlerdir."
+      }
+    },
+    {
+      "title": "Kronik inflamatuvar demiyelinizan poliradikülonöropati (CIDP)",
+      "sections": {
+        "tanım": "Edinilmiş immün aracılı periferik sinir/kök demiyelinizasyonudur; tipik formda ilerleyici veya relapslı proksimal-distal güçsüzlük ve duyu kaybı en az 8 hafta sürer.",
+        "etiyoloji": "Çoğu idiopatiktir; monoklonal gammopati ve nadiren nodal/paranodal antikor alt gruplarıyla ilişkili olabilir. Tanı kriterleri fenotip ve elektrofizyolojiye dayanır.",
+        "patofizyoloji": "İmmün yanıt miyelin ve sinir köklerinde segmental demiyelinizasyon/remiyelinizasyon yapar; iletim yavaşlar, blok ve temporal dispersiyon gelişir; kronik akson kaybı sekonder kalıcı güçsüzlüğe yol açabilir.",
+        "hasta": "Her yaşta; haftalar-aylar içinde veya relapslarla gelişen yürüme, merdiven, el becerisi ve duyu/denge yakınmaları.",
+        "bulgular": "Simetrik proksimal+distal güçsüzlük, arefleksi/hiporefleksi, vibrasyon/pozisyon kaybı ve duyusal ataksi; kraniyal/bulber tutulum tipik formda azınlıktadır. Varyantlar distal, multifokal, saf motor/duyusal veya akut başlangıçlı olabilir.",
+        "tanı": "2021 EAN/PNS ölçütleri klinik tablo ve birden fazla sinirde demiyelinizan iletim bulgularını temel alır; destekleyici BOS protein yüksekliği, sinir kökü/pleksus görüntülemesi veya seçilmiş sinir biyopsisi kullanılabilir. BOS hücresi >10/µL ise enfeksiyon/malignite gibi alternatifleri araştır. Tek başına hafif BOS protein artışı tanı koydurmaz.",
+        "ayirici": "GBS (tek atak ve genellikle 4 haftada nadir), kalıtsal nöropati/CMT, paraproteinemik/anti-MAG nöropati, diyabetik nöropati, motor nöron hastalığı ve MMN.",
+        "tedavi": "Birinci basamak seçenekler IVIG, kortikosteroid veya plazma değişimidir; seçim varyant/komorbiditeye göre yapılır. İdame tedavi ve yanıt düzenli, işlevsel ölçütlerle değerlendirilir. Diğer immün baskılayıcılar rutin standart değildir; uzman merkezde yanıtsız/özel olgulara ayrılır.",
+        "komplikasyon": "Tedavisiz kalıcı akson kaybı ve işlev kaybı; yanlış tanıda gereksiz immünoterapi, enfeksiyon/osteoporoz ve tedaviye bağlı tromboz/böbrek riski.",
+        "sinav": "Sekiz haftadan uzun progresyon/relaps + arefleksi + proksimal ve distal güçsüzlük; EMG kriterlerini gösterin. GBS ile süreyi ayırın; BOS tek başına doğrulayıcı değildir."
+      }
+    },
+    {
+      "title": "Charcot–Marie–Tooth (CMT) hastalığı",
+      "sections": {
+        "tanım": "Kalıtsal motor-duyusal nöropatilerin en sık grubudur; genetik alt tipe göre demiyelinizan, aksonal veya ara iletim fenotipi olabilir.",
+        "etiyoloji": "PMP22 duplikasyonu CMT1A'nın sık nedenidir; MFN2, GJB1 ve çok sayıda başka gen/kalıtım biçimi vardır. Aile öyküsü olmayışı de novo/çekinik olguyu dışlamaz.",
+        "patofizyoloji": "Periferik sinir gelişim/akson-miyelin proteinlerindeki genetik bozukluk uzun aksonları etkileyerek distal denervasyon ve kas dengesizliği oluşturur.",
+        "hasta": "Çocukluk, ergenlik veya erişkinlikte yavaş ilerleyen distal güçsüzlük ve ayağın şekil bozukluğu; ailede benzer yürüme/ortez öyküsü olabilir.",
+        "bulgular": "Pes kavus, çekiç/pençe parmak, düşük ayak, stepaj yürüyüş, distal baldır incelmesi ('leylek bacağı'), el intrinsik kas güçsüzlüğü ve hafif duyu kaybı.",
+        "tanı": "Sinir iletim hızı/amplitüdü fenotipi sınıflar; aile öyküsü ve genetik test (sık kopya sayısı değişikliği dahil) tanıyı doğrular. Genetik danışmanlık gerekir.",
+        "ayirici": "Edinsel CIDP (daha hızlı/relaps ve immünoterapiye yanıt), distal miyopati, spinal musküler atrofi ve diğer kalıtsal spastik/ataksik tablolar.",
+        "tedavi": "Kür yok; fizyoterapi, ayak bileği ortezi, uygun ayakkabı, deformite/kontraktür izleme ve seçilmiş ortopedik cerrahi. CMT'yi kötüleştirebilecek ilaçlar genetik/uzman kaynağıyla kontrol edilir.",
+        "komplikasyon": "Düşme, ayak bileği burkulması, kontraktür, skolyoz, kronik ağrı ve el işlevinde azalma.",
+        "sinav": "Pes kavus + distal baldır atrofisi + düşük ayak ve aile öyküsü CMT'yi düşündürür. CMT1: belirgin yaygın iletim yavaşlaması; CMT2: amplitüd düşük, hız görece korunabilir."
+      }
+    },
+    {
+      "title": "Paraneoplastik duyusal ganglionopati ve paraproteinemik nöropati",
+      "sections": {
+        "tanım": "Kanser veya monoklonal proteinle ilişkili, çoğunlukla duyusal nöron gövdesi/periferik sinirleri etkileyen nöropati spektrumudur.",
+        "etiyoloji": "Küçük hücreli akciğer kanseri ile anti-Hu ilişkisi klasik örnektir; plazma hücre/B-hücre hastalıkları, anti-MAG IgM ve POEMS/amiloidoz ayrı patern oluşturur.",
+        "patofizyoloji": "Onkonöral immün yanıt dorsal kök ganglionunu zedeleyerek duyu nöron kaybına; monoklonal immünoglobulin miyelin/akson veya damar/amyloid birikimi yoluyla nöropatiye yol açabilir.",
+        "hasta": "Duyusal ataksi, el beceriksizliği ve ağrı ile subakut başlayan nöropati, altta yatan kanser tanısından önce belirti verebilir.",
+        "bulgular": "Asimetrik veya yaygın propriosepsiyon kaybı, arefleksi, pseudoataksi; kas gücü erken dönemde korunabilir. Anti-Hu ve BOS bulguları destekleyici olabilir, ancak antikor testi klinikle yorumlanır.",
+        "tanı": "Serum/BOS antinöronal antikorlar seçilmiş olguda, kanser taraması ve paraprotein için SPEP/immünfiksasyon-serbest hafif zincir; EMG/sinir iletimleri. Tümör taraması klinik risk ve rehberlere göre yinelenebilir.",
+        "ayirici": "B12/bakır eksikliği, toksik nöropati, Sjögren duyusal ganglionopatisi, tabes dorsalis, CMT ve saf küçük lif nöropatisi.",
+        "tedavi": "Altta yatan tümör/plazma hücre hastalığının tedavisi ve işlev/ağrı desteği; paraneoplastik nöron hasarı yerleşince geri dönüş sınırlı olabilir. Anti-MAG/POEMS tedavisi alt tipe göre hematoloji-nöroloji ortak yönetilir.",
+        "komplikasyon": "Ağır duyusal ataksi, düşme, öz bakım kaybı ve altta yatan maligniteye bağlı komplikasyonlar.",
+        "sinav": "Güç korunmuşken ağır proprioseptif kayıp ve ataksi ganglionopatiyi düşündürür. Anti-Hu + subakut duyusal tablo varsa küçük hücreli akciğer kanserini araştır."
+      }
+    },
+    {
+      "title": "Toksik, beslenme ve ilaca bağlı nöropatiler",
+      "sections": {
+        "tanım": "Toksin, ilaç veya vitamin eksikliğine bağlı çoğunlukla distal aksonal sensorimotor nöropati grubudur.",
+        "etiyoloji": "Alkol ve tiamin/folat eksikliği; arsenik, kurşun; kemoterapi (sisplatin, vinkristin); izoniazid (B6 metabolizması), metronidazol ve başka nörotoksik ilaçlar. Risk ilaca, toplam doza, süreye, böbrek işlevine ve eşlik eden eksikliklere bağlıdır.",
+        "patofizyoloji": "Uzun aksonların enerji/aksonal taşınma bozulmasına duyarlılığı, mitokondriyal veya mikrotübül hasarı ve vitamin kofaktör eksikliği distal 'dying-back' aksonopati yapar. Kurşun motor ağırlıklı nöropati, arsenik ağrılı sensorimotor tablo oluşturabilir.",
+        "hasta": "İlaç/meslek/alkol maruziyeti ile belirtilerin başlangıç zamanlaması sorgulanır; doz, süre, böbrek-karaciğer işlevi ve eşlik eden malnütrisyon kaydedilir.",
+        "bulgular": "Yanma, allodini, distal duyu kaybı, refleks azalması ve değişen güçsüzlük; kurşunda el bileği ekstansör zayıflığı gibi motor patern görülebilir.",
+        "tanı": "Maruziyet öyküsü, EMG ve seçilmiş toksikoloji/vitamin testleri; arsenik için uygun idrar testi ve örnekleme zamanı, kurşun için kan kurşun düzeyi. İlaç düzeyi/test her toksinde tanısal değildir.",
+        "ayirici": "Diyabetik nöropati, vaskülit, paraneoplastik nöropati, böbrek/karaciğer hastalığı ve kalıtsal aksonopati.",
+        "tedavi": "Neden olan ajanı hekim gözetiminde kesme/değiştirme, doğrulanmış vitamin eksikliğini yerine koyma, alkol kullanım bozukluğuna destek ve ağır metal zehirlenmesinde toksikoloji/iş sağlığı rehberine göre tedavi. İzoniazid kullanan riskli hastada B6 korunması değerlendirilir.",
+        "komplikasyon": "Kalıcı akson kaybı, kronik ağrı, düşme ve otonomik kayıp; geç fark edilen ağır metal toksisitesinde sistemik hasar.",
+        "sinav": "Başlangıç-zaman ilişkisi ve fenotip, maruziyeti düşündürür. İlacı/toksini kesmek ve eksikliği doğru tanımlamak temel adımdır; kanıt olmadan vitamin veya şelasyon verilmez."
+      }
+    },
+    {
+      "title": "Mononöritis multipleks ve vaskülitik nöropati",
+      "sections": {
+        "tanım": "Birden fazla ayrı periferik sinirin farklı zamanda veya odakta etkilenmesiyle oluşan asimetrik multifokal nöropatidir.",
+        "etiyoloji": "Sistemik vaskülit (ör. poliarteritis nodoza, ANCA ilişkili vaskülit), bağ dokusu hastalığı, enfeksiyon, infiltrasyon ve bazı paraneoplastik süreçler neden olabilir.",
+        "patofizyoloji": "Epineurial damar iltihabı/tıkanması sinirde iskemi ve yamalı akson kaybı yapar; anatomik sinir dağılımı nedeniyle bulgular asimetrik ve ağrılıdır.",
+        "hasta": "Günler-haftalar içinde el/ayakta ayrı ayrı gelişen ağrılı güçsüzlük/duyu kaybı; sistemik ateş, kilo kaybı, döküntü, böbrek veya akciğer bulguları eşlik edebilir.",
+        "bulgular": "Peroneal, ulnar veya radial sinir gibi farklı sinir alanlarında düşük ayak, el bileği düşmesi, duyu kaybı ve refleks asimetrisi.",
+        "tanı": "Muayene ve EMG ile multifokal aksonal patern; ESR/CRP, böbrek-idrar, ANCA/kompleman/hepatit gibi testler klinik şüpheye göre; seçilmiş olguda sinir-kas biyopsisi tanıyı belirleyebilir.",
+        "ayirici": "Asimetrik CIDP, multifokal motor nöropati (duyu tutulumu yok ve iletim bloğu), pleksopati, çoklu radikülopati ve diyabetik mononöropati.",
+        "tedavi": "Altta yatan vaskülit/enfeksiyon tedavisi nöropatinin nedenine göre uzman ekipçe düzenlenir; immün baskılama ancak etiyoloji doğrulanıp risk değerlendirilince verilir. Ağrı ve rehabilitasyon desteği eklenir.",
+        "komplikasyon": "Hızlı akson kaybı, kalıcı düşük ayak/el işlev kaybı ve nedene bağlı sistemik organ hasarı.",
+        "sinav": "Ağrılı, asimetrik ve birden fazla sinir dağılımı mononöritis multipleks paternidir. Vasküliti tanımak tedaviyi değiştirebilir; biyopsi seçilmiş durumda kullanılır."
+      }
+    },
+    {
+      "title": "Üremik polinöropati",
+      "sections": {
+        "tanım": "İleri kronik böbrek hastalığıyla ilişkili, çoğunlukla uzunluğa bağlı distal sensorimotor aksonal nöropatidir.",
+        "etiyoloji": "Üremik toksin birikimi ve metabolik bozukluklar; ileri evre böbrek yetmezliği ve yetersiz diyaliz riski artırır.",
+        "patofizyoloji": "Üremik ortam akson işlevi ve membran uyarılabilirliğini bozar; uzun aksonlar önce distal bacakta etkilenir. Erken elektrofizyolojide F yanıtı/H refleksi değişebilir.",
+        "hasta": "Kronik böbrek hastalığı bulunan kişide ayaklarda uyuşma, yanma, distal güçsüzlük ve denge kaybı; bazen hızla kötüleşme başka nedenleri düşündürmelidir.",
+        "bulgular": "Distal duyu kaybı, ağrı, aşil refleksi azalması, ileri durumda düşük ayak ve atrofi.",
+        "tanı": "Böbrek işlevi/diyaliz yeterliliği, EMG-sinir iletimleri; diyabet, B12, toksik ilaç ve diğer eşlikçi nedenleri araştır.",
+        "ayirici": "Diyabetik ve toksik aksonopati, CIDP, kalıtsal nöropati ve kritik hastalık nöropatisi.",
+        "tedavi": "Böbrek hastalığının nefroloji tarafından yönetimi, uygun diyaliz veya transplant değerlendirmesi; nöropatik ağrı ilacı böbrek dozuna göre ayarlanır.",
+        "komplikasyon": "Düşme, duyu kaybı, kronik ağrı ve ileri olguda motor işlev kaybı.",
+        "sinav": "Böbrek yetmezliği + distal nöropati; yönetim altta yatan üremiyi düzeltmektir. F yanıtı/H refleksi erken değişebilir ama özgül değildir."
+      }
+    },
+    {
+      "title": "Akut duyusal ganglionopati",
+      "sections": {
+        "tanım": "Dorsal kök ganglionundaki duyu nöronlarının hızla etkilenmesiyle gelişen, ağır proprioseptif kayıp ve duyusal ataksi tablosudur.",
+        "etiyoloji": "Paraneoplastik (özellikle anti-Hu ilişkili), otoimmün (Sjögren), toksik veya enfeksiyöz nedenler; bazen neden bulunamaz.",
+        "patofizyoloji": "Duyu nöron hücre gövdesi hasarı, distal ve proksimal duyu liflerini yamalı biçimde etkiler; motor nöron genellikle korunur.",
+        "hasta": "Günler-haftalar içinde el, yüz veya gövdeden başlayabilen uyuşma/duyu kaybı; klasik uzunluğa bağlı çorap-eldiven dağılımı şart değildir.",
+        "bulgular": "Ağır eklem pozisyonu/vibrasyon kaybı, arefleksi ve belirgin duyusal ataksi; motor güç çoğunlukla korunur.",
+        "tanı": "Duyusal sinir aksiyon potansiyellerinde yaygın azalma/kayıp, klinik dağılım ve etiyolojiye yönelik antikor/tümör taraması; EMG iğne incelemesi motor korunumu gösterebilir.",
+        "ayirici": "Büyük lif polinöropatisi, B12/bakır eksikliği, arka kolon miyelopatisi, toksik nöropati ve serebellar ataksi.",
+        "tedavi": "Neden saptanırsa (tümör/otoimmün/toksik) ona yönelik tedavi; denge rehabilitasyonu, yardımcı cihaz ve düşme önleme.",
+        "komplikasyon": "Ağır dengesizlik, düşme, ince motor işlev kaybı ve öz bakım bağımlılığı.",
+        "sinav": "Güç korunmuşken propriosepsiyon kaybı ve ağır ataksi ganglionopatiyi düşündürür; SNAP kaybı olur, iğne EMG motor denervasyon göstermeyebilir."
+      }
+    },
+    {
+      "title": "Akut porfirik polinöropati",
+      "sections": {
+        "tanım": "Akut porfiri atağında gelişebilen, çoğunlukla motor baskın aksonal nöropatidir.",
+        "etiyoloji": "Heme sentez enzim bozukluğu; açlık, bazı ilaçlar, hormonlar veya hastalık gibi tetikleyiciler aminolevulinik asit ve porfobilinojen birikimini artırabilir.",
+        "patofizyoloji": "Nörotoksik porfirin öncüllerinin artışı otonomik, merkezi ve periferik sinir sistemini etkiler; motor akson hasarı güçsüzlüğe yol açar.",
+        "hasta": "Şiddetli açıklanamayan karın ağrısı, bulantı/kusma, kabızlık, psikiyatrik/otonomik belirtiler ardından günler içinde gelişen güçsüzlük.",
+        "bulgular": "Motor ağırlıklı, simetrik veya yamalı güç kaybı, refleks azalması, taşikardi/hipertansiyon, nöbet veya bilinç değişikliği; duyu bulgusu daha hafif olabilir.",
+        "tanı": "Atak sırasında idrar porfobilinojen (PBG) ve ALA ölçümü; örnek ışıkta korunur ve sonuç klinik bağlamda yorumlanır. EMG nörojenik motor aksonopatiyi gösterebilir.",
+        "ayirici": "GBS, toksik nöropati, akut karın, omurilik hastalığı ve elektrolit bozukluğu.",
+        "tedavi": "Acil uzman/hastane değerlendirmesi, tetikleyici ilaçları kesme, uygun kalori ve sıvı, ağır atakta hemin ve porfiri güvenli ilaç seçimi. İlaç güvenliği uzman kaynakla doğrulanır.",
+        "komplikasyon": "Solunum kası felci, nöbet, aritmi/otonomik instabilite ve kalıcı nöropati.",
+        "sinav": "Karın ağrısı + psikiyatrik/otonomik bulgu + motor nöropati birlikteliğinde idrar PBG istenir; tedavi edilebilir acildir."
+      }
+    }
+  ]
+}

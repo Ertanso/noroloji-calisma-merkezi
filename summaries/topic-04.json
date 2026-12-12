@@ -1,0 +1,366 @@
+{
+  "topic": "Epilepsi, Senkop ve Nöbet",
+  "title": "Epilepsi, Senkop ve Nöbet",
+  "summary": "Epileptik olayın ne zaman epilepsi sayılacağını, nöbet tipini ve EEG/MRG kullanımını; senkop ve fonksiyonel nöbetlerden ayrımı; kişiye özgü nöbet önleyici tedaviyi özetler. Birinci nöbette akut semptomatik neden, glukoz ve kardiyak taklitçiler mutlaka araştırılır.",
+  "totalPages": 37,
+  "pages": [
+    {
+      "n": 1,
+      "title": "Epilepsi, senkop ve nöbet — sunum",
+      "slideText": "EPiLEPSi, SENKOP VE NÖBET\nDr. Öğretim Üyesi Ufuk ÇINKIR\nAnkara Medipol Üniversitesi Tıp Fakültesi\nNöroloji Anabilim Dalı\n01\n# J'ü arasındak! ayrım\n, nasıl tama konulab!l!r , farhler! nelerd!r.",
+      "teaching": "Slaytın mesajı: Epilepsi, senkop ve nöbet — sunum. Metin ve görselin ana fikri, epilepsi, senkop ve nöbet — sunum başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler. Nöbet tipinin sınıflanması ilaç seçimi ve tekrarlama riskine yön verir.",
+      "keep": "🎯 Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler.",
+      "exam": "⭐ Sınav odağı: layın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler."
+    },
+    {
+      "n": 2,
+      "title": "Epileptik nöbetin tanımı",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpileptik Nöbet Nedir?\n•Tanım:\n• Epileptik nöbet, anormal ve artmış nöronal aktivite sonucunda oluşan, geçici belirti\nve bulgular ile karakterizedir.\n•Anahtar Noktalar:\n• Nöbetler, beyin nöronlarındaki anormal elektriksel boşalmalardan kaynaklanır.\n• Geçici süreli olup, farklı nörolojik belirtilere neden olabilir.\n# Nöbet\n- > Nöbet !lla ep!lept!k karakterde olmak zorunda değ!ld!r-\n>-Pskosen non-ep!lept!k nöbet\n_\n# Saçma sapan\nnormalde olmaması gereken depolar!zan uyar!lar duyo.\nmotor Kortex! Autorsa\nburnumuza kötü last!k kokusu\nwelbek(updaten\nbassonnes\n, m!ledenenen !s\nBlems!z\n.horehet duyo.\n)\nsomotosensoryal duyusal nöronlern etw!ler\n!se uyuşma h!ssed!l!yo.\ndesary nerden oluyorsa bölgeden\nbuna bağlı abuksabuk\nB!l!nçle !lg!l! eth!lerse b!l!ng Kapanto.\nseyler yas!yoruz.",
+      "teaching": "Slaytın mesajı: Epileptik nöbetin tanımı. Metin ve görselin ana fikri, epileptik nöbetin tanımı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Anormal, aşırı veya eşzamanlı nöronal deşarj; etkilenen ağın işlevine göre motor, duyusal, otonom, bilişsel ya da davranışsal belirtiler üretir. Nöbet bir olaydır; tek olay otomatik olarak epilepsi anlamına gelmez.",
+      "keep": "🎯 Anormal, aşırı veya eşzamanlı nöronal deşarj; etkilenen ağın işlevine göre motor, duyusal, otonom, bilişsel ya da davranışsal belirtiler üretir.",
+      "exam": "⭐ Sınav odağı: normal, aşırı veya eşzamanlı nöronal deşarj; etkilenen ağın işlevine göre motor, duyusal, otonom, bilişsel ya da davranışsal belirtiler üretir."
+    },
+    {
+      "n": 3,
+      "title": "Epilepsi tanımı",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpilepsi Nedir?\n•Tanım:\n• Epilepsi, tekrarlayan epileptik nöbetler oluşturma eğiliminde olan bir beyin bozukluğu\n•Epilepsinin Temel Özellikleri:\n• Tekrarlayan nöbetler.\n• Genetik yatkınlık.\n• Kognitif, nörobiyolojik ve psikososyal etkenlerle ilişkili\n# Hastaya ep!leps! hastası demek !ç!n -\n> Ep!lept!k Karakterl! nöbetler!n Helwarl!yor olması gerek!yo.\n#Ep!lept!k Karakterl! geç!r!len hernöbett ep!leps! Hanısı Koydurtmaz\n. Kron!k ve Tekrarlayan olman gerek!yo.",
+      "teaching": "Slaytın mesajı: Epilepsi tanımı. Metin ve görselin ana fikri, epilepsi tanımı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Epilepsi, provoke edilmemiş nöbetlerin tekrarlama eğilimi ve buna eşlik eden biyolojik, bilişsel ve psikososyal etkilerle tanımlanan kronik beyin hastalığıdır. Akut metabolik bozukluğa bağlı tek nöbet, tek başına epilepsi tanısı koydurmaz.",
+      "keep": "🎯 Epilepsi, provoke edilmemiş nöbetlerin tekrarlama eğilimi ve buna eşlik eden biyolojik, bilişsel ve psikososyal etkilerle tanımlanan kronik beyin hastalığıdır.",
+      "exam": "⭐ Sınav odağı: pilepsi, provoke edilmemiş nöbetlerin tekrarlama eğilimi ve buna eşlik eden biyolojik, bilişsel ve psikososyal etkilerle tanımlanan kronik beyin hastalığıdır."
+    },
+    {
+      "n": 4,
+      "title": "Nöbet ile epilepsi arasındaki fark",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpilepsi ve Nöbet Arasındaki Farklar\n•Epileptik Nöbet:\n• Tek bir nöbet, genellikle kısa süreli.\n•Epilepsi:\n• Kronik, tekrarlayan nöbetlerle karakterize edilir.",
+      "teaching": "Slaytın mesajı: Nöbet ile epilepsi arasındaki fark. Metin ve görselin ana fikri, nöbet ile epilepsi arasındaki fark başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler. Nöbet tipinin sınıflanması ilaç seçimi ve tekrarlama riskine yön verir.",
+      "keep": "🎯 Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler.",
+      "exam": "⭐ Sınav odağı: layın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler."
+    },
+    {
+      "n": 5,
+      "title": "ILAE epilepsi tanısı ölçütleri",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpilepsi Tanımı ve Nöbet Farkı\n•Epilepsi nöbeti: Beyindeki anormal nöral aktivite sonucu gelişen geçici semptomlar.\n•Epilepsi: Beynin tekrarlayan nöbet oluşturmaya yatkınlığı, nörobiyolojik, kognitif, psikolojik ve\nsosyal sonuçlara yol açar.\nILAE 2014 Epilepsi Tanım Kriterleri\n1.24 saatten uzun arayla iki veya daha fazla provoke olmayan nöbet\n2.Tek provoke olmayan nöbet ile yüksek tekrarlama riski (%60 üzeri)\n3.Epilepsi sendromu varlığı\n、\n염",
+      "teaching": "Slaytın mesajı: ILAE epilepsi tanısı ölçütleri. Metin ve görselin ana fikri, ilae epilepsi tanısı ölçütleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: ILAE 2014 ölçütleri: 24 saatten uzun arayla en az iki provoke edilmemiş nöbet; ya da bir nöbetten sonra 10 yılda yineleme riskinin en az %60 olması; ya da tanımlı epilepsi sendromu. Tanım klinik ve EEG/MRG bağlamında uygulanır.",
+      "keep": "🎯 ILAE 2014 ölçütleri: 24 saatten uzun arayla en az iki provoke edilmemiş nöbet; ya da bir nöbetten sonra 10 yılda yineleme riskinin en az %60 olması; ya da tanımlı epilepsi sendromu.",
+      "exam": "⭐ Sınav odağı: LAE 2014 ölçütleri: 24 saatten uzun arayla en az iki provoke edilmemiş nöbet; ya da bir nöbetten sonra 10 yılda yineleme riskinin en az %60 olması; ya da tanımlı epilepsi sendromu."
+    },
+    {
+      "n": 6,
+      "title": "Geçici bilinç kaybında ayırıcı tanı",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\n↑Alastalora\nhas verm!s olduğumuz Hell!ne cevap oluyor-\n> Nöbet!n sonlermak üzere\n!y!s!n\n↑\nBu hastalarda bakıncagözler!nkapalı olduğunu görürsün ana ep!lept!k nöbetlerde\nhastal!klar g!rer ded!\n-Hemen\nhemen Hüm noroloj!k\n#Senkop-\n>Ep!leps!ye\nnataron\n↑\nAhut b!r tet!kkerc! okak yan! üzüncü haber yada sinir eden b!rdayolcak.\n↳\nn aok schkop ame\neşl!keden Kssemptomlar\n&\n⑱\n&\nS!n!r Kr!z! g!b! pskoten b!rolayda hastanın kasılmasıyartmasıda\n_\nrastlan!r.\n(Esu! !sm! -\n> Phoen\nNon-Ep!lept!k Nöbet)\n∞\nー\n-\n>\nAHastaya senkop d!yeb!lmeks!ddetl!ortostat!k-\n_\n_\nh!potans!yon\n_\n!ç!n b!l!nc!n kapanmış olması\n→\n↳uusaca\n!zz!nes\n*\nyasmorsun\nNaz!m . B!l!ng Hamamen Kapamam!s\n⇌\n!se pre-senkop\noluyo.\n# Sentop Mekon!zmas -\n>Bahmph!\n_\ntans!yona bu durumda v!cd\n!ldonak\nー\nle !st!yo\n&\nözell!kle auralı m!gren çünkü aurada her sey olab!l!yordu\nbey!n! Horuma\nep!leps!dek! g!b! nereden kaynaklanıyorsa orden problem almıyo.\nHer\nh!m!n! ortadanKaldr!\nve\n_\n↳Baş dönmesi ortak bulgusu epilepsi\nile.\ndüşürdüyo\nb!z!vere\nöylece\nFredahasleton\ng!d!yo\n.\nt!k nöbetlerden\n· Senkopun ep!lep\nsürmes!.\n_\n'\ne'\n\"\" e\nfarumsecalkhs\ngend!ale!\n-\n_\n_\ns!b\ns!lmalar esl!netmat\n_\nKapan!rsa\n_\nKend!ne nastade\nb!l!\ngelemen e\nep!lept!k kend!ne",
+      "teaching": "Slaytın mesajı: Geçici bilinç kaybında ayırıcı tanı. Metin ve görselin ana fikri, geçici bilinç kaybında ayırıcı tanı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Senkop beyin perfüzyonunun kısa süre azalmasıdır; kısa miyoklonik sıçramalar senkopta da görülebilir. Öyküde tetikleyici, prodrom, postür, bilinç kaybı süresi ve toparlanma sorgulanır; aritmi olasılığı varsa EKG/acil kardiyak değerlendirme gerekir.",
+      "keep": "🎯 Senkop beyin perfüzyonunun kısa süre azalmasıdır; kısa miyoklonik sıçramalar senkopta da görülebilir.",
+      "exam": "⭐ Sınav odağı: enkop beyin perfüzyonunun kısa süre azalmasıdır; kısa miyoklonik sıçramalar senkopta da görülebilir."
+    },
+    {
+      "n": 7,
+      "title": "Epilepsi risk etmenleri",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpilepsinin Sebepleri ve Risk Faktörleri\n•Genetik Faktörler: Bazı genetik bozukluklar epilepsiye yatkınlığı artırabilir.\n•Çevresel Faktörler: Doğum sırasında beyin hasarı, travmalar, enfeksiyonlar gibi çevresel\netkenler de risk faktörüdür.\n•\n.\n#Gel!cekle benep!leps! hastasıyım çoluğu da olakmn d!ye-\n> !lka Kes!n d!ye b!rsey vok ep!leps!de mult!faktor!al genet!kvevere b!rhastalıktır.",
+      "teaching": "Slaytın mesajı: Epilepsi risk etmenleri. Metin ve görselin ana fikri, epilepsi risk etmenleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler. Nöbet tipinin sınıflanması ilaç seçimi ve tekrarlama riskine yön verir.",
+      "keep": "🎯 Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler.",
+      "exam": "⭐ Sınav odağı: layın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler."
+    },
+    {
+      "n": 8,
+      "title": "Epilepsi epidemiyolojisi",
+      "slideText": "EPİLEPSİDE TANI VE AYIRICI TANI\nEpilepsinin Görülme Sıklığı\n•Çocukluk ve Ergenlik Dönemi:\n•\nEpilepsi, çocukluk ve ergenlik çağında en sık görülen nörolojik hastalıklardan biridir.\n•Erişkinler:\n•\nErişkinlerde, beyin damar hastalıklarından sonra ikinci en yaygın nörolojik hastalıktır.",
+      "teaching": "Slaytın mesajı: Epilepsi epidemiyolojisi. Metin ve görselin ana fikri, epilepsi epidemiyolojisi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler. Nöbet tipinin sınıflanması ilaç seçimi ve tekrarlama riskine yön verir.",
+      "keep": "🎯 Olayın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler.",
+      "exam": "⭐ Sınav odağı: layın semiyolojisi, başlangıcı, süresi, tanık anlatımı ve postiktal toparlanma tanı ve sınıflamayı belirler."
+    },
+    {
+      "n": 9,
+      "title": "Nöbet öyküsü ve semioloji",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nAnamnez\n•Klinik Tanı: Epilepsi tanısı öncelikle klinik olarak konur, tetkiklerle desteklenir.\n•Değerlendirme: İlk adım, klinik tablonun epileptik nöbet olup olmadığını belirlemektir.\n•Öykü: Hastanın yakınmaları, öyküsü dikkatlice alınmalıdır.\n•Hem hasta hem de atağı gören kişiler dinlenmelidir.\n•Atağın öncesi, başlangıcı, seyri, süresi, sonrası incelenmelidir.\n•Varsa video kaydı ve semiyolojik özellikler not edilmelidir.\n•Tetikleyiciler ve Aura: Tetikleyici faktörler, aura sorgulanmalıdır.\n•Nöbet Zamanı: Uykuda nöbet epileptik nöbet lehinedir.\n•Uykusuzlukla tetiklenen, sabah erken nöbetler juvenil miyoklonik epilepsiyi düşündürebilir.\n•Duygudurum ve Uyku Düzeni: Mutlaka değerlendirilmelidir.\n~EEG tarafındanda desteklen!r.\nton!k-Wlon!k Komponent\n↳Ep!lept!k nöbetm!? Baska b!rseym!? Suayr!nt!na !nt!vasvar-\n>\nağzından Köpükgelm!sm!?yugobgüselalnnaleart\n↳\nD!l!n! os!om!zma?\netmek !ç!n\n님\nInkont!nas olmus mu? 7\n↑\nOlayın şah!d! olan kişide d!nlenmel! çünkü ep!lept!k nöbetlerde b!l!nç b!r derecede olsa etw!km!yo.\nB!l!c!tamamenkorunduğu nöbetler olsada büyük çağınlığında b!l!ne etk!len!r.Hasta durumun farkudan olmaya b!l!r. Ondansah!tten öyl!al.\n(as!l baslad!-Nas!lSeyrett! - Nekador Sördü - Sonrasında Neler Yazandı?\nー\n_\n#EEG nöbet geç!nmed!ğ!\nsürece tem!z çıkar. Ancale nöbet annda )→Epleps! pordusismelb!rbotulwhek\na!m\nHomu\nwhun!k olarad tkemtor\n.\na!d!yn\nauraları L!ph! m!grendek! g!b! clesez!tl! olab!l!yo mutlaka sorgula\n#Ep!leps!\n-\n>Paraks!smal b!r bozukluktur zaten\ncak!len\nEEG'de patoloj! göreb!l!rs!n.\n_\n∅\naralıklı nöbetler hal!nde dur.\n奶\nAA A\n↳> Aal!k-Susuzluk\n- yorgunluk -uykusuzluk - araya g!ren enfeks!yon\nEğer ep!lept!k deşarjlar devaml! olursa bunun\nAst!kleyeb!l!r.\nadana status ep!lept!cus den!l!yo ve hayatla bağdaşlaşmaz\nkontrol alt!na al!nmaz ise.\n↳Özell!kle Üst Ekstr!m!teler!n Proks!mal!n! futuyo s!çray!c an! hereketler.\n( Günlü ep!lept!k nöbetler ile pshoten non-ep!lept!k nöbet b!rl!kteSet!lley!c!dab!l!r.\n* Hoca Bunu mutlaka sorDed!= Nöbet gelmeden\nönce h!ssed!yormusun? - Missediyorum derse Neler h!ssed!yosun d!ye sor\nBöylece deserj!n nerden olduğunu bulursun .\n↳Ör-\n>Ded!k! önceden kulağımda çınlama oluyor- Deşarj temporadden\nHat!za problem!\n- -> Dejort temporalde\nKolda uyusma h!ssed!yorum-\n>Dezarj parenteralde.\nM!deden kelebek yüksel!ye\n- Kötü kolu gel!yo burnuma us.",
+      "teaching": "Slaytın mesajı: Nöbet öyküsü ve semioloji. Metin ve görselin ana fikri, nöbet öyküsü ve semioloji başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tanı tanık anlatımıyla güçlenir: başlangıç, stereotipi, göz-baş deviasyonu, otomatik davranış, lateral dil ısırma, renk değişikliği, süre ve postiktal konfüzyon kaydedilir. Aura, nöbetin başladığı kortikal ağı gösterebilir; video kaydı yararlı olabilir.",
+      "keep": "🎯 Tanı tanık anlatımıyla güçlenir: başlangıç, stereotipi, göz-baş deviasyonu, otomatik davranış, lateral dil ısırma, renk değişikliği, süre ve postiktal konfüzyon kaydedilir.",
+      "exam": "🚨 Acil/sınav odağı: anı tanık anlatımıyla güçlenir: başlangıç, stereotipi, göz-baş deviasyonu, otomatik davranış, lateral dil ısırma, renk değişikliği, süre ve postiktal konfüzyon kaydedilir."
+    },
+    {
+      "n": 10,
+      "title": "Özgeçmiş ve soygeçmiş",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nÖzgeçmiş/Soygeçmiş\nÖzgeçmiş:\n•\nGebelik ve Doğum Öyküsü: Hastanın annesinin gebelik dönemi ve doğum öyküsü sorgulanmalıdır.\n•\nErken Gelişim: 0-2 yaş arası motor ve mental gelişim, ateşli havale varlığı, ciddi enfeksiyon veya travma öyküsü\nSosyal Durum: Eğitim durumu, çalışma durumu, araba kullanımı, aile planlaması, alkol ve madde kullanımı\nSoygeçmiş:\n•\nAile Öyküsü: Epilepsi, ateşli nöbetler, senkop ve ani beklenmedik ölüm sorgulanmalıdır.\n•\nGenetik Geçiş: Aile öyküsü, genetik geçiş olasılığı açısından önemlidir.\ndah!songula herkeste.\n*\n90\nyaşında erkek hasta gelse\n☆\n☆\n*\nn\n·\nl!s!n\nBasamaklar!)-A\n미",
+      "teaching": "Slaytın mesajı: Özgeçmiş ve soygeçmiş. Metin ve görselin ana fikri, özgeçmiş ve soygeçmiş başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Perinatal hasar, gelişim, ateşli nöbet, travma/enfeksiyon, ailede epilepsi ve ani ölüm ile uyku/alkol/madde/ilaç öyküsü etiyoloji ve güvenlik riskini değiştirir. Gebelik potansiyeli ve ilaç etkileşimleri tedavi seçimini etkiler.",
+      "keep": "🎯 Perinatal hasar, gelişim, ateşli nöbet, travma/enfeksiyon, ailede epilepsi ve ani ölüm ile uyku/alkol/madde/ilaç öyküsü etiyoloji ve güvenlik riskini değiştirir.",
+      "exam": "⭐ Sınav odağı: erinatal hasar, gelişim, ateşli nöbet, travma/enfeksiyon, ailede epilepsi ve ani ölüm ile uyku/alkol/madde/ilaç öyküsü etiyoloji ve güvenlik riskini değiştirir."
+    },
+    {
+      "n": 11,
+      "title": "Nörolojik ve sistemik muayene",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nNörolojik Muayene\n• Deri lezyonları (nörofibromatoz, tüberoskleroz), dismorfik özellikler, serebral üfürüm değerlendirilmelidir.\n•Antiepileptik İlaçlar (AEİ): Uzun süre kullanılan AEİ'ler titreme, saç dökülmesi, kilo alımı (sodyum valproat, \ngabapentin), diş eti hipertrofisi, hirsutizm, akne, ataksi veya refleks azalması (fenitoin) yapabilir.\n•Görme alanı muayenesi gerekebilir (vigabatrin).\n•Senkop ayırıcı tanısı için kardiyovasküler muayene, özellikle yaşlı hastalarda önemlidir.\nÖzell!kleçocukgrubunda görülür\n.\nKl!n!klere gelen çoğu hasta zaten b!l!nen ep!leps!\nhast oluyo.\nβ\nBundan Kullanılan !laç!ler!n yon eth!s! sorgula.\nA\nA\n↳Hoca hattafümhastalarını gönder!yormus.",
+      "teaching": "Slaytın mesajı: Nörolojik ve sistemik muayene. Metin ve görselin ana fikri, nörolojik ve sistemik muayene başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Deri bulguları nörokutanöz sendromları; fokal muayene bulgusu yapısal lezyonu düşündürür. Kardiyak muayene senkop ayırıcı tanısına katkı sağlar. Nöbet önleyici ilaçların yan etkileri muayene ve güvenlik öyküsüne eklenir.",
+      "keep": "🎯 Deri bulguları nörokutanöz sendromları; fokal muayene bulgusu yapısal lezyonu düşündürür.",
+      "exam": "⭐ Sınav odağı: eri bulguları nörokutanöz sendromları; fokal muayene bulgusu yapısal lezyonu düşündürür."
+    },
+    {
+      "n": 12,
+      "title": "Laboratuvar incelemeleri ve EKG",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nLAB-EKG\n• Enfeksiyöz, metabolik ve endokrin nedenleri dışlamak için rutin biyokimyasal inceleme yapılmalıdır.\nElektrokardiyogram (EKG):\n•Özellikle şüpheli senkop durumlarında ve yaşlı hastalarda bayılma sonrası yapılmalıdır.\n•Uzun QT sendromu gibi kardiyak senkop nedenleri epilepsiyi taklit edebilir ve ani ölüme yol açabilir.",
+      "teaching": "Slaytın mesajı: Laboratuvar incelemeleri ve EKG. Metin ve görselin ana fikri, laboratuvar incelemeleri ve ekg başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Glukoz ve elektrolit gibi metabolik testler provoke edilebilir nedenleri saptar; testler klinik bağlama göre seçilir. Geçici bilinç kaybında 12 derivasyonlu EKG uzun QT/iletim bozukluğu gibi ölümcül epilepsi taklitçilerini dışlamak için önemlidir.",
+      "keep": "🎯 Glukoz ve elektrolit gibi metabolik testler provoke edilebilir nedenleri saptar; testler klinik bağlama göre seçilir.",
+      "exam": "⭐ Sınav odağı: lukoz ve elektrolit gibi metabolik testler provoke edilebilir nedenleri saptar; testler klinik bağlama göre seçilir."
+    },
+    {
+      "n": 13,
+      "title": "EEG: klinik değerlendirme",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nEEG\n• İlk nöbetle gelen hastada rutin EEG en önemli testtir.\n•“Herkesin bir nöbet geçirmesine izin verilir” anlayışı kabul edilmemelidir; her nöbet mutlaka araştırılmalıdır.\nEEG Sonuçları:\n•İlk nöbet geçirenlerin %60’ında, epilepsi tanısı konan hastaların %40’ında EEG normal olabilir.\n•Tespit Edilebilecek Anomaliler:\n•\nZemin aktivitesinde yavaşlama.\n•\nHemisfer asimetrisi.\n•\nEpileptiform deşarjlar.\n↳Hoca ded! k! hayet!nde tekver!lemöbetgeç!ren hasta gel!r sah! Nörolojide\nkons atmadan gönderey!m yapma\n. Hastag!der evdestatusag!rer Ölür.\n↳EEG'de patoloj! saptanab!l!r ama Ep!leps! pardes!smal b!r hastalık olduğu ka!n tamamen normalde olab!l!r.",
+      "teaching": "Slaytın mesajı: EEG: klinik değerlendirme. Metin ve görselin ana fikri, eeg: klinik değerlendirme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: EEG epileptiform deşarjları ve zemin aktivitesini değerlendirir; klinik öyküyü tamamlar, tek başına tanı koymaz. Rutin EEG’nin normal olması epilepsiyi dışlamaz; ilk nöbet sonrası akut neden ve yineleme riski de incelenir.",
+      "keep": "🎯 EEG epileptiform deşarjları ve zemin aktivitesini değerlendirir; klinik öyküyü tamamlar, tek başına tanı koymaz.",
+      "exam": "🚨 Acil/sınav odağı: EG epileptiform deşarjları ve zemin aktivitesini değerlendirir; klinik öyküyü tamamlar, tek başına tanı koymaz."
+    },
+    {
+      "n": 14,
+      "title": "EEG’de epileptiform deşarj örneği",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nEEG\nAŞAĞIDAKI RESIMDENI AÇIK RENKRI USIMLAR EPILEPTI FORMDESARTLAR.-\n>Bu desarfler neden\nHastan!n lel!n!g;\nbaslamn{ a Menedereyoy\nululs\nIeuyumbu mu bauryorut\n.",
+      "teaching": "Slaytın mesajı: EEG’de epileptiform deşarj örneği. Metin ve görselin ana fikri, eeg’de epileptiform deşarj örneği başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Görsel EEG’de diken/diken-yavaş dalga gibi keskin epileptiform deşarjlar görülüyorsa bunlar ağın aşırı uyarılabilirliğini destekler; dalga biçimi klinik nöbet ve elektrot yerleşimiyle birlikte yorumlanır.",
+      "keep": "🎯 Görsel EEG’de diken/diken-yavaş dalga gibi keskin epileptiform deşarjlar görülüyorsa bunlar ağın aşırı uyarılabilirliğini destekler; dalga biçimi klinik nöbet ve elektrot yerleşimiyle birlikte yorumlanır.",
+      "exam": "⭐ Sınav odağı: örsel EEG’de diken/diken-yavaş dalga gibi keskin epileptiform deşarjlar görülüyorsa bunlar ağın aşırı uyarılabilirliğini destekler; dalga biçimi klinik nöbet ve elektrot yerleşimiyle birlikte yorumlanır."
+    },
+    {
+      "n": 15,
+      "title": "EEG’nin tanısal duyarlılığı",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nEEG\nEEG’nin Tanısal Hassasiyeti:\n•Normal bir EEG epilepsi tanısını dışlayamaz; anormal bir EEG de her zaman epileptik kökenli olmayabilir.\n•İlk rutin EEG’de epileptiform anomaliyi saptama olasılığı %50’dir.\n•Tekrarlanan EEG’lerde bu oran %80-90’a çıkar.\nSağlıklı Bireylerde EEG:\n•Sağlıklı erişkinlerde rutin EEG’de epileptiform değişiklik görülme oranı %0.5.\n•Sağlıklı çocuklarda bu oran %2-4’tür\nA Uln!köylerohsa EEG herhang!\nb!r anlam !fade etm!yo.\nIthestb!z\nOtherte\nb!tye deyert!tdbs!stlestebel!ltssutregothr!ng\nwosexers!pevent!losyenyepHrovedohesenmestodeted!e\nlsgp lopeaye\n.\nDere\ngözler! Kapah oluy\n# maks 30&K sürceğ! !ç!n b!r şey saptayamamışta\nolab!l!r!z.",
+      "teaching": "Slaytın mesajı: EEG’nin tanısal duyarlılığı. Metin ve görselin ana fikri, eeg’nin tanısal duyarlılığı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: İlk EEG’nin duyarlılığı sınırlıdır; uykusuzluk, uyku EEG veya tekrarlı kayıt verimi artırabilir. Sağlıklı bireylerde de özgül olmayan/tesadüfi deşarjlar görülebileceğinden EEG’yi klinik olasılıktan kopuk okumayın.",
+      "keep": "🎯 İlk EEG’nin duyarlılığı sınırlıdır; uykusuzluk, uyku EEG veya tekrarlı kayıt verimi artırabilir.",
+      "exam": "⭐ Sınav odağı: lk EEG’nin duyarlılığı sınırlıdır; uykusuzluk, uyku EEG veya tekrarlı kayıt verimi artırabilir."
+    },
+    {
+      "n": 16,
+      "title": "Epilepsi tanısına bütüncül yaklaşım",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ",
+      "teaching": "Slaytın mesajı: Epilepsi tanısına bütüncül yaklaşım. Metin ve görselin ana fikri, epilepsi tanısına bütüncül yaklaşım başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tanı zinciri: olayın epileptik olup olmadığı → fokal/jeneralize başlangıç ve bilinç → etiyoloji → yineleme riski → tedavi. EEG ve MRG birbirinin yerine geçmez; biri elektriksel işlevi, diğeri yapıyı gösterir.",
+      "keep": "🎯 Tanı zinciri: olayın epileptik olup olmadığı → fokal/jeneralize başlangıç ve bilinç → etiyoloji → yineleme riski → tedavi.",
+      "exam": "⭐ Sınav odağı: anı zinciri: olayın epileptik olup olmadığı → fokal/jeneralize başlangıç ve bilinç → etiyoloji → yineleme riski → tedavi."
+    },
+    {
+      "n": 17,
+      "title": "Video-EEG monitorizasyonu",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nVIDEO EEG\nKullanım Alanları\n•Tekrarlanan Rutin EEG'lerde Patoloji Saptanamadığında: Nöbetlerin ayırıcı tanısı ve dirençli epilepsilerde tercih edilmelidir.\nVideo EEG Yöntemi:\n•Senkron Kayıt: EEG çekimi ile senkron video görüntüleme kaydı yapılır.\n•Nöbet Kaydı: Eğer nöbet kaydedilirse, nöbete eşlik eden semiyolojik bulgular senkron ve objektif olarak saptanır.\nAyırıcı Tanı:\n•Her yaşta nöbetlerin ayırıcı tanısında kullanılabilen bir yöntemdir.\nMonitorizasyon Türleri:\n•Non-invaziv ve invaziv olmak üzere iki tip monitorizasyon yöntemi vardır.\nUyku EEG:\n•Spontan uyku ya da EEG'yi minimal etkileyecek kloral hidrat veya melatonin ile çekilebilir.\n-\n> Hastanın EEG's!n! çekerken kamerada hastanın\ngörüntüsünükayded!yo\n. Hasta ejer nöbetgeçl!ken\nEEG\nileKayadı Uyasl!yoruz.",
+      "teaching": "Slaytın mesajı: Video-EEG monitorizasyonu. Metin ve görselin ana fikri, video-eeg monitorizasyonu başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Video-EEG, davranış ile eşzamanlı elektriksel aktiviteyi karşılaştırır; dirençli nöbet veya epileptik/fonksiyonel olay ayrımında altın standart yaklaşımlardandır. Normal scalp EEG derin ya da küçük bir odağı tamamen dışlamayabilir.",
+      "keep": "🎯 Video-EEG, davranış ile eşzamanlı elektriksel aktiviteyi karşılaştırır; dirençli nöbet veya epileptik/fonksiyonel olay ayrımında altın standart yaklaşımlardandır.",
+      "exam": "⭐ Sınav odağı: ideo-EEG, davranış ile eşzamanlı elektriksel aktiviteyi karşılaştırır; dirençli nöbet veya epileptik/fonksiyonel olay ayrımında altın standart yaklaşımlardandır."
+    },
+    {
+      "n": 18,
+      "title": "Video-EEG örnek kaydı",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nVIDEO EEG",
+      "teaching": "Slaytın mesajı: Video-EEG örnek kaydı. Metin ve görselin ana fikri, video-eeg örnek kaydı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: EEG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir. Sonuç klinik semioloji ve gerektiğinde tekrarlı/uyku/video-EEG ile birlikte yorumlanır.",
+      "keep": "🎯 EEG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir.",
+      "exam": "⭐ Sınav odağı: EG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir."
+    },
+    {
+      "n": 19,
+      "title": "Nöbet sırasında EEG-klinik korelasyonu",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\n☆\n*↳BöyleceEp!ept korer verd!.",
+      "teaching": "Slaytın mesajı: Nöbet sırasında EEG-klinik korelasyonu. Metin ve görselin ana fikri, nöbet sırasında eeg-klinik korelasyonu başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: EEG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir. Sonuç klinik semioloji ve gerektiğinde tekrarlı/uyku/video-EEG ile birlikte yorumlanır.",
+      "keep": "🎯 EEG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir.",
+      "exam": "⭐ Sınav odağı: EG beyindeki elektriksel işlevi örnekler; nöbetler aralıklı olduğundan olaylar arası kayıt normal olabilir."
+    },
+    {
+      "n": 20,
+      "title": "Epilepsi protokollü beyin MRG",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nMRI\nGörüntülemenin Amacı\n•Yapısal bir patolojiyi belirlemek ve tedavi protokolüne yardımcı olmak.\n•Radyolojik bilgiler, tedavi, takip ve prognozda önemlidir.\n•Cerrahi Adayı Hastalar: Cerrahi müdahale için uygun hastaların tespitinde kritik rol oynar.\n•Epilepsiye Özel Protokol: MRG’nin epilepsiye özel bir protokol ile çekilmesi gereklidir\n-\n> Hastada bey!n parank!m!n!(Yumuşakdoku) görmek !ster!z.",
+      "teaching": "Slaytın mesajı: Epilepsi protokollü beyin MRG. Metin ve görselin ana fikri, epilepsi protokollü beyin mrg başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Epilepsi protokollü MRG, hipokampal skleroz, kortikal gelişim malformasyonu veya tümör gibi epileptojenik lezyonları araştırır. Lezyonun semiyoloji ve EEG ile uyumu tedavi, cerrahi uygunluk ve prognozu etkiler.",
+      "keep": "🎯 Epilepsi protokollü MRG, hipokampal skleroz, kortikal gelişim malformasyonu veya tümör gibi epileptojenik lezyonları araştırır.",
+      "exam": "⭐ Sınav odağı: pilepsi protokollü MRG, hipokampal skleroz, kortikal gelişim malformasyonu veya tümör gibi epileptojenik lezyonları araştırır."
+    },
+    {
+      "n": 21,
+      "title": "Normal ve patolojik hipokampus örneği",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nMRI\nNORMAL\nH!pokampüs\ndaha\natrof!kt!r.\nSukustor\n-\nDalaatref!kt!r\ndaha bel!g!n\nsklorozvarder.\n=>",
+      "teaching": "Slaytın mesajı: Normal ve patolojik hipokampus örneği. Metin ve görselin ana fikri, normal ve patolojik hipokampus örneği başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Hipokampal atrofi ve iç yapıların silinmesi mezial temporal sklerozu düşündürür; görsel örnek ölçüm ve uygun epilepsi MRG protokolü olmadan tek başına tanı koydurmaz.",
+      "keep": "🎯 Hipokampal atrofi ve iç yapıların silinmesi mezial temporal sklerozu düşündürür; görsel örnek ölçüm ve uygun epilepsi MRG protokolü olmadan tek başına tanı koydurmaz.",
+      "exam": "⭐ Sınav odağı: ipokampal atrofi ve iç yapıların silinmesi mezial temporal sklerozu düşündürür; görsel örnek ölçüm ve uygun epilepsi MRG protokolü olmadan tek başına tanı koydurmaz."
+    },
+    {
+      "n": 22,
+      "title": "İleri görüntüleme ve nöropsikolojik inceleme",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nDİĞER KRANİAL GÖRÜNTÜLEMELER & NÖROPSİKOLOJİK TESTLER\no\nManyetik rezonans spektroskopi (MRS)\no Fonksiyonel MR\no SPECT\no PET\no Nöropsikolojik Değerlendirme",
+      "teaching": "Slaytın mesajı: İleri görüntüleme ve nöropsikolojik inceleme. Metin ve görselin ana fikri, i̇leri görüntüleme ve nöropsikolojik inceleme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: PET/SPECT/MRS/fMRI ve nöropsikolojik testler özellikle cerrahi öncesi odak yerelleştirmesi ve işlevsel risk değerlendirmesinde kullanılır; her ilk nöbet hastasına rutin istenmez.",
+      "keep": "🎯 PET/SPECT/MRS/fMRI ve nöropsikolojik testler özellikle cerrahi öncesi odak yerelleştirmesi ve işlevsel risk değerlendirmesinde kullanılır; her ilk nöbet hastasına rutin istenmez.",
+      "exam": "⭐ Sınav odağı: ET/SPECT/MRS/fMRI ve nöropsikolojik testler özellikle cerrahi öncesi odak yerelleştirmesi ve işlevsel risk değerlendirmesinde kullanılır; her ilk nöbet hastasına rutin istenmez."
+    },
+    {
+      "n": 23,
+      "title": "Epilepside genetik inceleme",
+      "slideText": "EPİLEPSİDE TANI YÖNTEMLERİ\nGENETİK TESTLER\n• Kromozomal bozukluklar: Epileptik sendromların temelinde yer alır.\n• Tek gen defektleri: epilepsilerin yalnızca %1’ini oluşturur.\n• Kompleks kalıtım: idiyopatik epilepsilerin çoğunda kompleks kalıtım mevcuttur.\n•\nBaşlıca gen testleri:\n•\nScn1a\n•\nGlut1\n•\nGenetik paneller:\n•\nGenetik pattern düşünülen hastalar için epilepsiye özel genetik paneller mevcuttur\n-\n>Genet!kdurumdanSöphelen!rsekgönder!yoruz\n.\nAna hoca herhasta !ç!n istivormus.",
+      "teaching": "Slaytın mesajı: Epilepside genetik inceleme. Metin ve görselin ana fikri, epilepside genetik inceleme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Genetik test, erken başlangıç, sendromik fenotip, gelişimsel etkilenme veya aile öyküsü gibi göstergelerle seçilir. Genetik sonuç tanıyı, prognozu ve bazı hedefe yönelik tedavileri değiştirebilir; varyant yorumu uzmanlık ister.",
+      "keep": "🎯 Genetik test, erken başlangıç, sendromik fenotip, gelişimsel etkilenme veya aile öyküsü gibi göstergelerle seçilir.",
+      "exam": "⭐ Sınav odağı: enetik test, erken başlangıç, sendromik fenotip, gelişimsel etkilenme veya aile öyküsü gibi göstergelerle seçilir."
+    },
+    {
+      "n": 24,
+      "title": "ILAE 2025 nöbet sınıflandırması",
+      "slideText": "EPİLEPSİ SINIFLANDIRMA\nILAE 2025\n↑\nHalumb!ld!g!\nb!l!nantamantere\n←\nθ④\n⑤-\ndüştüğü kosu budu.\n~Esk!den\ns!tpars!yelnöbet - S!md!k!ad\nGoklb!lne!n Korundugu röbet.\n_\n⇌\n_\nA\n#Ep!lept!knöbet olması !ç!n b!l!na\neth!lenm!ş olmak zorunda değ!ld!r.*\n#Hasta yaşadığı olayların Hamam!na s!ze\naktarab!l!t. Nöbet!nhassetrett!ğ!n! Söyleyeb!l!r.\nb!l!ng Korunmuster.\n⑪\n-Hosa yet!şk!n hastada absancenöbetd!ye tab!r\n_\n↳S!n!flandr!anoyen hasta.\n-\n>\nÇocuklara özel bir nöbett!r yet!şk!nlerde görülmez\n.\nkullanma\nded! d!yalept!k nöbet de ded! onun yerine.\n⑧\n↑Ep!leps! sunflandırmasının amacı hastalaran\ntedav!s! buna göreduyor.",
+      "teaching": "Slaytın mesajı: ILAE 2025 nöbet sınıflandırması. Metin ve görselin ana fikri, ilae 2025 nöbet sınıflandırması başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Sınıflandırma tedavi seçimini yönlendirir: başlangıç fokal, jeneralize veya bilinmeyen olabilir; farkındalık korunabilir ya da bozulabilir. Nöbet tipini sendrom ve etiyolojiden ayırmak önemlidir; terminoloji ILAE güncellemeleriyle yenilenebilir.",
+      "keep": "🎯 Sınıflandırma tedavi seçimini yönlendirir: başlangıç fokal, jeneralize veya bilinmeyen olabilir; farkındalık korunabilir ya da bozulabilir.",
+      "exam": "⭐ Sınav odağı: ınıflandırma tedavi seçimini yönlendirir: başlangıç fokal, jeneralize veya bilinmeyen olabilir; farkındalık korunabilir ya da bozulabilir."
+    },
+    {
+      "n": 25,
+      "title": "Motor olmayan ve fokal nöbet belirtileri",
+      "slideText": "EPİLEPSİ SINIFLANDIRMA\nILAE 2025\n# Ep!lept!knöbetler yalnızca\nKas!lma-atma-b!l!nç Koyb! !le seyreden\nnöbetler değ!llerd!r.\n# Motor phenomen\n-Duyusal phenomen(hulaktaamlama)\nDepersonal!zasyon\n-Dereal!zasyon olab!l!r.\n#Sadece baş dönmes! !le\nsevreden sp!leps! türler! vor\nTornado ep!leps!s! g!b!.\n# Hasta\nSodece bas!t konfüzyon\nb!t!n amaoekertayuut\nhersundr\na!nh 'bheadr yeah\nAsstole\nhwoder f!ter!en\neth!tw\nohsbnesknobetgegr!gere\nnaen\n!le b!le ep!leps! olab!l!r.\n→\n)\nA!llah! b!l!nc!lopenipyeredüsma\nKard!yak\narrest oluyo-\ngerok yok ep!leps! bluak !c!n.\n↳Bununlab!rl!kte\n* Çevred! !nsanlar ona soru soruyordu\nep!lept!k nöbet! ac!lb!rdurum\ncevap vermed! el!ndek! çatalı düşürdü\nyapan b!r d!ğersey!se\ndaha sonra kend!ne geld! veyemek\nuzum sünd! ep!lept!knöbetler\nxemeye devam ett! Haz!nda\nbey!ndek! nöronlara c!dd!\nep!lept!k nöbetler olab!l!r.\nhasaular vereb!!r.\n-\n>Ep!lept!k nöbet l!mb!k s!stemden Kaynahlen\n!se k!ş! duygu dorumunu eth!leyeb!l!r.\n↳\nHasta sürekl! !ntahar g!r!ş!m!nde b!le olab!l!r.",
+      "teaching": "Slaytın mesajı: Motor olmayan ve fokal nöbet belirtileri. Metin ve görselin ana fikri, motor olmayan ve fokal nöbet belirtileri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Fokal nöbet yalnızca kasılma değildir: koku/duyu, korku, déjà vu, otonom değişiklik, konuşma durması veya davranışsal duraklama şeklinde olabilir. Belirti, başlayan kortikal ağ hakkında ipucu verir; stereotipi ve tekrarlanması önemlidir.",
+      "keep": "🎯 Fokal nöbet yalnızca kasılma değildir: koku/duyu, korku, déjà vu, otonom değişiklik, konuşma durması veya davranışsal duraklama şeklinde olabilir.",
+      "exam": "⭐ Sınav odağı: okal nöbet yalnızca kasılma değildir: koku/duyu, korku, déjà vu, otonom değişiklik, konuşma durması veya davranışsal duraklama şeklinde olabilir."
+    },
+    {
+      "n": 26,
+      "title": "Epilepsi tedavisinin hedefleri",
+      "slideText": "EPİLEPSİDE TEDAVİ\nEPILEPSI TEDAVISINDE TEMEL HEDEFLER\n▪Nöbetleri kontrol altına almak\n▪Tedaviye bağlı yan etkilerden kaçınmak\n▪Yaşam kalitesini iyileştirmek\nOptimal tedavi için nöbet tipi, şiddeti ve sıklığı belirlenmelidir. \nTedavi yan etkileri ve hastalıkla ilişkili psikososyal sorunlar değerlendirilmelidir.\nTemel amaç, belirgin yan etki oluşturmadan nöbetsizliği sağlamaktır.\n_\n☆\nHokal denlarda spekturumuarant!-ep!lept!k baskamaynd\nterc!h ederken\n-\n>\nlanlarda spekturumu gen!s ant!-ep!lept!k\nAl\n_\n↳> Geneal!ze o\n=\nKullanmak zorundayız.\nm!sal renal yan etk!ler! olan !laçların atılımı KC olan ant!ep!lept!kler terc!h ed!lmel! gibi\n☆\n_\n#Kongnüsyonu h!s etem!yor\nden!len Ant!sp!lept!k darspekturumlu dah!l Kegnüsyonu etk!ler\n.-\n>Bundandolayı yüksekdoz başlanmaz. Kademel! olarak artırar Nöbetgener!yorsa\n!\nm!sal zaten s!n!rl! hastaya Levat!rasetambaşlarsak !y!ce s!n!rl! dur\ndaha rahat tedav! eder!zgibi.\namer\nlamstr!j!n ver!rsem",
+      "teaching": "Slaytın mesajı: Epilepsi tedavisinin hedefleri. Metin ve görselin ana fikri, epilepsi tedavisinin hedefleri başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Tedavinin hedefi nöbetsizlik ve yaşam kalitesidir; bilişsel/duygudurum yan etkileri ve komorbiditeler de önemlidir. Doz genellikle düşükten başlanıp kademeli artırılır; uyum ve tetikleyiciler düzenli gözden geçirilir.",
+      "keep": "🎯 Tedavinin hedefi nöbetsizlik ve yaşam kalitesidir; bilişsel/duygudurum yan etkileri ve komorbiditeler de önemlidir.",
+      "exam": "⭐ Sınav odağı: edavinin hedefi nöbetsizlik ve yaşam kalitesidir; bilişsel/duygudurum yan etkileri ve komorbiditeler de önemlidir."
+    },
+    {
+      "n": 27,
+      "title": "Nöbet önleyici ilaç tedavisine başlama",
+      "slideText": "EPİLEPSİDE TEDAVİ\nNÖİ TEDAVISINE NE ZAMAN BAŞLANMALI?\n• Nöbet önleyici ilaçlar (NÖİ), epilepsi tanısından emin olunduğunda başlanmalıdır. \n• Karar; hasta, ailesi ve uzman hekim arasında risk–yarar değerlendirmesi yapılarak alınmalıdır. \n• Genel yaklaşım, NÖİ tedavisinin ikinci tetiklenmemiş nöbetten sonra başlanmasıdır. \n• İki tetiklenmemiş nöbet sonrasında dört yıl içindeki yeni nöbet riski %73’tür.\n• İlk nöbetten sonra NÖİ başlanması şu durumlarda düşünülmelidir: \nNörolojik defisit\nPatolojik EEG bulgusu\nMRG’de yapısal lezyon\nHasta veya ailesinin ikinci nöbet riskini göze almak istememesi\n↳Hasta status gea!rmed!yse\n_\n!lk nöbetten sonra b!z etyoloj!\n_\nara str!p tah!p ed!yoruz.\n…\nAma nöbet!n tekrarlama r!sk!T!se\nー\n&\nRel!rens\nr!sk!n!ty\ntek nöbet g!ft nöbetdemeks!z!n\n_\n-\n>\nAnt!ep!lept!ktedav! başlıyorsun.\nseyler\n.\n_\nBunlervarsen !lle\nー\nTobete\n!laçver.",
+      "teaching": "Slaytın mesajı: Nöbet önleyici ilaç tedavisine başlama. Metin ve görselin ana fikri, nöbet önleyici ilaç tedavisine başlama başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: İlaç başlama kararı klinik tanı ve yineleme riskine göre hasta ile paylaşılır. İlk provoke edilmemiş nöbetten sonra yapısal lezyon, epileptiform EEG veya nörolojik defisit varsa tedavi tartışılır; her tek nöbette otomatik ilaç başlanmaz.",
+      "keep": "🎯 İlaç başlama kararı klinik tanı ve yineleme riskine göre hasta ile paylaşılır.",
+      "exam": "🚨 Acil/sınav odağı: laç başlama kararı klinik tanı ve yineleme riskine göre hasta ile paylaşılır."
+    },
+    {
+      "n": 28,
+      "title": "Kişiye özgü ilaç seçimi",
+      "slideText": "EPİLEPSİDE TEDAVİ\nİLK NÖİ SEÇIMI KIŞIYE ÖZGÜ OLMALIDIR\n•\nİlk basamak, nöbet tipi ve epilepsi sendromunun belirlenmesidir. \n•\nSınıflandırmada ILAE sistemi kullanılmalıdır. \n•\nTanı; klinik özellikler temelinde, laboratuvar, nörofizyoloji ve radyoloji sonuçlarıyla desteklenir. \n•\nNÖİ seçiminde şu faktörler değerlendirilmelidir: \n•\nYaş ve cinsiyet\n•\nNöbet tipi ve epilepsi sendromu\n•\nKomorbiditeler ve kullanılan diğer ilaçlar\n•\nYaşam tarzı ve hasta tercihleri\n•\nİlacın farmakokinetik özellikleri\n•\nİlk denenen NÖİ ile hastaların yaklaşık %40–50’sinde nöbetsizlik sağlanır.  Bu nedenle\nbaşlangıç tedavisi kararı kritiktir.\n뇹",
+      "teaching": "Slaytın mesajı: Kişiye özgü ilaç seçimi. Metin ve görselin ana fikri, kişiye özgü ilaç seçimi başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Nöbet tipi, sendrom, yaş, gebelik olasılığı, böbrek/karaciğer işlevi, komorbidite ve ilaç etkileşimi seçimi belirler. Yanlış spektrum, özellikle bazı fokal ilaçların jeneralize miyoklonik/absans nöbetleri artırması nedeniyle zarar verebilir.",
+      "keep": "🎯 Nöbet tipi, sendrom, yaş, gebelik olasılığı, böbrek/karaciğer işlevi, komorbidite ve ilaç etkileşimi seçimi belirler.",
+      "exam": "⭐ Sınav odağı: öbet tipi, sendrom, yaş, gebelik olasılığı, böbrek/karaciğer işlevi, komorbidite ve ilaç etkileşimi seçimi belirler."
+    },
+    {
+      "n": 29,
+      "title": "Dar ve geniş spektrumlu ilaçlar",
+      "slideText": "EPİLEPSİDE TEDAVİ\nDAR VE GENIŞ SPEKTRUMLU NÖİ SEÇIMI\nFOKAL EPILEPSILERDE KULLANILAN DAR SPEKTRUMLU NÖİ’LER\nKarbamazepin, okskarbazepin, gabapentin, pregabalin, tiagabin, eslikarbazepin, senobamat\nBu ilaçların bir kısmı miyokloni ve absans nöbetlerini kötüleştirebilir. \nVigabatrin dar spektrumlu olmakla birlikte infantil spazmlarda etkilidir. \nJENERALIZE SENDROMLARA ÖZGÜ DAR SPEKTRUMLU NÖİ’LER\nRufinamid: Özellikle Lennox–Gastaut sendromundaki atonik nöbetler\nEtosuksimid: Özellikle absans nöbetleri\nGENIŞ SPEKTRUMLU NÖİ’LER\nLevetirasetam, lamotrijin, topiramat, felbamat, zonisamid, valproik asit ve perampanel\nFokal–jeneralize ayrımı yapılamıyorsa geniş spektrumlu bir NÖİ tercih edilmelidir.\nn\nA\n√\n↳S!lzkullandr\n↳genell!kle nöropet!k grudakulladr\nell!m!z kolumut bejln ale!s! varsahullenlab!l!r.\n↑\n-\n>HemFokal HemGeneral!ze'de Kullanab!l!n\n↳sokhullend!yo.\nー\nÇünkü eğerGeneral!ze!se ve sen\nIt\nDar spekturumlu baslad!gsen hasten\nnbetgear",
+      "teaching": "Slaytın mesajı: Dar ve geniş spektrumlu ilaçlar. Metin ve görselin ana fikri, dar ve geniş spektrumlu ilaçlar başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Dar spektrumlu ilaçlar nöbet tipine göre, geniş spektrumlu ilaçlar birden fazla nöbet tipinde tercih edilir. Valproatın teratojenitesi ve lamotrijinin yavaş titrasyonu gibi güvenlik farkları bireysel seçimde mutlaka değerlendirilir.",
+      "keep": "🎯 Dar spektrumlu ilaçlar nöbet tipine göre, geniş spektrumlu ilaçlar birden fazla nöbet tipinde tercih edilir.",
+      "exam": "⭐ Sınav odağı: ar spektrumlu ilaçlar nöbet tipine göre, geniş spektrumlu ilaçlar birden fazla nöbet tipinde tercih edilir."
+    },
+    {
+      "n": 30,
+      "title": "Nöbet önleyici ilaç tedavisi — görsel/özet",
+      "slideText": "EPİLEPSİDE TEDAVİ\n.",
+      "teaching": "Slaytın mesajı: Nöbet önleyici ilaç tedavisi — görsel/özet. Metin ve görselin ana fikri, nöbet önleyici ilaç tedavisi — görsel/özet başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu sayfa metinsiz/görsel ağırlıklı bir tedavi özeti görünümündedir; okunabilir ayrıntı sınırlı olduğundan ilaç şeması klinik öneri olarak varsayılmamalıdır. İlaç seçimi sendrom ve güncel yerel kılavuzla yapılır.",
+      "keep": "🎯 Bu sayfa metinsiz/görsel ağırlıklı bir tedavi özeti görünümündedir; okunabilir ayrıntı sınırlı olduğundan ilaç şeması klinik öneri olarak varsayılmamalıdır.",
+      "exam": "⭐ Sınav odağı: u sayfa metinsiz/görsel ağırlıklı bir tedavi özeti görünümündedir; okunabilir ayrıntı sınırlı olduğundan ilaç şeması klinik öneri olarak varsayılmamalıdır."
+    },
+    {
+      "n": 31,
+      "title": "Senkop tanımı ve ayırıcı tanı",
+      "slideText": "SENKOP\nSENKOP TANIMI\n•Senkop: Serebral perfüzyonun ani ve geçici olarak azalması sonucu oluşan, geçici şuur kaybı.\n•Belirtiler: Postüral tonus kaybı ile birlikte görülür.\nAyırıcı tanı:\n•Geçici şuur kaybı olduğunda, epilepsi, senkop, ve psikojenik bayılmalar düşünülmelidir.\n•Epilepsi: genellikle tonik, distonik ve klonik motor belirtiler gösterir.\n•Senkop: tonik ve miyoklonik kas aktiviteleri görülebilir, bu durum ayırıcı tanıyı zorl.\n↳General!ze Han!k-Klen!k nöbet g!b! olmuysaktır.",
+      "teaching": "Slaytın mesajı: Senkop tanımı ve ayırıcı tanı. Metin ve görselin ana fikri, senkop tanımı ve ayırıcı tanı başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Senkop: serebral perfüzyon düşüşüne bağlı, hızlı başlayan, kısa süren ve kendiliğinden tam toparlayan bilinç kaybıdır. Nöbetten ayırmada düşme öncesi prodrom, süren konfüzyon ve olay tanığı önemlidir.",
+      "keep": "🎯 Senkop: serebral perfüzyon düşüşüne bağlı, hızlı başlayan, kısa süren ve kendiliğinden tam toparlayan bilinç kaybıdır.",
+      "exam": "⭐ Sınav odağı: enkop: serebral perfüzyon düşüşüne bağlı, hızlı başlayan, kısa süren ve kendiliğinden tam toparlayan bilinç kaybıdır."
+    },
+    {
+      "n": 32,
+      "title": "Senkop mekanizmaları ve kardiyak inceleme",
+      "slideText": "SENKOP\nSENKOP MEKANIZMALARI\n• Vazovagal Senkop: Jeneralize tonik-klonik kasılmalar görülebilir.\n• Kardiyak Senkop: Epilepsi nöbetiyle benzer klinik tablo ortaya çıkabilir. \n• Kardiyak senkopta epilepsi nöbeti ikincil gelişebilir.\nKARDIYOLOJIK İNCELEME\n• Kardiyak Senkop Tanısında: Karotid sinüs masajı, ortostatik hipotansiyon değerlendirmesi, EKG, \nHolter, egzersiz testi, koroner anjiyografi gibi tetkikler gereklidir.\n• Kardiyoloji Konsültasyonu: Uygun bir değerlendirme için gereklidir.",
+      "teaching": "Slaytın mesajı: Senkop mekanizmaları ve kardiyak inceleme. Metin ve görselin ana fikri, senkop mekanizmaları ve kardiyak inceleme başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Vazovagal/ortostatik, aritmik ve yapısal kardiyak nedenleri ayırın. Kardiyak senkop ani, prodromsuz, egzersiz sırasında veya kalp hastalığı/ailede ani ölümle ilişkili olabilir; EKG ve ortostatik ölçüm ilk basamaktır.",
+      "keep": "🎯 Vazovagal/ortostatik, aritmik ve yapısal kardiyak nedenleri ayırın.",
+      "exam": "⭐ Sınav odağı: azovagal/ortostatik, aritmik ve yapısal kardiyak nedenleri ayırın."
+    },
+    {
+      "n": 33,
+      "title": "Fonksiyonel/dissosiyatif nöbetler",
+      "slideText": "DİSASOSİYATİF KONVULZİYONLAR\n•\nEpilepsi nöbetine benzeyen, ancak EEG’de patolojik bulgunun olmadığı farkındalık ve\ndavranış değişiklikleriyle seyreden nöbetler\n• Süre: Nöbet uzun sürer (dakikalar).\n• Sıklık: Ardı ardına tekrarlamalar olur.\n• Gözler kapalı: Gözler kapalıdır ve ağlama sesleri eşlik edebilir.\n• Sosyal ortam: Nöbetler uykuda veya yalnızken değil, GENELDE aile bireylerinin yanında\n⑭\n⑰\n#Bu hastalarda kend!n! yaralama olaya youttur\n.\n#Bu hastalarda !nkont!nas olmaz ç!nhü kend!ler!n! rezz!l etmek !stem!yceklerd!n\n# Post!ktal Konv!zyon göölmet\n#D!ls!rma dayı olab!l!yo amaTTK nöbetten farklı darak\n⑰\n⑱\nd!l!n kenarını değ!l\nucum ast!rab!l!nter.\n# Bu hastalar Hell!neYoutver!-\n> Telk!nlebaslat!l!p, telk!nle nöbet!nesonvereb!l!rs!n!z.",
+      "teaching": "Slaytın mesajı: Fonksiyonel/dissosiyatif nöbetler. Metin ve görselin ana fikri, fonksiyonel/dissosiyatif nöbetler başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Fonksiyonel/dissosiyatif nöbetler istem dışıdır; taklit veya kasıt varsayılmaz. Uzun/dalgalı olay, gözlerin kapalı olması gibi bulgular tek başına tanı koydurmaz; epileptik nöbetle birlikte bulunabilir.",
+      "keep": "🎯 Fonksiyonel/dissosiyatif nöbetler istem dışıdır; taklit veya kasıt varsayılmaz.",
+      "exam": "⭐ Sınav odağı: onksiyonel/dissosiyatif nöbetler istem dışıdır; taklit veya kasıt varsayılmaz."
+    },
+    {
+      "n": 34,
+      "title": "Fonksiyonel nöbetlerde yanlış tanı ve doğrulama",
+      "slideText": "DİSASOSİYATİF KONVULZİYONLAR\nYANLIŞ TANI\n• Hastaların büyük bir kısmı yanlışlıkla epilepsi tanısı alır, \n• ilaca dirençli epilepsi vakalarının %10-30’unu oluşturur.\nTANISAL YÖNTEMLER\n• Video kayıt: hasta yakınlarından nöbetlerin video kaydı istenmelidir.\n• Telkine yatkınlık: hastalara telkinle (hiperventilasyon, fotik stimülasyon) nöbet\nindüklenebilir ya da sona erdirilebilir. \n• Video EEG monitorizasyonu: her iki nöbet tipinin bir arada bulunabileceği hastalarda, \ndoğru tanı için önemlidir.",
+      "teaching": "Slaytın mesajı: Fonksiyonel nöbetlerde yanlış tanı ve doğrulama. Metin ve görselin ana fikri, fonksiyonel nöbetlerde yanlış tanı ve doğrulama başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Video-EEG, tipik olayın klinik ve EEG korelasyonunu göstererek gereksiz antinöbet ilaçlarını önleyebilir. Tanı şefkatli ve damgalamayan dille açıklanır; eşlik eden epilepsi olasılığı dışlanmadan genelleme yapılmaz.",
+      "keep": "🎯 Video-EEG, tipik olayın klinik ve EEG korelasyonunu göstererek gereksiz antinöbet ilaçlarını önleyebilir.",
+      "exam": "⭐ Sınav odağı: ideo-EEG, tipik olayın klinik ve EEG korelasyonunu göstererek gereksiz antinöbet ilaçlarını önleyebilir."
+    },
+    {
+      "n": 35,
+      "title": "Örnek olgular",
+      "slideText": "ÖRNEK VAKALAR\nhttps://www.youtube.com/shorts/VVjqgmH0aZo\nhttps://www.youtube.com/watch?v=nRuvIUdFAaY\nhttps://www.youtube.com/watch?v=eaTfDAFwaM4\nhttps://www.youtube.com/shorts/eNb14oYEgEA",
+      "teaching": "Slaytın mesajı: Örnek olgular. Metin ve görselin ana fikri, örnek olgular başlığının klinik değerlendirmedeki yeridir. Ders kitabı/klinik bağlam: Bu sayfa konu akışında tanım ve ayırıcı tanıdan inceleme/tedaviye geçişi destekler. Slayttaki ana vurgu: örnek olgular. Klinik bağlamda olay, hasta ve tanık öyküsü ile birlikte değerlendirilmelidir.",
+      "keep": "🎯 Bu sayfa konu akışında tanım ve ayırıcı tanıdan inceleme/tedaviye geçişi destekler.",
+      "exam": "⭐ Sınav odağı: u sayfa konu akışında tanım ve ayırıcı tanıdan inceleme/tedaviye geçişi destekler."
+    },
+    {
+      "n": 36,
+      "title": "Senkop, epileptik ve fonksiyonel nöbet karşılaştırma tablosu",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Senkop, epileptik ve fonksiyonel nöbet karşılaştırma tablosu. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Tablo; prodrom/aura, tetikleyici, motor fenomen, göz durumu, süre ve toparlanmayı karşılaştırır. Hiçbir tek bulgu kesin değildir: tanı bütün olay ve tanık öyküsü, muayene, EKG ve gerekirse video-EEG ile konur. Görsel tablo epileptik nöbet, senkop ve fonksiyonel nöbeti semiolojiyle karşılaştırır.",
+      "keep": "🎯 Tablo; prodrom/aura, tetikleyici, motor fenomen, göz durumu, süre ve toparlanmayı karşılaştırır.",
+      "exam": "⭐ Sınav odağı: ablo; prodrom/aura, tetikleyici, motor fenomen, göz durumu, süre ve toparlanmayı karşılaştırır."
+    },
+    {
+      "n": 37,
+      "title": "Algı ve zaman deneyimini betimleyen görsel",
+      "slideText": "",
+      "teaching": "Slaytın mesajı: Algı ve zaman deneyimini betimleyen görsel. Sayfada çıkarılabilir yazı yok; başlık/görsel bağlamı esas alınmıştır. Ders kitabı/klinik bağlam: Metinsiz Alice Harikalar Diyarı temalı görsel algı/zaman deneyimini çağrıştırıyor olabilir; görselin kendisi nöbet kanıtı değildir. Klinik bağlamda algı bozukluğu aura olabilir, ancak migren, ilaç ve psikiyatrik nedenlerle de ayırıcı tanı yapılır. Görselde metinsiz Alice temalı bir illüstrasyon bulunuyor; öğretim amacı çıkarılamadığından açıklama kesin bilgi olarak sunulmamıştır.",
+      "keep": "🎯 Metinsiz Alice Harikalar Diyarı temalı görsel algı/zaman deneyimini çağrıştırıyor olabilir; görselin kendisi nöbet kanıtı değildir.",
+      "exam": "⭐ Sınav odağı: etinsiz Alice Harikalar Diyarı temalı görsel algı/zaman deneyimini çağrıştırıyor olabilir; görselin kendisi nöbet kanıtı değildir."
+    }
+  ],
+  "diseaseSummaries": [
+    {
+      "title": "Epilepsi ve epileptik nöbet",
+      "sections": {
+        "tanım": "Epileptik nöbet, beyin ağlarındaki anormal aşırı/eşzamanlı aktivitenin geçici klinik belirtisidir. Epilepsi ise provoke edilmemiş nöbetlerin yineleme eğilimi olan kronik beyin hastalığıdır; her tek nöbet epilepsi değildir.",
+        "etiyoloji": "Yapısal (inme, tümör, travma, kortikal malformasyon, hipokampal skleroz), genetik, enfeksiyöz, metabolik/immün ve nedeni bilinmeyen gruplar. Uykusuzluk, ateş, alkol yoksunluğu bazı hastalarda tetikleyici olabilir; akut metabolik tetikleyiciye bağlı nöbet provoke nöbettir.",
+        "patofizyoloji": "Uyarıcı-glutamaterjik ve inhibitör-GABAerjik dengenin bozulması, membran iyon kanallarının/ağ bağlantılarının aşırı eşzamanlı deşarjına yol açar. Deşarjın başlangıç yeri ve yayılımı aura, motor/davranışsal bulgu ve farkındalık düzeyini belirler.",
+        "hasta": "Atak öncesi aura, ani başlangıç ve stereotipik kısa epizod; tanık gözlemi, video, uyku ve tetikleyici bilgisi önemlidir. Fokal nöbet farkındalık korunarak veya bozulmuş olarak olabilir; bilateral tonik-klonik nöbete yayılabilir.",
+        "bulgular": "Motor kasılma dışında duyusal (karıncalanma/koku), otonom, bilişsel, duygusal veya davranışsal belirtiler görülebilir. Lateral dil ısırma ve uzamış postiktal konfüzyon epilepsiyi destekler ancak tek başına kesin değildir.",
+        "tanı": "Öykü/semioloji temel; muayene, glukoz-elektrolit ve klinik gereğine göre laboratuvar, EKG, EEG ve epilepsi protokollü MRG ile desteklenir. Normal rutin EEG epilepsiyi dışlamaz; belirsiz olayda video-EEG yararlıdır.",
+        "ayirici": "Senkop (kardiyak/ortostatik/vazovagal), fonksiyonel dissosiyatif nöbet, migren aurası, uyku bozukluğu, hipoglisemi, hareket bozukluğu ve metabolik/toksik olaylar. Senkopta kısa kas sıçraması olabilir; fonksiyonel nöbet için tek bir göz bulgusu tanısal değildir.",
+        "tedavi": "Nöbet tipi/sendroma uygun nöbet önleyici ilaç; doz kademeli titre edilir, etkileşim, gebelik ve komorbidite göz önüne alınır. İlaç direncinde epilepsi cerrahisi/ileri değerlendirme. Güvenlik, uyku, ilaç uyumu ve sürüş kuralları ele alınır.",
+        "komplikasyon": "Status epileptikus, travma, aspirasyon, bilişsel/duygudurum etkileri, iş/araç kullanımı riski ve epilepside ani beklenmedik ölüm (SUDEP). İlaçların teratojenik/metabolik ve nöropsikiyatrik yan etkileri olabilir.",
+        "sinav": "⭐ Epilepsi tanımı: >24 saat arayla iki provoke edilmemiş nöbet; tek nöbet sonrası yineleme riski ≥%60; veya epilepsi sendromu. 🎯 Normal EEG tanıyı dışlamaz. ⚠️ Tek akut semptomatik nöbet = otomatik epilepsi değildir."
+      }
+    },
+    {
+      "title": "Status epileptikus",
+      "sections": {
+        "tanım": "Konvülzif status için pratik operasyonel eşik, nöbetin ≥5 dakika sürmesi veya nöbetler arasında bilinç açılmadan yinelenmesidir; tedavi acildir.",
+        "etiyoloji": "İlaç kesilmesi/uyumsuzluk, inme, enfeksiyon, metabolik bozukluk, travma, toksin veya bilinen epilepsinin alevlenmesi.",
+        "patofizyoloji": "Süregiden elektriksel deşarj eksitotoksisite, hipoksi, asidoz, hipertermi ve sistemik komplikasyon yaratır; uzadıkça nöbetin sonlandırılması güçleşir.",
+        "hasta": "Tanık ve süre bilgisi alınırken ABC, kapiller glukoz, damar yolu ve nedene yönelik tetkik eşzamanlı yürütülür.",
+        "bulgular": "Süregelen tonik-klonik aktivite, bilinç açılmadan yinelenme; motor aktivite sonlansa bile açıklanamayan koma nonkonvülzif status olabilir.",
+        "tanı": "Klinik gözlem, glukoz/elektrolit, ilaç düzeyi/etiyoloji incelemesi ve gerektiğinde acil EEG.",
+        "ayirici": "Senkop, fonksiyonel nöbet, hipoglisemi, hareket bozukluğu; ancak status olasılığında tedavi tanısal kesinliği beklemez.",
+        "tedavi": "Havayolu-solunum-dolaşım, glukoz/geri döndürülebilir neden; ilk basamak IV/IM/bukkal benzodiazepin, ardından levetirasetam/fosfenitoin/valproat gibi ikinci basamak ajan ve refrakter durumda yoğun bakım/EEG eşliğinde anestezik tedavi. Dozlar kurum protokolüne göre.",
+        "komplikasyon": "Hipoksi, aspirasyon, rabdomiyoliz, aritmi, beyin hasarı, ölüm.",
+        "sinav": "🚨 ≥5 dakika konvülzif nöbet = status yaklaşımı. İlk basamak benzodiazepin; ardından ikinci basamak antinöbet ilaç. Ağıza cisim sokulmaz, hasta zorla tutulmaz."
+      }
+    },
+    {
+      "title": "Senkop",
+      "sections": {
+        "tanım": "Serebral perfüzyonun geçici azalmasına bağlı, hızlı başlayan ve kendiliğinden tam düzelme gösteren geçici bilinç kaybı.",
+        "etiyoloji": "Refleks/vazovagal, ortostatik hipotansiyon, kardiyak aritmi veya yapısal kalp hastalığı; nadiren vasküler neden.",
+        "patofizyoloji": "Geçici global beyin hipoperfüzyonu postüral tonusu ve farkındalığı kaybettirir; kısa miyoklonik sıçramalar olabilir.",
+        "hasta": "Uzun ayakta kalma, ağrı/duygu, susuzluk veya ayağa kalkma tetikleyicileri; prodrom, egzersiz, çarpıntı, kalp hastalığı ve ailede ani ölüm sorgulanır.",
+        "bulgular": "Bulantı, terleme, solukluk, görmede kararma; olay kısa sürer, yatınca hızlı toparlama beklenir. Kardiyak senkop prodromsuz olabilir.",
+        "tanı": "Olay öyküsü, ortostatik vital bulgular, kardiyak/nörolojik muayene ve 12 derivasyonlu EKG; risk durumuna göre ritim izlemi/ekokardiyografi.",
+        "ayirici": "Epileptik nöbet, fonksiyonel olay, hipoglisemi ve düşme. Kas sıçraması senkopta da görülebileceğinden tek başına epilepsi kanıtı değildir.",
+        "tedavi": "Nedene göre; sıvı/ilaç düzenlemesi, ortostatik neden yönetimi veya kardiyak aritmiye yönelik acil tedavi. Yüksek riskli kardiyak özellikte acil değerlendirme.",
+        "komplikasyon": "Düşme-travma, aritmiye bağlı ani ölüm; yineleme ve yaralanma riski.",
+        "sinav": "🎯 Senkop = kısa ve tam toparlayan global hipoperfüzyon. ⚠️ Efor sırasında/çarpıntı ile/prodromsuz atak veya anormal EKG kardiyak açıdan yüksek risklidir."
+      }
+    },
+    {
+      "title": "Fonksiyonel (dissosiyatif) nöbet",
+      "sections": {
+        "tanım": "Epileptik nöbeti andırabilen, işlevsel nörolojik bozukluk kapsamında istem dışı gelişen ataklardır; epilepsi ile birlikte bulunabilir.",
+        "etiyoloji": "Tek bir nedene indirgenmez; biyopsikososyal etkenler, stres ve eşlik eden psikiyatrik/işlevsel durumlar rol alabilir.",
+        "patofizyoloji": "Bilinçli taklit değildir; beyin ağlarının işlevsel düzenlenmesi/öngörü ve dikkat süreçlerindeki bozulma belirtileri oluşturabilir.",
+        "hasta": "Öykü ve tanık videosu alınır; tipik olayın video-EEG ile yakalanması tanıyı güçlendirir.",
+        "bulgular": "Uzun/dalgalı olay, değişken hareketler ve gözlerin kapalı olması görülebilir; bunların hiçbiri tek başına tanı koydurmaz.",
+        "tanı": "Pozitif klinik bulgular ve uygun olguda video-EEG; eşlik eden epileptik nöbet olasılığı da değerlendirilir.",
+        "ayirici": "Epileptik nöbet, senkop, uyku bozukluğu, migren ve hareket bozuklukları.",
+        "tedavi": "Tanının açık, damgalamayan biçimde anlatılması; nöroloji ve uygun psikolojik/psikiyatrik tedavi, rehabilitasyon. Epilepsi yoksa gereksiz antinöbet ilaçları azaltılır.",
+        "komplikasyon": "Yanlış epilepsi tanısı, gereksiz ilaç/yan etki, sağlık hizmeti gecikmesi, işlev kaybı ve damgalanma.",
+        "sinav": "⚠️ “Gözler kapalı = psikojenik” veya “EEG normal = PNES” doğru değildir. Video-EEG ve klinik korelasyon kullanılır; olay istem dışıdır."
+      }
+    }
+  ]
+}

@@ -69,6 +69,18 @@ function selectTopic(i) {
   el('breadcrumbTopic').textContent = topic.title;
   el('pageCount').textContent = topic.pages;
   el('downloadPdf').href = topic.file;
+  state.summary = null;
+  fetch(`summaries/topic-${String(i + 1).padStart(2, '0')}.json`)
+    .then(r => r.ok ? r.json() : null)
+    .then(summary => {
+      state.summary = summary;
+      renderDiseaseSummaries(summary);
+      updatePage();
+    })
+    .catch(() => {
+      state.summary = null;
+      renderDiseaseSummaries(null);
+    });
   updatePage();
   updateProgress();
   el('pageTab').scrollTop = 0;
@@ -83,7 +95,19 @@ function updatePage() {
   el('pdfFrame').src = `${topic.file}#page=${state.page}&toolbar=1&navpanes=0&view=FitH`;
   const page = topic.content[state.page - 1];
   el('pageTitle').textContent = topic.title;
-  el('pageText').textContent = page?.text || 'Bu sayfadan çıkarılabilir metin bulunamadı.';
+  const summaryPage = state.summary?.pages?.[state.page - 1];
+  if (summaryPage) {
+    const exam = summaryPage.exam?.length
+      ? `\n\n🎯 SINAV NOTLARI\n${summaryPage.exam.map(x => `• ${x}`).join('\n')}`
+      : '';
+    const keep = summaryPage.keep?.length
+      ? `\n\n📌 Bu sayfadan aklında kalması gerekenler\n${summaryPage.keep.map(x => `• ${x}`).join('\n')}`
+      : '';
+    el('pageText').textContent =
+      `${summaryPage.teaching || ''}\n\n📄 Slayttaki metin\n${summaryPage.slideText || page?.text || 'Metin bulunamadı.'}${exam}${keep}`;
+  } else {
+    el('pageText').textContent = page?.text || 'Bu sayfadan çıkarılabilir metin bulunamadı.';
+  }
   const key = `${state.topicIndex}:${state.page}`;
   el('markPage').textContent = state.completed[key] ? 'Tamamlandı ✓' : 'Tamamlandı';
   el('markPage').classList.toggle('done', !!state.completed[key]);
@@ -121,19 +145,61 @@ document.querySelectorAll('.note-tabs button').forEach(button => {
     document.querySelectorAll('.note-tabs button').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
     button.classList.add('active');
-    el(button.dataset.tab === 'page' ? 'pageTab' : 'searchTab').classList.add('active');
+    const tabId = button.dataset.tab === 'page' ? 'pageTab'
+      : button.dataset.tab === 'summary' ? 'summaryTab'
+      : 'searchTab';
+    el(tabId).classList.add('active');
   };
 });
+
+function renderDiseaseSummaries(summary) {
+  const container = el('diseaseSummaries');
+  if (!summary) {
+    container.innerHTML = '<div class="no-result">Bu konu için ders özeti henüz yüklenemedi.</div>';
+    return;
+  }
+  const names = {
+    tanım: 'Tanım',
+    etiyoloji: 'Etiyoloji ve risk faktörleri',
+    patofizyoloji: 'Patofizyoloji',
+    hasta: 'Hasta profili ve tipik senaryo',
+    bulgular: 'Klinik bulgular',
+    tanı: 'Tanı',
+    ayirici: 'Ayırıcı tanı',
+    tedavi: 'Tedavi',
+    komplikasyon: 'Komplikasyonlar ve prognoz',
+    sinav: 'Sınavda bilmem gerekenler'
+  };
+  container.innerHTML = (summary.diseaseSummaries || []).map((item, i) => {
+    const sections = Object.entries(item.sections || {}).map(([key, value]) =>
+      `<div class="disease-section"><strong>${names[key] || key}</strong><p>${escapeHtml(value)}</p></div>`
+    ).join('');
+    return `<article class="disease-card"><h3>${i + 1}. ${escapeHtml(item.title)}</h3><div class="sections">${sections}</div></article>`;
+  }).join('') || '<div class="no-result">Bu konuda ayrı hastalık özeti bulunamadı.</div>';
+}
+
+function escapeHtml(value) {
+  return String(value || '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;');
+}
 
 el('slideSearch').oninput = e => {
   const query = e.target.value.trim().toLocaleLowerCase('tr');
   const results = el('searchResults');
   if (query.length < 2) { results.innerHTML = ''; return; }
   const topic = state.topics[state.topicIndex];
-  const matches = topic.content.filter(p => p.text.toLocaleLowerCase('tr').includes(query)).slice(0, 40);
+  const matches = state.summary?.pages
+    ? state.summary.pages.filter(p =>
+        `${p.title} ${p.slideText} ${p.teaching} ${(p.keep || []).join(' ')}`
+          .toLocaleLowerCase('tr')
+          .includes(query))
+    : topic.content.filter(p => p.text.toLocaleLowerCase('tr').includes(query));
+  const limitedMatches = matches.slice(0, 40);
   if (!matches.length) { results.innerHTML = '<div class="no-result">Bu konuda eşleşme bulunamadı.</div>'; return; }
-  results.innerHTML = matches.map(p => {
-    const text = p.text.replace(/\s+/g, ' ');
+  results.innerHTML = limitedMatches.map(p => {
+    const text = (p.text || p.teaching || p.slideText || '').replace(/\s+/g, ' ');
     const idx = text.toLocaleLowerCase('tr').indexOf(query);
     const snippet = text.slice(Math.max(0, idx - 55), Math.min(text.length, idx + 150));
     return `<button class="result" data-page="${p.n}"><strong>Sayfa ${p.n}</strong><span>…${snippet}…</span></button>`;
