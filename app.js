@@ -97,14 +97,13 @@ function updatePage() {
   el('pageTitle').textContent = topic.title;
   const summaryPage = state.summary?.pages?.[state.page - 1];
   if (summaryPage) {
-    const exam = summaryPage.exam?.length
-      ? `\n\n🎯 SINAV NOTLARI\n${summaryPage.exam.map(x => `• ${x}`).join('\n')}`
-      : '';
-    const keep = summaryPage.keep?.length
-      ? `\n\n📌 Bu sayfadan aklında kalması gerekenler\n${summaryPage.keep.map(x => `• ${x}`).join('\n')}`
-      : '';
-    el('pageText').textContent =
-      `${summaryPage.teaching || ''}\n\n📄 Slayttaki metin\n${summaryPage.slideText || page?.text || 'Metin bulunamadı.'}${exam}${keep}`;
+    const exam = toList(summaryPage.exam);
+    const keep = toList(summaryPage.keep);
+    const teaching = String(summaryPage.teaching || page?.text || 'Bu sayfa için geniş açıklama bulunamadı.');
+    el('pageText').innerHTML =
+      formatTeaching(teaching) +
+      (exam.length ? `<div class="lesson-block"><strong>🎯 Sınavda sorulabilir</strong>${exam.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '') +
+      (keep.length ? `<div class="lesson-block lesson-keep"><strong>📌 Bu sayfadan aklında kalması gerekenler</strong>${keep.map(x => `<p>• ${escapeHtml(x)}</p>`).join('')}</div>` : '');
   } else {
     el('pageText').textContent = page?.text || 'Bu sayfadan çıkarılabilir metin bulunamadı.';
   }
@@ -183,6 +182,21 @@ function escapeHtml(value) {
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;');
+}
+
+function toList(value) {
+  if (!value) return [];
+  if (Array.isArray(value)) return value.filter(Boolean).map(String);
+  return String(value).split(/\n|•/).map(s => s.trim()).filter(Boolean);
+}
+
+function formatTeaching(text) {
+  const paragraphs = String(text)
+    .replace(/\n+/g, ' ')
+    .split(/(?<=\.)\s+(?=(?:📌|📚|⚠️|🧠|🎯|🚨)|[A-ZİĞÜŞÖÇ])/)
+    .map(part => part.trim())
+    .filter(Boolean);
+  return paragraphs.map(part => `<p>${escapeHtml(part)}</p>`).join('');
 }
 
 el('slideSearch').oninput = e => {

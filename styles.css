@@ -70,7 +70,7 @@ h1 { margin:0; font-size:24px; line-height:1.15; }
 .progress-track { height:7px; border-radius:99px; background:#dfe6ef; overflow:hidden; }
 .progress-track div { height:100%; width:0; background:linear-gradient(90deg,var(--cyan),var(--blue)); transition:width .25s; }
 
-.workspace { flex:1; min-height:0; display:grid; grid-template-columns:minmax(380px,1.7fr) minmax(300px,.72fr); gap:16px; }
+.workspace { flex:1; min-height:0; display:grid; grid-template-columns:minmax(320px,.78fr) minmax(420px,1.22fr); gap:16px; }
 .pdf-panel,.note-panel { min-height:0; background:white; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .pdf-panel { display:flex; flex-direction:column; }
 .pdf-toolbar { height:48px; flex:none; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; padding:7px 10px; }
@@ -85,13 +85,18 @@ h1 { margin:0; font-size:24px; line-height:1.15; }
 .note-tabs { height:48px; flex:none; display:flex; border-bottom:1px solid var(--line); }
 .note-tabs button { flex:1; border:0; background:white; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
 .note-tabs button.active { color:var(--blue); border-bottom-color:var(--blue); font-weight:800; }
-.tab-content { display:none; min-height:0; overflow:auto; padding:18px; }
+.tab-content { display:none; min-height:0; overflow:auto; padding:22px; }
 .tab-content.active { display:block; }
 .slide-heading { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
 .slide-heading span { background:#e8f3f5; color:var(--teal); border-radius:99px; padding:6px 9px; font-size:11px; font-weight:800; }
 .slide-heading button { border:1px solid var(--line); border-radius:7px; background:white; height:32px; padding:0 9px; cursor:pointer; font-size:12px; }
 .slide-heading button.done { background:#dff5ec; border-color:#aedcce; color:#147358; }
-.page-text { font-size:14px; line-height:1.75; color:#384457; white-space:pre-wrap; }
+.page-text { font-size:16px; line-height:1.78; color:#303b4d; white-space:pre-wrap; }
+.page-text p { margin:0 0 14px; }
+.lesson-block { margin-top:18px; border-top:1px solid var(--line); padding-top:14px; }
+.lesson-block strong { display:block; color:var(--teal); margin-bottom:8px; }
+.lesson-block p { margin:5px 0; }
+.lesson-keep { background:#f5faf8; border:1px solid #dcebe5; border-radius:9px; padding:14px; margin-bottom:4px; }
 .page-text strong { color:var(--ink); }
 .search-wide { border:1px solid var(--line); background:white; color:var(--ink); }
 .search-wide input { color:var(--ink); }
